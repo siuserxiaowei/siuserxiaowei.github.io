@@ -2,14 +2,14 @@
 <html lang="zh-CN" data-theme="light">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#FAF9F6" />
-  <meta name="description" content="第七届哥飞出海大会（2026 冬季·深圳）9 万字 15 场书刊级深度复盘手记，含 Galen 广告矢量模型、辛普森悖论交互演示与 60 分钟实操工作台。" />
-  <meta property="og:title" content="第七届哥飞出海大会｜9 万字会后深度手记 · siuser小伟" />
-  <meta property="og:description" content="通读 31 万字双轨实录深度拆解为 15 篇书刊级长文，涵盖 SEO/GEO/社媒 SEO/转化 4.3×/AI 原生公司/并购退出与晚场实操。" />
+  <meta name="description" content="第七届哥飞出海大会（2026 冬季·深圳）9 万字 15 场书刊级深度图文复盘，收录 81 张核验现场实拍、Galen 广告矢量模型与 60 分钟实操工作台。" />
+  <meta property="og:title" content="第七届哥飞出海大会｜9 万字深度图文复盘 · 出海笔记" />
+  <meta property="og:description" content="通读 31 万字双轨实录与 1,065+ 张现场图片，深度拆解为 15 篇长文与 81 张实拍图，涵盖 SEO/GEO/社媒 SEO/转化 4.3×/AI 原生公司/并购与晚场实操。" />
   <meta property="og:image" content="share.png" />
   <link rel="icon" type="image/svg+xml" href="mark.svg" />
-  <title>第七届哥飞出海大会｜会后深度图文手记 · siuser小伟</title>
+  <title>第七届哥飞出海大会｜9 万字深度图文复盘 · 出海笔记</title>
   <style>
     :root {
       --bg: #FAF9F6;
@@ -595,16 +595,36 @@
       color: var(--muted);
       line-height: 1.5;
     }
+    @media (hover: none) {
+      .promo-wx-popover { display: none !important; }
+    }
     @media (max-width: 980px) {
       .promo-inner { grid-template-columns: 1fr; padding: 12px 16px; gap: 10px; }
     }
     @media (max-width: 720px) {
-      .promo-inner { padding: 10px 14px; gap: 10px; }
-      .promo-community { flex-direction: column; align-items: flex-start; gap: 10px; padding: 13px 14px; }
-      .promo-comm-cta { width: 100%; justify-content: center; }
-      .promo-api-row { grid-template-columns: 1fr; gap: 8px; }
+      .promo-inner { padding: 10px 14px; gap: 9px; }
+      .promo-community { flex-direction: column; align-items: stretch; gap: 10px; padding: 12px 14px; border-radius: 14px; }
+      .promo-comm-eyebrow { font-size: 11px; flex-wrap: nowrap; overflow: hidden; }
+      .promo-comm-eyebrow span:last-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .promo-comm-title { font-size: 15.5px; line-height: 1.38; }
+      .promo-comm-cta { width: 100%; justify-content: center; padding: 9px 14px; font-size: 13px; }
+      .promo-api-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .promo-api-card { padding: 8px 9px; gap: 7px; border-radius: 11px; }
+      .promo-api-ico { width: 26px; height: 26px; font-size: 12px; border-radius: 7px; }
+      .promo-api-name { font-size: 12px; }
+      .promo-api-sub { font-size: 10.5px; }
+      .promo-api-go { display: none; }
+      .promo-social-row {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+        gap: 6px;
+      }
+      .promo-social-row::-webkit-scrollbar { display: none; }
+      .promo-wx-wrap, .promo-pill { flex: none; }
       .promo-wx-popover { left: 0; right: auto; }
-      .hero-visual-strip-public { grid-template-columns: 1fr; }
     }
 
     .brand {
@@ -1954,16 +1974,126 @@
     }
     @media (max-width: 700px) {
       .top-nav, .brand-tag { display: none; }
+      .topbar-inner { padding: 10px 14px; gap: 8px; }
+      .brand-mark { width: 24px; height: 24px; }
+      .brand-name { font-size: 15.5px; }
+      .search-trigger { padding: 6px 10px; font-size: 12.5px; }
+      .search-trigger .kbd { display: none; }
+      .theme-btn { padding: 4px 8px; font-size: 11.5px; }
+
+      .hero { padding: 26px 14px 22px; }
+      .hero-grid { gap: 22px; }
+      .hero-eyebrow { font-size: 11.5px; margin-bottom: 10px; }
+      .hero h1 { font-size: 30px; line-height: 1.18; margin-bottom: 14px; }
+      .hero-lead { font-size: 14.5px; line-height: 1.72; margin-bottom: 18px; }
+      .hero-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 20px;
+      }
+      .hero-actions .btn-primary {
+        grid-column: 1 / -1;
+        justify-content: center;
+        padding: 12px 16px;
+        font-size: 14.5px;
+      }
+      .hero-actions .btn-ghost {
+        justify-content: center;
+        padding: 10px 10px;
+        font-size: 13px;
+        white-space: nowrap;
+      }
+      .hero-metrics {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        padding-top: 16px;
+      }
+      .hm-val { font-size: 20px; }
+      .hm-lbl { font-size: 11px; line-height: 1.35; }
+      .hero-visual { padding: 10px; border-radius: 16px; }
+      .hero-visual-strip { gap: 6px; margin-top: 8px; }
+      .hero-mini { border-radius: 8px; }
+      .hero-mini span { font-size: 10.5px; padding: 3px 5px; }
+      .hero-visual-note { font-size: 11px; flex-wrap: wrap; gap: 4px; }
+
+      .control-bar-wrap { padding: 0 14px; margin-bottom: 18px; }
+      .control-bar {
+        padding: 10px;
+        border-radius: 14px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .seg-control {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+      }
+      .seg-btn { padding: 8px 8px; font-size: 12.5px; text-align: center; }
+      .role-pills {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .role-pills::-webkit-scrollbar { display: none; }
+      .role-pill { flex: none; padding: 6px 12px; font-size: 12px; }
+
+      .overview-section { padding: 0 14px 44px; }
       .bento-grid, .wb-grid, .qa-grid, .form-grid, .mix-cards, .art-pager, .ft-top {
         grid-template-columns: 1fr;
       }
+      .bento-card { border-radius: 16px; }
+      .bento-body { padding: 15px 16px 16px; }
+      .bento-title { font-size: 16.5px; }
+      .bento-hook { font-size: 13.5px; }
+
+      .reader-section { padding: 0 12px 48px; }
+      .mobile-rail {
+        position: sticky;
+        top: 52px;
+        z-index: 90;
+        background: color-mix(in srgb, var(--bg) 94%, transparent);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        padding: 8px 2px 10px;
+        margin: 0 -2px 12px;
+        border-bottom: 1px solid var(--line);
+        scrollbar-width: none;
+      }
+      .mobile-rail::-webkit-scrollbar { display: none; }
+      .mob-chip { padding: 6px 11px; font-size: 12.5px; }
+      .reader-article { padding: 20px 15px; border-radius: 16px; }
+      .art-kicker { font-size: 11px; flex-wrap: wrap; gap: 5px; }
+      .art-title { font-size: 22px; line-height: 1.3; }
+      .art-tldr { padding: 13px 14px; font-size: 13.8px; }
+      .art-prose { font-size: 15.5px; line-height: 1.82; }
+      .ed-h3 { font-size: 18px; margin-top: 28px; }
+      .ed-h4 { font-size: 15.5px; }
+      .ed-figure { margin: 18px -4px; border-radius: 12px; }
+      .ed-fig-zoom { opacity: 0.92; font-size: 11px; padding: 3px 8px; }
+      .ed-table-wrap { margin: 16px -4px; border-radius: 10px; -webkit-overflow-scrolling: touch; }
+      .ed-table th, .ed-table td { padding: 9px 10px; font-size: 13px; }
       .pager-next { text-align: left; }
-      .reader-article { padding: 22px 16px; border-radius: 16px; }
-      .control-bar { padding: 10px 12px; }
-      .seg-btn { padding: 6px 11px; font-size: 13px; }
-      .hero-metrics { gap: 16px; }
-      .theme-btn { padding: 4px 8px; }
-      .search-trigger .kbd { display: none; }
+      .pager-btn { padding: 13px 14px; }
+
+      .workbench-section { padding: 36px 14px 48px; }
+      .wb-card { padding: 18px 15px; border-radius: 16px; }
+      .wb-head h2 { font-size: 23px; }
+
+      .ed-footer { padding: 40px 14px 28px; }
+      .ft-qr-card { width: 100%; }
+      .ft-wordmark { font-size: clamp(22px, 6.2vw, 34px); margin: 26px 0 16px; }
+      .ft-bottom { flex-direction: column; gap: 6px; font-size: 12px; }
+
+      .lb-top { padding: 10px 12px; flex-wrap: wrap; gap: 8px; }
+      .lb-actions { gap: 6px; }
+      .lb-btn { padding: 6px 10px; font-size: 12px; }
+      .lb-stage { padding: 8px; }
+      .lb-caption { padding: 10px 14px 16px; font-size: 12.5px; }
     }
   </style>
 </head>
@@ -1986,12 +2116,12 @@
       </a>
 
       <div class="promo-right">
-        <div class="promo-api-row" aria-label="常用 API 推荐">
+        <div class="promo-api-row" aria-label="常用 API 工具">
           <a class="promo-api-card" href="https://www.aigocode.net/invite/CODE" target="_blank" rel="noopener noreferrer">
             <span class="promo-api-ico" aria-hidden="true">⚡</span>
             <span class="promo-api-text">
-              <span class="promo-api-name">AIGoCode 常用 API</span>
-              <span class="promo-api-sub">邀请通道 · aigocode.net/invite/CODE</span>
+              <span class="promo-api-name">AIGoCode API</span>
+              <span class="promo-api-sub">Claude / Codex 稳定直连</span>
             </span>
             <span class="promo-api-go" aria-hidden="true">↗</span>
           </a>
@@ -1999,7 +2129,7 @@
             <span class="promo-api-ico is-blue" aria-hidden="true">✦</span>
             <span class="promo-api-text">
               <span class="promo-api-name">HiAPI 聚合接口</span>
-              <span class="promo-api-sub">小伟专属 · hiapi.ai/invite/siuser</span>
+              <span class="promo-api-sub">主流大模型一站路由</span>
             </span>
             <span class="promo-api-go" aria-hidden="true">↗</span>
           </a>
@@ -2036,8 +2166,8 @@
           <path d="M13 18 30 3 18 29Z" fill="#1D4ED8"/>
           <path d="M13 18 18 29 12 24Z" fill="#EA580C"/>
         </svg>
-        <span class="brand-name">小伟手记</span>
-        <span class="brand-tag">公开完整精读版</span>
+        <span class="brand-name">出海笔记</span>
+        <span class="brand-tag">完整图文版</span>
       </a>
 
       <nav class="top-nav" aria-label="主导航">
@@ -2068,7 +2198,7 @@
         <div class="hero-eyebrow">2026.12.13 · 深圳 · 全天 + 晚场完整实录</div>
         <h1 id="cover-title">第七届哥飞出海大会<br><span class="hl">会后深度图文手记</span></h1>
         <p class="hero-lead">
-          完整通读 31 万字飞书双轨妙记、8 份逐场录音与晚场实录，深度拆解为 <strong>9 万字、15 篇书刊级长文</strong>，附交互算例与 60 分钟实操工作台。先扫卡片抓全局，再点进任意一场逐字沉浸精读。
+          完整通读 31 万字双轨实录、微信群实拍与 718 张官方云相册，深度拆解为 <strong>9 万字、15 篇书刊级长文与 81 张核验实拍图</strong>。先扫卡片抓全局，再点进任意一场逐字沉浸精读。
         </p>
         <div class="hero-actions">
           <button type="button" class="btn-primary" id="hero-start-read">开始沉浸精读 →</button>
@@ -2077,33 +2207,30 @@
         </div>
         <div class="hero-metrics">
           <div class="hm-item"><span class="hm-val">9.0 万字</span><span class="hm-lbl">15 篇逐场深度拆解</span></div>
-          <div class="hm-item"><span class="hm-val">15 篇</span><span class="hm-lbl">全天 + 晚场完整拆解</span></div>
+          <div class="hm-item"><span class="hm-val">81 张</span><span class="hm-lbl">微信实拍 + 云相册直拍</span></div>
           <div class="hm-item"><span class="hm-val">31 万字</span><span class="hm-lbl">原始双轨与晚场源材</span></div>
         </div>
       </div>
 
       <div class="hero-visual">
-        <img class="hero-visual-main" src="assets/banner.jpg" alt="第七届哥飞出海大会官方直播主视觉" data-lightbox-src="assets/banner.jpg" data-lightbox-cap="第七届哥飞出海大会（2026 年冬·深圳）官方直播主视觉横幅" data-lightbox-meta="官方大会主视觉 · 1920×1080" />
-        <div class="hero-visual-strip hero-visual-strip-public">
-          <button type="button" class="hero-mini-card" data-jump-chapter="03" aria-label="跳转 Sunday 找词闭环">
-            <span class="hmc-num">03</span>
-            <span class="hmc-title">Sunday 四向选词</span>
-            <span class="hmc-sub">3,662 词 / 软柿子</span>
+        <img class="hero-visual-main" src="assets/photos/alltuu_00_banner.jpg" alt="第七届哥飞出海大会官方直播主视觉" data-lightbox-src="assets/photos/alltuu_00_banner.jpg" data-lightbox-cap="第七届哥飞出海大会（2026 年冬·深圳）官方直播主视觉横幅" data-lightbox-meta="官方大会主视觉 · 1920×1080" />
+        <div class="hero-visual-strip">
+          <button type="button" class="hero-mini" data-jump-chapter="03" aria-label="跳转 Sunday 找词闭环">
+            <img src="assets/photos/alltuu_03_sunday_loop_hd.jpg" alt="Sunday 找词闭环" />
+            <span>03 Sunday</span>
           </button>
-          <button type="button" class="hero-mini-card" data-jump-chapter="05" aria-label="跳转大罗 GEO 八技巧">
-            <span class="hmc-num">05</span>
-            <span class="hmc-title">大罗 GEO 八技巧</span>
-            <span class="hmc-sub">引用 +42% / CCBot</span>
+          <button type="button" class="hero-mini" data-jump-chapter="05" aria-label="跳转大罗 AI 爬虫矩阵">
+            <img src="assets/photos/alltuu_05_daluo_crawler_matrix_hd.jpg" alt="大罗 AI 爬虫矩阵" />
+            <span>05 大罗 GEO</span>
           </button>
-          <button type="button" class="hero-mini-card" data-jump-chapter="12" aria-label="跳转晚场 Galen 与哥飞">
-            <span class="hmc-num">12</span>
-            <span class="hmc-title">Galen & 哥飞实操</span>
-            <span class="hmc-sub">CAC 反转 / 2,600 万 PV</span>
+          <button type="button" class="hero-mini" data-jump-chapter="12" aria-label="跳转晚场 Galen 与哥飞">
+            <img src="assets/photos/alltuu_12_galen_first_ad_budget.jpg" alt="晚场 Galen 广告与哥飞实操" />
+            <span>12 晚场新增</span>
           </button>
         </div>
         <div class="hero-visual-note">
-          <span>含 Galen 矢量模型 · 辛普森悖论滑块</span>
-          <span>快捷键 / 搜索 · ← / → 翻章</span>
+          <span>任意实拍图均可点击无损放大</span>
+          <span>支持键盘 ← / → 切换</span>
         </div>
       </div>
     </div>
@@ -2131,15 +2258,10 @@
       
 <article class="bento-card" data-chapter-idx="0" data-chapter-id="sec-opening" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 开场与上午赞助：全天真实场次、开场基调与美日收款真相">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#1D4ED8;--poster-bg:#EFF6FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">开场与全球收款真相</span>
-    <span class="poster-big-num" aria-hidden="true">00</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">2 处现场调序 · 4 场赞助索引</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/00_opening_hall_full.jpg" alt="全天真实场次、开场基调与美日收款真相" loading="lazy" decoding="async" />
     <span class="bento-num">00</span>
-    <span class="bento-imgs">11 分钟</span>
+    <span class="bento-imgs">5 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2157,15 +2279,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="1" data-chapter-id="topic-loki" data-roles="beginner practitioner" tabindex="0" role="button" aria-label="阅读 Loki Yan：SEO 的前世今生：为什么有了 AI，好内容反而更贵？">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#0F766E;--poster-bg:#F0FDFA;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">SEO 十五年与算法清洗</span>
-    <span class="poster-big-num" aria-hidden="true">01</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">5 条恢复标准 · 3 起反面死因</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/01_loki_march_2024_core.jpg" alt="SEO 的前世今生：为什么有了 AI，好内容反而更贵？" loading="lazy" decoding="async" />
     <span class="bento-num">01</span>
-    <span class="bento-imgs">15 分钟</span>
+    <span class="bento-imgs">4 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2183,15 +2300,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="2" data-chapter-id="topic-iris" data-roles="beginner practitioner" tabindex="0" role="button" aria-label="阅读 生姜 Iris：软件出海 0→1：没有产品价值，就没有增长">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#B45309;--poster-bg:#FFFBEB;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">软件出海 0→1 与访谈</span>
-    <span class="poster-big-num" aria-hidden="true">02</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">1,800 场访谈 · 官网三屏公式</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/02_iris_heygen_story.jpg" alt="软件出海 0→1：没有产品价值，就没有增长" loading="lazy" decoding="async" />
     <span class="bento-num">02</span>
-    <span class="bento-imgs">15 分钟</span>
+    <span class="bento-imgs">5 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2209,15 +2321,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="3" data-chapter-id="topic-sunday" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 Sunday：从算法建模到“云上站”：两次月入万刀的选词系统">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#1D4ED8;--poster-bg:#EEF2FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">四向对称选词图模型</span>
-    <span class="poster-big-num" aria-hidden="true">03</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">3,662 词 / 1,981 站 · 四向找词图</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_03_sunday_loop_hd.jpg" alt="从算法建模到“云上站”：两次月入万刀的选词系统" loading="lazy" decoding="async" />
     <span class="bento-num">03</span>
-    <span class="bento-imgs">13 分钟</span>
+    <span class="bento-imgs">7 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2235,15 +2342,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="4" data-chapter-id="topic-scarlett" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 Scarlett 嘉哥：2027 免费高意向流量：社媒 SEO 与大模型引用">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#C2410C;--poster-bg:#FFF7ED;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">社媒 SEO × 大模型引用</span>
-    <span class="poster-big-num" aria-hidden="true">04</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">3–4h 出词 · 6 处埋词 · 收藏 ≥2%</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_04_scarlett_overview_hd.jpg" alt="2027 免费高意向流量：社媒 SEO 与大模型引用" loading="lazy" decoding="async" />
     <span class="bento-num">04</span>
-    <span class="bento-imgs">12 分钟</span>
+    <span class="bento-imgs">7 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2261,15 +2363,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="5" data-chapter-id="topic-roger" data-roles="practitioner hackathon" tabindex="0" role="button" aria-label="阅读 大罗 Roger：提高 AI 引用与推荐的八个硬核技巧">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#4338CA;--poster-bg:#EEF2FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">GEO 八技巧与爬虫矩阵</span>
-    <span class="poster-big-num" aria-hidden="true">05</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">十家爬虫矩阵 · 引用率 +42%</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_05_daluo_crawler_matrix_hd.jpg" alt="提高 AI 引用与推荐的八个硬核技巧" loading="lazy" decoding="async" />
     <span class="bento-num">05</span>
-    <span class="bento-imgs">13 分钟</span>
+    <span class="bento-imgs">8 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2287,15 +2384,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="6" data-chapter-id="topic-ting" data-roles="practitioner" tabindex="0" role="button" aria-label="阅读 听：如何把下滑老站拉回前高：把 99% 免费用户变成 SEO 燃料">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#047857;--poster-bg:#ECFDF5;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">99% 免费用户反哺排名</span>
-    <span class="poster-big-num" aria-hidden="true">06</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">停留 2:30→5:00 · 内页曝光 14.72%</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_06_ting_worth_heavy_hd.jpg" alt="如何把下滑老站拉回前高：把 99% 免费用户变成 SEO 燃料" loading="lazy" decoding="async" />
     <span class="bento-num">06</span>
-    <span class="bento-imgs">11 分钟</span>
+    <span class="bento-imgs">6 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2313,15 +2405,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="7" data-chapter-id="topic-buwan" data-roles="practitioner hackathon" tabindex="0" role="button" aria-label="阅读 不晚（调序茶歇前）：老词挖掘 8 法、12 步看站与转化率下钻拆解">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#7C3AED;--poster-bg:#F5F3FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">老词 8 法与 12 步看站</span>
-    <span class="poster-big-num" aria-hidden="true">07</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">12 步看站 · 新词 vs 老词</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/07_buwan_new_vs_old_FULL.jpg" alt="老词挖掘 8 法、12 步看站与转化率下钻拆解" loading="lazy" decoding="async" />
     <span class="bento-num">07</span>
-    <span class="bento-imgs">13 分钟</span>
+    <span class="bento-imgs">7 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2339,15 +2426,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="8" data-chapter-id="topic-leilei" data-roles="practitioner hackathon" tabindex="0" role="button" aria-label="阅读 leilei 磊磊（调序茶歇后）：每天工作 1 小时：两人 $2,310 万 ARR AI 原生公司的工程护城河">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#0F172A;--poster-bg:#F1F5F9;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">2 人 $2,310 万 ARR</span>
-    <span class="poster-big-num" aria-hidden="true">08</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">$2,310 万 ARR · 1,500 元一日下 EIN</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/08_leilei_hard_product.jpg" alt="每天工作 1 小时：两人 $2,310 万 ARR AI 原生公司的工程护城河" loading="lazy" decoding="async" />
     <span class="bento-num">08</span>
-    <span class="bento-imgs">11 分钟</span>
+    <span class="bento-imgs">6 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2365,15 +2447,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="9" data-chapter-id="topic-mark" data-roles="practitioner" tabindex="0" role="button" aria-label="阅读 Mark 高鹏远：AI 赋能 B2B 外贸主动获客：Lookalike 与防封自动化">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#0369A1;--poster-bg:#F0F9FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">B2B 外贸主动获客引擎</span>
-    <span class="poster-big-num" aria-hidden="true">09</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">200 人以下 SME · 防封频控参数</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/09_mark_lookalike.jpg" alt="AI 赋能 B2B 外贸主动获客：Lookalike 与防封自动化" loading="lazy" decoding="async" />
     <span class="bento-num">09</span>
-    <span class="bento-imgs">7 分钟</span>
+    <span class="bento-imgs">3 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2391,15 +2468,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="10" data-chapter-id="topic-susu" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 苏苏：拆选品、提转化：从千刀单品到万刀+单品的 4.3× 全复盘">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#BE123C;--poster-bg:#FFF1F2;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">常青树×黑马与转化 4.3×</span>
-    <span class="poster-big-num" aria-hidden="true">10</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">转化 4.3× · 结账 4%→8% · 停留翻倍</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/10_susu_43x_checkout_4to8.jpg" alt="拆选品、提转化：从千刀单品到万刀+单品的 4.3× 全复盘" loading="lazy" decoding="async" />
     <span class="bento-num">10</span>
-    <span class="bento-imgs">13 分钟</span>
+    <span class="bento-imgs">10 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2417,15 +2489,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="11" data-chapter-id="topic-yanjiao" data-roles="practitioner" tabindex="0" role="button" aria-label="阅读 颜姣 Iris（日场提前加场）：大多数 AI 公司，应该认真考虑卖掉（含哥飞 2,600 万 PV 品牌词夺回）">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#9333EA;--poster-bg:#FAF5FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">AI 公司并购与品牌夺回</span>
-    <span class="poster-big-num" aria-hidden="true">11</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">3.9× 全现金 · 12–18 月黄金窗</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/11_yanjiao_300k_to_5m_39x.jpg" alt="大多数 AI 公司，应该认真考虑卖掉（含哥飞 2,600 万 PV 品牌词夺回）" loading="lazy" decoding="async" />
     <span class="bento-num">11</span>
-    <span class="bento-imgs">10 分钟</span>
+    <span class="bento-imgs">6 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2443,15 +2510,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="12" data-chapter-id="topic-galen" data-roles="beginner practitioner" tabindex="0" role="button" aria-label="阅读 Galen 船长（晚场 01）：AI 产品出海，第一笔 $1,000 广告费应该怎么花？">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#EA580C;--poster-bg:#FFF7ED;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">第一笔 $1,000 广告费</span>
-    <span class="poster-big-num" aria-hidden="true">12</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">CAC 反低 40% · 20% 扩量红线</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_12_galen_first_ad_budget.jpg" alt="AI 产品出海，第一笔 $1,000 广告费应该怎么花？" loading="lazy" decoding="async" />
     <span class="bento-num">12</span>
-    <span class="bento-imgs">8 分钟</span>
+    <span class="bento-imgs">2 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2469,15 +2531,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="13" data-chapter-id="topic-gefei" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 哥飞晚场实操（晚场 02）：2.5 小时全流程实操：降临日历真相、15 分钟建站与 Hackathon 规则">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#1D4ED8;--poster-bg:#EFF6FF;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">2,600 万 PV 与 15 分钟建站</span>
-    <span class="poster-big-num" aria-hidden="true">13</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">2,600 万 PV · 15 分钟建站 · 无人值守</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_12_gefei_newyear_app.jpg" alt="2.5 小时全流程实操：降临日历真相、15 分钟建站与 Hackathon 规则" loading="lazy" decoding="async" />
     <span class="bento-num">13</span>
-    <span class="bento-imgs">14 分钟</span>
+    <span class="bento-imgs">5 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2495,15 +2552,10 @@
 </article>
 <article class="bento-card" data-chapter-idx="14" data-chapter-id="sec-cross" data-roles="beginner practitioner hackathon" tabindex="0" role="button" aria-label="阅读 全天系统联动与深度思考：穿透 31 万字实录的第一性思考：4 大物种、5 条反共识与实战压测">
   
-  <div class="bento-media bento-poster" style="--poster-fg:#0B0F19;--poster-bg:#F8FAFC;">
-    <div class="poster-grid-bg" aria-hidden="true"></div>
-    <span class="poster-kicker">4 物种 · 5 反共识 · 压测</span>
-    <span class="poster-big-num" aria-hidden="true">14</span>
-    <div class="poster-bottom">
-      <span class="poster-kpi">4 大物种 · 5 反共识 · 6 张力 · 压测表</span>
-    </div>
+  <div class="bento-media">
+    <img src="assets/photos/alltuu_11_group_photo_wide.jpg" alt="穿透 31 万字实录的第一性思考：4 大物种、5 条反共识与实战压测" loading="lazy" decoding="async" />
     <span class="bento-num">14</span>
-    <span class="bento-imgs">15 分钟</span>
+    <span class="bento-imgs">0 图</span>
   </div>
   <div class="bento-body">
     <div class="bento-meta">
@@ -2540,7 +2592,7 @@
     <span class="rail-speaker">开场与上午赞助</span>
     <span class="rail-sub">开场 · 真实议程与收款数据</span>
   </span>
-  <span class="rail-badge">11m</span>
+  <span class="rail-badge">5</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="1" data-target-id="topic-loki" data-roles="beginner practitioner">
   <span class="rail-num">01</span>
@@ -2548,7 +2600,7 @@
     <span class="rail-speaker">Loki Yan</span>
     <span class="rail-sub">Loki · SEO 十五年与 AI 时代</span>
   </span>
-  <span class="rail-badge">15m</span>
+  <span class="rail-badge">4</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="2" data-target-id="topic-iris" data-roles="beginner practitioner">
   <span class="rail-num">02</span>
@@ -2556,7 +2608,7 @@
     <span class="rail-speaker">生姜 Iris</span>
     <span class="rail-sub">生姜 Iris · 软件全球化 0→1</span>
   </span>
-  <span class="rail-badge">15m</span>
+  <span class="rail-badge">5</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="3" data-target-id="topic-sunday" data-roles="beginner practitioner hackathon">
   <span class="rail-num">03</span>
@@ -2564,7 +2616,7 @@
     <span class="rail-speaker">Sunday</span>
     <span class="rail-sub">Sunday · 找词选词图模型</span>
   </span>
-  <span class="rail-badge">13m</span>
+  <span class="rail-badge">7</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="4" data-target-id="topic-scarlett" data-roles="beginner practitioner hackathon">
   <span class="rail-num">04</span>
@@ -2572,7 +2624,7 @@
     <span class="rail-speaker">Scarlett 嘉哥</span>
     <span class="rail-sub">Scarlett 嘉哥 · 社媒 SEO + GEO</span>
   </span>
-  <span class="rail-badge">12m</span>
+  <span class="rail-badge">7</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="5" data-target-id="topic-roger" data-roles="practitioner hackathon">
   <span class="rail-num">05</span>
@@ -2580,7 +2632,7 @@
     <span class="rail-speaker">大罗 Roger</span>
     <span class="rail-sub">大罗 Roger · GEO 实操八技巧</span>
   </span>
-  <span class="rail-badge">13m</span>
+  <span class="rail-badge">8</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="6" data-target-id="topic-ting" data-roles="practitioner">
   <span class="rail-num">06</span>
@@ -2588,7 +2640,7 @@
     <span class="rail-speaker">听</span>
     <span class="rail-sub">听 · 老站排名拉回实战</span>
   </span>
-  <span class="rail-badge">11m</span>
+  <span class="rail-badge">6</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="7" data-target-id="topic-buwan" data-roles="practitioner hackathon">
   <span class="rail-num">07</span>
@@ -2596,7 +2648,7 @@
     <span class="rail-speaker">不晚（调序茶歇前）</span>
     <span class="rail-sub">不晚 · 老词 8 法与转化下钻</span>
   </span>
-  <span class="rail-badge">13m</span>
+  <span class="rail-badge">7</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="8" data-target-id="topic-leilei" data-roles="practitioner hackathon">
   <span class="rail-num">08</span>
@@ -2604,7 +2656,7 @@
     <span class="rail-speaker">leilei 磊磊（调序茶歇后）</span>
     <span class="rail-sub">leilei 磊磊 · 两人 $2,310 万 ARR</span>
   </span>
-  <span class="rail-badge">11m</span>
+  <span class="rail-badge">6</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="9" data-target-id="topic-mark" data-roles="practitioner">
   <span class="rail-num">09</span>
@@ -2612,7 +2664,7 @@
     <span class="rail-speaker">Mark 高鹏远</span>
     <span class="rail-sub">Mark · AI 外贸主动获客</span>
   </span>
-  <span class="rail-badge">7m</span>
+  <span class="rail-badge">3</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="10" data-target-id="topic-susu" data-roles="beginner practitioner hackathon">
   <span class="rail-num">10</span>
@@ -2620,7 +2672,7 @@
     <span class="rail-speaker">苏苏</span>
     <span class="rail-sub">苏苏 · 选品与转化 4.3× 跃迁</span>
   </span>
-  <span class="rail-badge">13m</span>
+  <span class="rail-badge">10</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="11" data-target-id="topic-yanjiao" data-roles="practitioner">
   <span class="rail-num">11</span>
@@ -2628,7 +2680,7 @@
     <span class="rail-speaker">颜姣 Iris（日场提前加场）</span>
     <span class="rail-sub">颜姣 Iris · AI 公司并购退出</span>
   </span>
-  <span class="rail-badge">10m</span>
+  <span class="rail-badge">6</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="12" data-target-id="topic-galen" data-roles="beginner practitioner">
   <span class="rail-num">12</span>
@@ -2636,7 +2688,7 @@
     <span class="rail-speaker">Galen 船长（晚场 01）</span>
     <span class="rail-sub">Galen 船长 · 第一笔 $1,000 广告费</span>
   </span>
-  <span class="rail-badge">8m</span>
+  <span class="rail-badge">2</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="13" data-target-id="topic-gefei" data-roles="beginner practitioner hackathon">
   <span class="rail-num">13</span>
@@ -2644,7 +2696,7 @@
     <span class="rail-speaker">哥飞晚场实操（晚场 02）</span>
     <span class="rail-sub">哥飞 · 2,600 万 PV 复盘与 15 分钟建站</span>
   </span>
-  <span class="rail-badge">14m</span>
+  <span class="rail-badge">5</span>
 </button>
 <button type="button" class="rail-item" data-rail-idx="14" data-target-id="sec-cross" data-roles="beginner practitioner hackathon">
   <span class="rail-num">14</span>
@@ -2652,7 +2704,7 @@
     <span class="rail-speaker">全天系统联动与深度思考</span>
     <span class="rail-sub">全景 · 4 物种、5 反共识与业务压测</span>
   </span>
-  <span class="rail-badge">15m</span>
+  <span class="rail-badge">0</span>
 </button>
       </aside>
       <div class="reader-stage">
@@ -2665,7 +2717,7 @@
       <span>09:00 · 开场与赞助</span>
       <span class="art-dot">·</span>
       <span>预计阅读 11 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>5 张现场实拍</span>
     </div>
     <h2 class="art-title">全天真实场次、开场基调与美日收款真相</h2>
     <p class="art-speaker-line">主讲：<strong>开场与上午赞助</strong></p>
@@ -2676,7 +2728,10 @@
   </header>
 
   <div class="art-prose">
-    <h3 class="ed-h3">一、真实发生顺序 vs 官网原定议程（经双轨录音 + 晚场原文实证）</h3>
+    <figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_00_banner.jpg" data-lightbox-cap="第七届哥飞出海大会（2026 年冬·深圳）官方直播主视觉横幅与全赞助商阵容。" data-lightbox-meta="官方云相册直拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：第七届哥飞出海大会官方云相册主视觉横幅"><img src="assets/photos/alltuu_00_banner.jpg" alt="第七届哥飞出海大会官方云相册主视觉横幅" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">第七届哥飞出海大会（2026 年冬·深圳）官方直播主视觉横幅与全赞助商阵容。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/00_opening_main_stage.jpg" data-lightbox-cap="开场前主会场大屏展示第七届哥飞出海大会全嘉宾矩阵与“Build it. Ship it. Go global.”主题，下方并列展示全部 12 位嘉宾及哥飞本人头像。" data-lightbox-meta="现场高清实拍 · 1702×1276"><button type="button" class="ed-fig-btn" aria-label="放大查看：大会主屏幕全嘉宾阵列"><img src="assets/photos/00_opening_main_stage.jpg" alt="大会主屏幕全嘉宾阵列" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">开场前主会场大屏展示第七届哥飞出海大会全嘉宾矩阵与“Build it. Ship it. Go global.”主题，下方并列展示全部 12 位嘉宾及哥飞本人头像。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/00_opening_hall_full.jpg" data-lightbox-cap="上午 8:38 深圳宝安登喜路国际大酒店国际厅入座全景。因门票售罄且仍有大量群友坚持参会，哥飞太太关子女士临时通过美团紧急采购一批“广东经典红色塑料省凳”加在后排。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：开场前主会场满座全景"><img src="assets/photos/00_opening_hall_full.jpg" alt="开场前主会场满座全景" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">上午 8:38 深圳宝安登喜路国际大酒店国际厅入座全景。因门票售罄且仍有大量群友坚持参会，哥飞太太关子女士临时通过美团紧急采购一批“广东经典红色塑料省凳”加在后排。</span></figcaption></figure>
+<h3 class="ed-h3">一、真实发生顺序 vs 官网原定议程（经双轨录音 + 晚场原文实证）</h3>
 <p class="ed-p">很多没到场的读者只看官网海报，很容易按旧顺序理解全天脉络。经逐行核对全天双轨录音实录 及新发现的晚场一手转写 <code class="inline-code">2026-12-13 20-08-21_原文(1).md</code>，现场共有两处关键调序：</p>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>变动节点</th><th>官网原定议程</th><th>现场真实发生情况</th><th>直接实证依据</th></tr></thead><tbody><tr><td><strong>下午茶歇前后互换</strong></td><td>15:25 先 <code class="inline-code">leilei 磊磊</code>，茶歇后 16:15 再 <code class="inline-code">不晚</code></td><td>磊磊正在赶往会场途中，主持明确宣布调序：<strong>不晚提前到茶歇前登台，磊磊调至茶歇后</strong></td><td>现场双轨录音实录核实</td></tr><tr><td><strong>并购分享提前加场</strong></td><td>晚场 20:25 颜姣 Iris《大多数 AI 公司，应该认真考虑卖掉》</td><td>下午主议程提前收官，哥飞临时提议请颜姣<strong>提前到日场全员大合影前</strong>讲完</td><td>现场双轨录音实录核实</td></tr><tr><td><strong>晚场真实流程实证</strong></td><td>旧版无晚场录音，无法确认晚间是否重讲并购</td><td>晚间录音证实：<strong>Galen 船长分享完后直接切入哥飞 2.5 小时现场实操</strong>与第四届 Hackathon 规则公布，晚间未重讲并购</td><td>晚场原文 L1–787 + 官方云相册 <code class="inline-code">A029</code>/<code class="inline-code">A014</code>/<code class="inline-code">A007</code></td></tr></tbody></table></div>
 <h3 class="ed-h3">二、哥飞开场定调：为什么 2026 年 AI 时代，拉开差距的不是代码而是节奏？</h3>
@@ -2690,6 +2745,7 @@
 <h3 class="ed-h3">三、上午赞助商深度拆解（中性记录台上干货与数据口径，不作商业背书）</h3>
 <p class="ed-p">两场上午赞助商并非纯硬广，反而抛出了极具实操价值的<strong>蓝海 API 切口</strong>与<strong>数十万笔真实跨境支付漏损数据</strong>——值得单独拆开细看：</p>
 <h4 class="ed-h4">1. 火山引擎</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_00_volc_seed21.jpg" data-lightbox-cap="火山引擎 Max 展示豆包 Seed 2.1 视觉语言模型（VLM）的两大非红海落地场景——批量 PDF 扫描件结构化入库与具身智能长视频动作打标。" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：火山引擎豆包Seed 2.1视觉语言模型VLM实景"><img src="assets/photos/alltuu_00_volc_seed21.jpg" alt="火山引擎豆包Seed 2.1视觉语言模型VLM实景" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">火山引擎 Max 展示豆包 Seed 2.1 视觉语言模型（VLM）的两大非红海落地场景——批量 PDF 扫描件结构化入库与具身智能长视频动作打标。</span></figcaption></figure>
 <p class="ed-p">Max 开门见山点破了一个现实：<strong>现在所有 API 中转站和工具站都在卷视频生成（Seedance）价格战，利润已经杀穿红海</strong>。因此他整场演讲刻意没推 Seedance，而是亮出了客户池里正在闷声发财的 <strong>4 个低内卷切口</strong>：</p>
 <ul class="ed-list">
 <li><strong>切口一：文本与视觉理解（Seed 2.1 Lite）吃 B2B 结构化与具身打标</strong></li>
@@ -2706,6 +2762,7 @@
 <li><em>边界提示：以上成本比例与榜单指标均为厂商台上自述，落地前务必拿自己业务的 50 条真实样本（参考下午 Google Cloud 时飞的评测法）做盲测对比。</em></li>
 </ul>
 <h4 class="ed-h4">2. Waffo</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_00_waffo_top10_markets.jpg" data-lightbox-cap="Waffo Eric 褚泳成《转化率最高的市场，不一定最赚钱》Top 10 买家市场精确数据表，直观印证“选市场别只看流量，要看一个访客值多少钱”。" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：Waffo Top 10买家市场流量收入与转化率官方大屏"><img src="assets/photos/alltuu_00_waffo_top10_markets.jpg" alt="Waffo Top 10买家市场流量收入与转化率官方大屏" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Waffo Eric 褚泳成《转化率最高的市场，不一定最赚钱》Top 10 买家市场精确数据表，直观印证“选市场别只看流量，要看一个访客值多少钱”。</span></figcaption></figure>
 <p class="ed-p">Waffo 已服务超过 2 万家 AI/SaaS 公司与开发者，支持 100+ 地区、135+ 币种与 500+ 支付方式。Eric 拿平台<strong>数十万笔真实交易统计</strong>，把开发者“流量来了却没收到钱”的暗坑拆得明明白白：</p>
 <ol class="ed-ol">
 <li><strong>接好支付后多久能出第一单？</strong> 平台中位数是 <strong>4 天左右</strong>，最快 2 分钟，<strong>60%+ 的开发者一周内拿到第一笔真实订单</strong>——核心建议是“<strong>先商业化，再打磨</strong>”（从 Vibe Coding 走向 Vibe Selling），切忌憋着打磨半年却没验证海外用户到底愿不愿意掏钱。</li>
@@ -2752,7 +2809,7 @@
       <span>日场 01 · 09:35</span>
       <span class="art-dot">·</span>
       <span>预计阅读 15 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>4 张现场实拍</span>
     </div>
     <h2 class="art-title">SEO 的前世今生：为什么有了 AI，好内容反而更贵？</h2>
     <p class="art-speaker-line">主讲：<strong>Loki Yan</strong></p>
@@ -2818,15 +2875,18 @@
 <li><strong>核心趋势数据</strong>：美国当前 SEO 招聘中 <strong>67% 的 JD 已明确提及 AI 搜索</strong>，GEO/AEO 相关岗位同比大涨 <strong>39%</strong>，且带 AI 搜索要求的薪资显著更高。好消息是：<strong>这个赛道在国外也没有所谓“十年专家”，所有人都站在同一起跑线上</strong>！</li>
 </ul>
 <h3 class="ed-h3">五、谷歌算法十五年演化全景：为什么旧套路全部死透了？</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/01_loki_march_2024_core.jpg" data-lightbox-cap="Loki 梳理 Google 2024 年 3 月核心更新——Helpful Content 并入每日运行的核心算法，并新增三条垃圾政策：规模化内容滥用、站点声誉滥用、过期域名滥用。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：2024年3月核心更新三类垃圾政策"><img src="assets/photos/01_loki_march_2024_core.jpg" alt="2024年3月核心更新三类垃圾政策" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">Loki 梳理 Google 2024 年 3 月核心更新——Helpful Content 并入每日运行的核心算法，并新增三条垃圾政策：规模化内容滥用、站点声誉滥用、过期域名滥用。</span></figcaption></figure>
 <p class="ed-p">理解历史算法不是背名词，而是看懂<strong>谷歌工程师过去 15 年一直在堵哪些投机漏洞</strong>：</p>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>年份</th><th>算法 / 政策里程碑</th><th>打击对象与底层规则</th><th>对 2026 出海建站的实战约束</th></tr></thead><tbody><tr><td><strong>2011</strong></td><td><strong>Panda（熊猫）</strong></td><td>内容农场、采集站、薄内容、低质联盟页</td><td><strong>低质页面一多会拖垮整站</strong>；别一口气程序化生成几万个水页，一夜归零并非偶然</td></tr><tr><td><strong>2012 / 2016</strong></td><td><strong>Penguin（企鹅）</strong></td><td>买垃圾外链、PBN 站群、精准匹配锚文本刷排名（2016 并入核心）</td><td>靠无脑堆高数量垃圾外链的时代早结束了</td></tr><tr><td><strong>2013</strong></td><td><strong>Hummingbird（蜂鸟）</strong></td><td>一页硬塞 1,000 个关键词堆砌</td><td>搜索转向语义意图匹配，写给机器看的堆词页必死</td></tr><tr><td><strong>2015 / 2018</strong></td><td><strong>Mobilegeddon + Mobile-First Indexing</strong></td><td>独立 <code class="inline-code">m.</code> 手机站、非响应式站点、移动端隐藏桌面内容</td><td><strong>谷歌只看手机端页面</strong>！欧美所有正经 SEO 站点已彻底淘汰 <code class="inline-code">m.</code> 站，移动端必须完整展示所有核心内容</td></tr><tr><td><strong>2018</strong></td><td><strong>Medic / YMYL</strong></td><td>无专业资质的医疗、健康、保健品、金融、法律内容站</td><td>涉及钱与命的赛道必须极高 <strong>E-E-A-T</strong>（多出的 E 是真实 Experience），无真资质/真作者别硬碰</td></tr><tr><td><strong>2021</strong></td><td><strong>Core Web Vitals</strong></td><td>加载极慢、布局乱跳的笨重老站</td><td>极卷赛道前排 CWV 全极高；老站重构成本极贵，<strong>新站 Day 0 用现代框架直接做到位最省钱</strong></td></tr><tr><td><strong>2022–2023</strong></td><td><strong>HCU（有用内容更新）</strong></td><td>“为搜索引擎写的评测站”（如不懂产品硬写 Best Credit Card/Shaver）、早期批量 AI 水文</td><td>2023 年 9 月屠杀大半内容联盟站，纯按关键词密度凑文章的打法正式退场</td></tr><tr><td><strong>2024.03</strong></td><td><strong>核心更新 + 三条垃圾政策</strong></td><td>① 规模化内容滥用；② 站点声誉滥用（寄生大站子目录）；③ 过期域名滥用（泰国灰帽圈最爱买疫情倒闭公司老域名）</td><td>HCU 正式并入<strong>每日运行的核心算法</strong>，三条黑灰帽路全部写进官方垃圾政策</td></tr><tr><td><strong>2024–2026</strong></td><td><strong>AI Overview / AI Mode / 12 月更新</strong></td><td>浅层信息问答词点击暴跌</td><td>必须同时面向 <strong>SEO + GEO + Agent</strong> 做整体可发现度建设</td></tr></tbody></table></div>
 <h3 class="ed-h3">六、三起惨烈真实死案 + “有了 AI，做内容成本反而更高”的五条铁律</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/01_loki_ai_content_cost.jpg" data-lightbox-cap="Loki 全场最扎心的一页反转——以前谷歌不那么要求细节，如今 AI 让通用内容边际成本归零，搜索系统反而把门槛抬到了“只有真实一手经验才值钱”。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：有了AI做内容的成本反而更高了"><img src="assets/photos/01_loki_ai_content_cost.jpg" alt="有了AI做内容的成本反而更高了" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">Loki 全场最扎心的一页反转——以前谷歌不那么要求细节，如今 AI 让通用内容边际成本归零，搜索系统反而把门槛抬到了“只有真实一手经验才值钱”。</span></figcaption></figure>
 <p class="ed-p">Loki 说，<strong>只有真正经历过整站被 K 并且做完完整 Recovery（恢复）的人，才算硬核 SEO</strong>。他现场复盘了三起触目惊心的真实案例：</p>
 <ol class="ed-ol">
 <li><strong>死案一：HCU 打击后“方向错配致死”</strong>：一个曾经价值<strong>数千万欧元</strong>的大型网站在 2024 年遭 HCU 一锤打到几乎归零。团队误以为“排名掉了是因为权重不够”，跑来找 Loki 疯狂买高权重外链。Loki 拿出 Ahrefs 曲线直接看傻眼——<strong>外链一路飙升，自然流量一路归零</strong>。病根是内容同质化，却拼命吃外链补药，彻底治死。</li>
 <li><strong>死案二：寄生 SEO 遭手动惩罚（Manual Action）</strong>：美国顶级媒体 <strong>Forbes Advisor</strong> 将子目录外包给第三方公司运营并五五分成，因触发 Site Reputation Abuse 吃到谷歌手动惩罚，<strong>至今未能恢复</strong>。Loki 坦白自己当年就曾是这类合作里的“第三方”，合作大站同样被 K，而他亲手走完了整个申诉与恢复流程。</li>
 <li><strong>死案三：AIGC Algorithm Penalty</strong>：圈内一家自然流量巅峰达 <strong>120 万</strong> 的内容站，因大规模滥用 AI 批量产出通用内容被算法惩罚，至今无法恢复。</li>
 </ol>
+<figure class="ed-figure" data-lightbox-src="assets/photos/01_loki_non_homogeneous_5.jpg" data-lightbox-cap="Loki 用自己亲历“站点声誉滥用恢复”的真实经历，演示什么是“AI 写不出来的非同质化干货”——全是一手踩坑细节。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：非同质化内容五条硬性恢复标准"><img src="assets/photos/01_loki_non_homogeneous_5.jpg" alt="非同质化内容五条硬性恢复标准" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">Loki 用自己亲历“站点声誉滥用恢复”的真实经历，演示什么是“AI 写不出来的非同质化干货”——全是一手踩坑细节。</span></figcaption></figure>
 <p class="ed-p"><strong>怎么区分“AI 同质化水文”和“谷歌愿意给排名的真内容”？</strong> Loki 直接把同一话题写成两个版本现场对比：</p>
 <ul class="ed-list">
 <li><em>AI 同质化水文</em>：“站点声誉滥用是谷歌垃圾政策的一部分，指第三方借主站权重获客，网站应保证内容质量并定期审核。”——正确、废话、任何人都能生成，<strong>谷歌和 AI 都不稀罕</strong>。</li>
@@ -2840,6 +2900,7 @@
 <li>严守<strong>站点主题焦点（Site Focus）</strong>——做 SEO 的站绝不能跨界乱写医疗评测，否则拉低全站信任度。</li>
 </ol>
 <h3 class="ed-h3">七、终局视野：Personal Agents 与 Agentic Commerce</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/01_loki_agentic_commerce.jpg" data-lightbox-cap="从传统 SEO 跨向 Discoverability（可被发现度），2026 美国黑五已有大量消费者直接通过 Personal Agent 完成比价与下单（Agentic Commerce / UCP 协议），网站未来必须同时服务 Google、LLM 与自主行动的 AI Agent。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：Personal Agents与Agentic Commerce趋势"><img src="assets/photos/01_loki_agentic_commerce.jpg" alt="Personal Agents与Agentic Commerce趋势" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">从传统 SEO 跨向 Discoverability（可被发现度），2026 美国黑五已有大量消费者直接通过 Personal Agent 完成比价与下单（Agentic Commerce / UCP 协议），网站未来必须同时服务 Google、LLM 与自主行动的 AI Agent。</span></figcaption></figure>
 <h3 class="ed-h3">八、深度思辨、适用前提与分角色实操</h3>
 <ul class="ed-list">
 <li><strong>跨场深度碰撞（Loki × Sunday × 哥飞 × 大罗）</strong>：</li>
@@ -2866,7 +2927,7 @@
       <span>日场 02 · 10:15</span>
       <span class="art-dot">·</span>
       <span>预计阅读 15 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>5 张现场实拍</span>
     </div>
     <h2 class="art-title">软件出海 0→1：没有产品价值，就没有增长</h2>
     <p class="art-speaker-line">主讲：<strong>生姜 Iris</strong></p>
@@ -2886,6 +2947,7 @@
 <li><strong>第三段（2025.06 至今一人公司 OPC）</strong>：专注陪跑融资 300 万–1,500 万美金的全球化团队（4–12 个月里已有 3–4 个从 0 冲到数百万至上千万美金商业化），线下小班 Workshop（20 人以内）办到第 7 期，沉淀了 25 份超 20 万字 Pre-A 增长手册。最难得的是，2026 年她自己亲手做了个小产品（Annie Rave）1.0 版，<strong>亲自做两场用户访谈被用户骂到痛哭流涕</strong>——这让她彻底理解了 Founder 的 Ego（自尊执念），也更坚定了一句话：<strong>“坦诚面对自己和市场信号，是创业最难但也最值钱的能力。”</strong></li>
 </ol>
 <h3 class="ed-h3">二、软件出海的底层认知：为什么要出海？为什么别只盯着美国？</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/02_iris_why_global_arr.jpg" data-lightbox-cap="Bitly 只做“长链变短链”这一件极其微小的事，不到 300 人做到 1 亿美元 ARR——证明全球市场足以把任何垂直子功能养出巨额现金流。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：为什么要出海与Bitly一亿美金ARR案例"><img src="assets/photos/02_iris_why_global_arr.jpg" alt="为什么要出海与Bitly一亿美金ARR案例" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">Bitly 只做“长链变短链”这一件极其微小的事，不到 300 人做到 1 亿美元 ARR——证明全球市场足以把任何垂直子功能养出巨额现金流。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>市场天花板与全球付费升级</strong>：像 <strong>Bitly</strong> 这样只做短链的小工具，只要把垂直场景和上下游集成做到极致，不到 300 人也能做到 <strong>$100M ARR</strong>。同时，不仅海外用户，2026 年连国内会翻墙的 AI 重度用户付费意愿都在明显拉升（部分产品 LTV 达数百美金）。</li>
 <li><strong>打破两大经典误区</strong>：</li>
@@ -2905,7 +2967,11 @@
 <li><strong>奇绩创坛合伙人 Max 嘱托必须讲清的“适配边界”</strong>：并不是所有团队都适合出海。<strong>全球需求高度一致的产品</strong>（如 PPT、文档、表格、开发者工具、开源软件——因为全世界打工人都在做同样的苦活）最适合 Day 0 全球化；而强依赖国内政商/高校/本地关系网络的“资源型创业”则不适合。<strong>一句话：产品力越强，越适合出海。</strong></li>
 </ol>
 <h3 class="ed-h3">三、HeyGen 从 0 到 $100M ARR 的“三准则 × 三禁忌”完整复盘</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/02_iris_heygen_story.jpg" data-lightbox-cap="HeyGen 早期没有任何烧钱买量——先在“全球闲鱼” Fiverr 开店以 $30 抢 $100 的视频剪辑单（首月交付 30 单验证刚需），随后半年狂做 1,800 场用户访谈（Founder 亲做 973 场），硬生生把注册到付费压进 3 分钟。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：HeyGen早期Fiverr接单与1800场访谈"><img src="assets/photos/02_iris_heygen_story.jpg" alt="HeyGen早期Fiverr接单与1800场访谈" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">HeyGen 早期没有任何烧钱买量——先在“全球闲鱼” Fiverr 开店以 $30 抢 $100 的视频剪辑单（首月交付 30 单验证刚需），随后半年狂做 1,800 场用户访谈（Founder 亲做 973 场），硬生生把注册到付费压进 3 分钟。</span></figcaption></figure>
 <p class="ed-p">Iris 把 HeyGen 与她陪跑 80+ 项目提炼出的产品铁律，浓缩为一一对应的 <strong>“三个行动准则”与“三个致命禁忌”</strong>：</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/02_iris_key_metric_focus.jpg" data-lightbox-cap="行动准则 3——“真正的进步源于专注，而非数量。” 很多 Founder 每周冒出 10 个点子，最后每个功能都浅尝辄止。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：优先处理能撬动关键指标的要事"><img src="assets/photos/02_iris_key_metric_focus.jpg" alt="优先处理能撬动关键指标的要事" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">行动准则 3——“真正的进步源于专注，而非数量。” 很多 Founder 每周冒出 10 个点子，最后每个功能都浅尝辄止。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/02_iris_no_complete_product.jpg" data-lightbox-cap="致命禁忌 2——“不要追求完整的产品。” 如果你觉得必须把 UX 打磨完美才敢上线，往往正在解决一个根本不存在的伪需求。" data-lightbox-meta="现场高清实拍 · 1536×864"><button type="button" class="ed-fig-btn" aria-label="放大查看：不要追求完整的产品"><img src="assets/photos/02_iris_no_complete_product.jpg" alt="不要追求完整的产品" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">致命禁忌 2——“不要追求完整的产品。” 如果你觉得必须把 UX 打磨完美才敢上线，往往正在解决一个根本不存在的伪需求。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/02_iris_dead_end.jpg" data-lightbox-cap="致命禁忌 3——“不要在死胡同里停留太久。” 在 AI 早期，势头就是一切，10 个用户都不买单就必须果断认怂转向。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：不要在死胡同里停留太久"><img src="assets/photos/02_iris_dead_end.jpg" alt="不要在死胡同里停留太久" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">致命禁忌 3——“不要在死胡同里停留太久。” 在 AI 早期，势头就是一切，10 个用户都不买单就必须果断认怂转向。</span></figcaption></figure>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>维度</th><th>行动准则（做对的事）</th><th>一一对应的致命禁忌（避开死穴）</th><th>现场真实正反案例</th></tr></thead><tbody><tr><td><strong>1. 听用户</strong></td><td><strong>持续与客户对话并学会过滤</strong>：让用户说 <strong>80%</strong>，千万别把访谈开成“投资人 Pitch”，重点观察他用你之前怎么干活、上下文是什么</td><td><strong>不要只构建客户嘴上说的</strong>：用户常提表面方案，要挖他替代掉的旧流程和上下游痛点</td><td>Gamma 首次发 PH 激活率极差，靠猛做用户访谈重构 AI 集成才迎来爆发</td></tr><tr><td><strong>2. 自己用</strong></td><td><strong>像真实客户一样重度使用自家产品</strong>：团队里至少 <strong>3 个人以上发自内心爱用</strong>，商业化转化才大概率能跑通</td><td><strong>不要追求“完整”才发布</strong>：AI 窗口期可能只有 2–3 个月，憋 8 个月研发完美版本出来黄花菜早凉了</td><td>正例：Junior Dotsoul、橘子老师的 Kola、AI 短剧工具全员自用打磨到顾问都想立刻付费；反例：大量团队连自己都不用</td></tr><tr><td><strong>3. 做减法</strong></td><td><strong>只做撬动关键指标的“那一把钥匙”</strong>：Iris 陪跑时每周的核心工作就是帮 Founder 把 10 个新点子砍到 3 个</td><td><strong>不要在死胡同里硬撑 Ego</strong>：10 个用户都不喜欢、都不付费，绝不是“用户配不上你的审美”，必须果断认怂</td><td>血泪反例：当年 AFFiNE 今天抄 Tana、明天抄 Heptabase，疯狂做“用户第 30 分钟才会用到的高级功能”，结果用户第 10 分钟早就流失了</td></tr></tbody></table></div>
 <p class="ed-p"><strong>额外出海心法——学会交朋友、分蛋糕</strong>：国内上一代 SaaS 总想“养几千人自建全套中台、把所有功能全吃了”，而海外顶级产品极擅长借生态——<strong>连 Notion 至今都不做白板，因为 Notion 和 Figma 是铁哥们</strong>。海外大厂官网把每个国家的分成机制都公开透明地写出来产品化，你要做的是把垂直切口做到极致，再借伙伴把蛋糕做大。</p>
 <h3 class="ed-h3">四、小白可直接照抄的 0→1 冷启动全套 SOP</h3>
@@ -2994,7 +3060,7 @@
       <span>日场 03 · 11:15</span>
       <span class="art-dot">·</span>
       <span>预计阅读 13 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>7 张现场实拍</span>
     </div>
     <h2 class="art-title">从算法建模到“云上站”：两次月入万刀的选词系统</h2>
     <p class="art-speaker-line">主讲：<strong>Sunday</strong></p>
@@ -3012,6 +3078,8 @@
 <li><strong>All in 出海建站的“W 型曲线”</strong>：2025 年 9 月搬到杭州正式 All in 出海建站，一年内保持<strong>一人公司状态做出了 100 多个站</strong>（上一次对外统计 90+，到本次大会已破百）。入行 4–5 个月就冲到<strong>月入万刀</strong>，随后经历低谷——叠加 <strong>Stripe 账号被封</strong> 与长期熬夜焦虑导致的<strong>大病休养半年</strong>，收入跌回波谷；后来在杭州一群小伙伴陪伴下，完全靠这套选词与复盘系统，<strong>硬生生第二次重新做到月入万刀</strong>。</li>
 </ul>
 <h3 class="ed-h3">二、为什么“一旦公开的找词方法”总会失效？——把找词抽象成四向对称图模型</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_03_sunday_two_starts_hd.jpg" data-lightbox-cap="Sunday 从哥飞社群最经典的双向起步讲起——从起点站（remove.bg）提取主词（background remover），再用这个词搜出新站（photoroom.com）。" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：找词的两个起点：站找词与词找站（官方摄影高清）"><img src="assets/photos/alltuu_03_sunday_two_starts_hd.jpg" alt="找词的两个起点：站找词与词找站（官方摄影高清）" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Sunday 从哥飞社群最经典的双向起步讲起——从起点站（remove.bg）提取主词（background remover），再用这个词搜出新站（photoroom.com）。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_03_sunday_loop_hd.jpg" data-lightbox-cap="进一步补全“③ 站找站（Similarweb 相似站 pixelcut.ai）”与“④ 词找词（同义/关联词 transparent png）”，形成四向无限循环的对称网络。" data-lightbox-meta="官方云相册直拍 · 721×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：词还能找词站还能找站四向扩展闭环"><img src="assets/photos/alltuu_03_sunday_loop_hd.jpg" alt="词还能找词站还能找站四向扩展闭环" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">进一步补全“③ 站找站（Similarweb 相似站 pixelcut.ai）”与“④ 词找词（同义/关联词 transparent png）”，形成四向无限循环的对称网络。</span></figcaption></figure>
 <p class="ed-p">所有群友都知道“站找词、词找站、站找站、词找词”，为什么有人挖出万刀金矿、有人挖了三个月全是废词？Sunday 用<strong>算法工程师的建模视角</strong>把找词拆成了两个层级：</p>
 <ol class="ed-ol">
 <li><strong>执行层三要素（新手卡住先查这三项）</strong>：</li>
@@ -3040,6 +3108,9 @@
 <li><strong>AI 自动化找词的致命陷阱</strong>：这个循环图极其容易写脚本让 AI 24 小时自动跑，但随着轮次增加，<strong>噪声会呈指数级淹没信号</strong>——AI 找词的成败根本不在“能扩出多少万个词”，而在于<strong>选词筛选标准有多硬</strong>。</li>
 </ol>
 <h3 class="ed-h3">三、选词只看三件事：搜索量、软柿子竞争度与真实付费信号</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/03_sunday_three_criteria.jpg" data-lightbox-cap="选词三道硬门槛——搜索量（值不值得做）、竞争度（能不能做）、付费需求（能不能赚钱）。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：选词只看三件事"><img src="assets/photos/03_sunday_three_criteria.jpg" alt="选词只看三件事" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">选词三道硬门槛——搜索量（值不值得做）、竞争度（能不能做）、付费需求（能不能赚钱）。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/03_sunday_soft_persimmon.jpg" data-lightbox-cap="新人判断能否打进去的三类“软柿子”信号——近一年新站、SEO 很差的老站、前排全是网站内页。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：分析SERP找软柿子三类信号"><img src="assets/photos/03_sunday_soft_persimmon.jpg" alt="分析SERP找软柿子三类信号" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">新人判断能否打进去的三类“软柿子”信号——近一年新站、SEO 很差的老站、前排全是网站内页。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/03_sunday_gefei_kd.jpg" data-lightbox-cap="对比第三方统一估算的通用 KD，拆解“哥飞版 KD”五维度（站点强度、页面类型、11 个信号、品种/平台识别、精准意图），重点挖“通用 KD 与哥飞版 KD 的差值机会”。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：哥飞版KD按打法算难度"><img src="assets/photos/03_sunday_gefei_kd.jpg" alt="哥飞版KD按打法算难度" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">对比第三方统一估算的通用 KD，拆解“哥飞版 KD”五维度（站点强度、页面类型、11 个信号、品种/平台识别、精准意图），重点挖“通用 KD 与哥飞版 KD 的差值机会”。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>维度一：搜索量（值不值得做）</strong></li>
 </ol>
@@ -3062,6 +3133,8 @@
 <li><strong>个人打分逻辑</strong>：三维度里只要有一个长板极长、或两个维度明显强，就值得立刻上站测试，具体问题具体分析。</li>
 </ul>
 <h3 class="ed-h3">四、看站 6 维异常信号 + “历史 SERP 回溯（云上站）” + AI 个人行为复盘</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/03_sunday_traffic_structure.jpg" data-lightbox-cap="看站第一步必须先判流量结构——搜索为主看 SEO、广告为主看投放、社媒为主追源头。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：看一个站先看流量结构"><img src="assets/photos/03_sunday_traffic_structure.jpg" alt="看一个站先看流量结构" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">看站第一步必须先判流量结构——搜索为主看 SEO、广告为主看投放、社媒为主追源头。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/03_sunday_ai_review.jpg" data-lightbox-cap="把 Claude Code / Codex 对话记录与浏览器历史交给 AI 生成个人日报与周报，治好“每天忙到深夜却偏离主线”的通病。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：与AI协作日报周报再复盘"><img src="assets/photos/03_sunday_ai_review.jpg" alt="与AI协作日报周报再复盘" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">把 Claude Code / Codex 对话记录与浏览器历史交给 AI 生成个人日报与周报，治好“每天忙到深夜却偏离主线”的通病。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>看站抓“异常信号”的 6 个硬核靶点</strong>（无他，唯手熟尔——Sunday 一年看过 <strong>3,662 词、1,981 站</strong> 才练出对“正常值”的直觉）：</li>
 </ol>
@@ -3109,7 +3182,7 @@
       <span>日场 04 · 11:55</span>
       <span class="art-dot">·</span>
       <span>预计阅读 12 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>7 张现场实拍</span>
     </div>
     <h2 class="art-title">2027 免费高意向流量：社媒 SEO 与大模型引用</h2>
     <p class="art-speaker-line">主讲：<strong>Scarlett 嘉哥</strong></p>
@@ -3121,20 +3194,27 @@
 
   <div class="art-prose">
     <h3 class="ed-h3">一、流量正在大搬家：为什么 2026–2027 独立开发者不能只赌谷歌 SEO？</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_04_scarlett_overview_hd.jpg" data-lightbox-cap="Scarlett 嘉哥（曾负责 Pix 等产品海外红人合作、现创办 Viralkey）全书总纲（第 2/54 页）——“从赌推荐流爆款转向社媒 SEO + 喂养大模型”，一屏囊括四大核心章节。" data-lightbox-meta="官方云相册直拍 · 721×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：免费流量在搬家：社媒SEO与喂养大模型总纲"><img src="assets/photos/alltuu_04_scarlett_overview_hd.jpg" alt="免费流量在搬家：社媒SEO与喂养大模型总纲" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Scarlett 嘉哥（曾负责 Pix 等产品海外红人合作、现创办 Viralkey）全书总纲（第 2/54 页）——“从赌推荐流爆款转向社媒 SEO + 喂养大模型”，一屏囊括四大核心章节。</span></figcaption></figure>
 <p class="ed-p">嘉哥上来先把一笔很多人忽略的“免费账”拍在桌上：<strong>在 TikTok 和 Instagram 上，每个普通账号每天发 3–4 条，平台默认送 300–500 基础播放，单号日均 1,500 播放、一个月就是白嫖 4–5 万免费曝光</strong>！更关键的是，全网搜索格局已发生不可逆的迁移：</p>
 <ol class="ed-ol">
 <li><strong>谷歌自然点击腰斩 58%</strong>：Ahrefs 调研 <strong>30 万个信息词</strong>显示，一旦触发 Google AI Overview，自然第一名 CTR 从 <strong>3.7% 暴跌至 1.6%（降幅 58%）</strong>，首页总 CTR 从 <strong>15% 跌到 8%</strong>。</li>
 <li><strong>用户心智从“刷乐子”变成“主动搜索求证”</strong>：在全人群搜索盘子里，谷歌占比已降至 <strong>66%</strong>，<strong>近 40% 搜索流向社媒与 AI</strong>；Z 世代中 <strong>86%–94%</strong> 养成在 TikTok 搜索的习惯，TikTok 官方披露 <strong>25% 用户打开 App 30 秒内就开始搜索</strong>！原因很现实：大家查官网依然用 Google，但看<strong>真实软件录屏教程、模型效果实测对比、避坑评测</strong>，视频和图文比文字博客直观十倍。</li>
 <li><strong>社媒提及度直接决定大模型推不推荐你</strong>：</li>
 </ol>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_ai_youtube_rank.jpg" data-lightbox-cap="Ahrefs 分析 75,000 品牌在 ChatGPT / AI Mode / AI Overview 中的曝光相关性——YouTube 品牌提及（0.70）第一、全网社媒品牌提及（0.66）第二，品牌锚文本与主动搜索紧随其后，而传统域名权重 DR 与普通外链仅 0.20！" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：AI搜索找品牌YouTube排名第一"><img src="assets/photos/04_scarlett_ai_youtube_rank.jpg" alt="AI搜索找品牌YouTube排名第一" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">Ahrefs 分析 75,000 品牌在 ChatGPT / AI Mode / AI Overview 中的曝光相关性——YouTube 品牌提及（0.70）第一、全网社媒品牌提及（0.66）第二，品牌锚文本与主动搜索紧随其后，而传统域名权重 DR 与普通外链仅 0.20！</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_ai_routing.jpg" data-lightbox-cap="不同大模型的信源偏好严重分化——Google AI Overview 偏重 YouTube + Reddit + LinkedIn，而 ChatGPT 与 Claude 高度引用 TikTok 短内容语料（嘉哥引述数据称 Claude 社媒引用中 TikTok 占比较高）。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：跨平台AI路由表已明显分化"><img src="assets/photos/04_scarlett_ai_routing.jpg" alt="跨平台AI路由表已明显分化" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">不同大模型的信源偏好严重分化——Google AI Overview 偏重 YouTube + Reddit + LinkedIn，而 ChatGPT 与 Claude 高度引用 TikTok 短内容语料（嘉哥引述数据称 Claude 社媒引用中 TikTok 占比较高）。</span></figcaption></figure>
 <ul class="ed-list">
 <li><strong>惊人真相</strong>：AI 对话推荐的品牌清单，与传统 Google SERP 的<strong>重叠度仅约 20%</strong>！剩下 80% 依赖全网品牌提及与社媒实测。只靠站内 pSEO 铺行业词、全网没人提你品牌名的站，几乎进不了 AI 推荐。</li>
 <li><strong>平台底座已全面打通</strong>：Meta 于 2026 年 7 月官宣 Instagram / Reels 帖子全面喂入大模型回复；TikTok 全面升级多模态语义检索，同时解析 <strong>ASR 语音转写 + 视频逐帧画面文字 + 评论区真实讨论</strong> 来判断搜索相关性。</li>
 </ul>
 <h3 class="ed-h3">二、致命误区：别拿“追 FYP 爆款网红”的思维做工具产品社媒</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_aiflyer_case.jpg" data-lightbox-cap="AIFlyer.ai 早期发娱乐梗图爆了 15.7 万播放，真实转化 0 注册 0 付费；改发 How-to 图文搜索轮播首日仅 100 播放、一周涨至 2,000 播放即斩获 20+ 精准注册与持续付费。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：AIFlyer.ai案例：15.7万播放0客户 vs 100播放搜索帖持续付费"><img src="assets/photos/04_scarlett_aiflyer_case.jpg" alt="AIFlyer.ai案例：15.7万播放0客户 vs 100播放搜索帖持续付费" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">AIFlyer.ai 早期发娱乐梗图爆了 15.7 万播放，真实转化 0 注册 0 付费；改发 How-to 图文搜索轮播首日仅 100 播放、一周涨至 2,000 播放即斩获 20+ 精准注册与持续付费。</span></figcaption></figure>
 <p class="ed-p">为什么无数技术创始人做社媒半途而废？因为他们把“推荐流（For You Page）”当成了社媒的全部！嘉哥从 <strong>8 个维度</strong>彻底拆开 <strong>推荐流（FYP）vs 搜索流（Social SEO）</strong>：</p>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>对比维度</th><th>推荐流（FYP 赛马算法）</th><th>搜索流（Social SEO，创业者主战场）</th></tr></thead><tbody><tr><td><strong>推流门槛</strong></td><td>2023 年完播 20–30% 即可爆；<strong>2026 已卷到 60–70%（15 秒内要 90% 完播）</strong>，垂直工具根本拼不过网红</td><td><strong>不看大号老号、不看粉丝数</strong>，只看 <strong>内容新鲜度 + 搜索意图匹配度</strong>，20 粉小号照样排搜索前排</td></tr><tr><td><strong>流量寿命</strong></td><td>脉冲式暴涨暴跌，热度只活 <strong>48–72 小时</strong>，难以预测与规模化</td><td><strong>长尾复利型</strong>：嘉哥 20 粉小号命中一词，从几百播放飙到<strong>日均 1,000 播放持续近 3 个月</strong></td></tr><tr><td><strong>核心内容</strong></td><td>搞笑、反转、情绪热梗（用户只在杀时间，不掏钱）</td><td><strong>实操教程、UGC 真人实测、竞品横向对比</strong>（用户带着明确痛点来找解法）</td></tr><tr><td><strong>撬动杠杆</strong></td><td>追点赞与夸张前三秒钩子</td><td><strong>死盯收藏率（Save Rate）！一旦收藏率突破 2%–3%</strong>，系统判定值得反复回看，会自动把搜索帖反推入更大 FYP 推荐池</td></tr><tr><td><strong>不同产品配比</strong></td><td>泛娱乐/情绪消费 AI App 适合主攻推荐流</td><td><strong>ToB / 效率 / 职场工具建议 80%–90% 做搜索流</strong>；偏 C 端通用工具可 50/50 配比</td></tr></tbody></table></div>
 <h3 class="ed-h3">三、像做 pSEO 一样工程化做社媒：找词、6 处埋词、Entity Home 与 3 条高压红线</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_speed_compare.jpg" data-lightbox-cap="谷歌出词常以月/年计，社媒 SEO 发布后最快 3–4 小时就能在 TikTok 后台看到具体 Search Query 与搜索流量占比；可用低成本图文轮播图先测词，出词再拍视频。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：出词速度与门槛对比：谷歌vs社媒SEO"><img src="assets/photos/04_scarlett_speed_compare.jpg" alt="出词速度与门槛对比：谷歌vs社媒SEO" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">谷歌出词常以月/年计，社媒 SEO 发布后最快 3–4 小时就能在 TikTok 后台看到具体 Search Query 与搜索流量占比；可用低成本图文轮播图先测词，出词再拍视频。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_3s_hook.jpg" data-lightbox-cap="开头 3 秒结构化口播公式，确保平台 ASR 语音识别第一秒就把搜索关键词喂进索引系统。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：开头3秒公式：搜索词+给谁看+看得到什么"><img src="assets/photos/04_scarlett_3s_hook.jpg" alt="开头3秒公式：搜索词+给谁看+看得到什么" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">开头 3 秒结构化口播公式，确保平台 ASR 语音识别第一秒就把搜索关键词喂进索引系统。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/04_scarlett_entity_home.jpg" data-lightbox-cap="Profile 主页工程化改造三标准——Handle 与 Name 分离埋词、Bio 写清实体四要素、开启搜索引擎索引开关并设 3 条置顶导航帖。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：把Profile主页当作给AI和Google看的实体落地页"><img src="assets/photos/04_scarlett_entity_home.jpg" alt="把Profile主页当作给AI和Google看的实体落地页" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">Profile 主页工程化改造三标准——Handle 与 Name 分离埋词、Bio 写清实体四要素、开启搜索引擎索引开关并设 3 条置顶导航帖。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>三类最高转化核心词</strong>：① <strong>竞品平替词（<code class="inline-code">xxx Alternative</code>）</strong>；② <strong>实操教程词（<code class="inline-code">How to ...</code>）</strong>；③ <strong>精选榜单词（<code class="inline-code">Best AI tools for ...</code>）</strong>。</li>
 <li><strong>找词实操路径</strong>：查 TikTok Creator Search Insights / API 中近 30 天增幅 &gt;100%–300% 且带 <strong><code class="inline-code">Content Gap（内容缺口）</code></strong> 标识的词；搜前 10 条结果若超一半是 &gt;3 个月旧帖或画面粗糙即可冲；同时辅以下拉词、<code class="inline-code">Others searched for</code>、竞品高赞评论区和自家 GSC 曝光词。</li>
@@ -3187,7 +3267,7 @@
       <span>日场 05 · 13:45</span>
       <span class="art-dot">·</span>
       <span>预计阅读 13 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>8 张现场实拍</span>
     </div>
     <h2 class="art-title">提高 AI 引用与推荐的八个硬核技巧</h2>
     <p class="art-speaker-line">主讲：<strong>大罗 Roger</strong></p>
@@ -3200,6 +3280,7 @@
   <div class="art-prose">
     <p class="ed-p">大罗 Roger 上台先抖了个极懂 SEO 传播的包袱——自称“目前世界最帅 SEO 称号获得者”，让大家立刻打开 Google 搜索顺手点一下拉高点击率，随后直奔主题，把客户实战里踩透的 <strong>8 个 GEO 硬核技巧</strong>倾囊相授：</p>
 <h3 class="ed-h3">一、底层抓取防误杀（技巧 1–2）：先让 AI 进得来、看得见</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_05_daluo_crawler_matrix_hd.jpg" data-lightbox-cap="大罗现场十家 AI 爬虫高清全矩阵——清晰区分“训练 / 搜索索引 / 用户触发”三类爬虫，并重金标黄最容易被误封的幕后大佬 Common Crawl（CCBot）。" data-lightbox-meta="官方云相册直拍 · 720×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：大罗Roger：AI爬虫十家全矩阵（训练/搜索索引/用户触发）"><img src="assets/photos/alltuu_05_daluo_crawler_matrix_hd.jpg" alt="大罗Roger：AI爬虫十家全矩阵（训练/搜索索引/用户触发）" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">大罗现场十家 AI 爬虫高清全矩阵——清晰区分“训练 / 搜索索引 / 用户触发”三类爬虫，并重金标黄最容易被误封的幕后大佬 Common Crawl（CCBot）。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 1：别在 <code class="inline-code">robots.txt</code> 和 Cloudflare 里稀里糊涂把 AI 爬虫和 <code class="inline-code">CCBot</code> 封死了</strong></li>
 </ol>
@@ -3208,6 +3289,7 @@
 <li><strong>Cloudflare 致命大坑</strong>：很多站长随手点开了 Cloudflare 的“禁止站点参与 AI 训练”开关，<strong>极可能连带把 Google 爬虫一并误封</strong>！若一定要区分，务必在细粒度配置里勾选“允许搜索索引、单独管控训练”；而对绝大多数没有机密商业数据的出海工具站，大罗建议<strong>干脆全部放开</strong>。</li>
 <li><strong>最冤的幕后大佬：<code class="inline-code">Common Crawl (CCBot)</code></strong>：这是一家持续数十年索引全网的非营利组织，其公开数据集是<strong>几乎所有主流大语言模型预训练的最核心语料之一</strong>。站长看到日志里 <code class="inline-code">CCBot</code> 爬得很凶随手一封，等于亲手把自己从下一代大模型底座记忆里抹掉！</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_05_daluo_ssr_1of8_hd.jpg" data-lightbox-cap="PPT 标题页实印 技巧 1 / 8，对比 Google 仍会执行部分 JS vs 绝大多数 AI 爬虫完全不执行 JS 的残酷现实，并给出“前端关 JS 自测法”。" data-lightbox-meta="官方云相册直拍 · 719×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：前端渲染对GEO的影响比SEO更大（技巧1/8实证）"><img src="assets/photos/alltuu_05_daluo_ssr_1of8_hd.jpg" alt="前端渲染对GEO的影响比SEO更大（技巧1/8实证）" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">PPT 标题页实印 技巧 1 / 8，对比 Google 仍会执行部分 JS vs 绝大多数 AI 爬虫完全不执行 JS 的残酷现实，并给出“前端关 JS 自测法”。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 2：服务端渲染（SSR）或提供静态 HTML 版本（比 Markdown 更好）</strong></li>
 </ol>
@@ -3217,6 +3299,7 @@
 <li><strong>解决口径</strong>：改服务端渲染（SSR），或专门给 AI 爬虫输出静态 HTML 版本（大罗明确建议<strong>优先给静态 HTML 而非仅给 Markdown</strong>，确保通用兼容性与结构化语义完整）。</li>
 </ul>
 <h3 class="ed-h3">二、需求校准与内容结构化（技巧 3–6）：写 AI 读得懂、信得过、敢引用的内容</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/05_daluo_how_ask_ai.jpg" data-lightbox-cap="OPC 低成本捕获真实用户 AI 提问的三步法——侦测 AI 引荐来源、注册时弹单题问原话、围绕真实 Prompt 优化。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：注册时间问一句：你是怎么问AI的"><img src="assets/photos/05_daluo_how_ask_ai.jpg" alt="注册时间问一句：你是怎么问AI的" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">OPC 低成本捕获真实用户 AI 提问的三步法——侦测 AI 引荐来源、注册时弹单题问原话、围绕真实 Prompt 优化。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 3：千万别让 AI 自己猜“用户会怎么问你”，去抓真实人类的 Prompt</strong></li>
 </ol>
@@ -3242,6 +3325,7 @@
 <li>必引写法：“我们的模型可在 <strong>0.5 秒内还原 95% 以上参考图细节</strong>” / “<strong>Pipedrive 在中小企业服务行业客户满意度超过 99%</strong>”（当用户问“哪个 CRM 适合中小企业”时 AI 会精准命中）。</li>
 <li><strong>三大排版死穴（AI 根本读不到！）</strong>：① 把核心数据塞进精美信息图（<strong>Infographic 图片</strong>）；② 藏在需要点击才展开的 <strong>JS 折叠按钮</strong> 后面；③ 做成动态交互价格滑块（<strong>Pricing Slider</strong>）。<strong>一秒验证法</strong>：把网页剥离标签转成纯文本文件，如果核心卖点、数字和价格消失了，AI 就大概率读不到——务必用顶部正文、HTML 表格或无序列表明文呈现！</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/05_daluo_claim_evidence.jpg" data-lightbox-cap="每个核心主张（Claim）后面必须紧跟上下文证据（In-Context Evidence &amp; Citation），不要学传统论文把参考链接丢到页面最底部。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：言之有据：每个claim都要有evidence"><img src="assets/photos/05_daluo_claim_evidence.jpg" alt="言之有据：每个claim都要有evidence" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">每个核心主张（Claim）后面必须紧跟上下文证据（In-Context Evidence &amp; Citation），不要学传统论文把参考链接丢到页面最底部。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 6：言之有据——每个 Claim 旁边紧贴 In-Context Evidence</strong></li>
 </ol>
@@ -3250,6 +3334,7 @@
 <li>正确做法是把第三方评测排名、权威数据链接<strong>紧跟在主张句的上下文里（In-Context）</strong>，而不是标个 <code class="inline-code">[1]</code> 甩到页脚（AI 切片抽取时很难跨段去页脚对号入座）。这也高度契合 Google 最新推出的 <strong>Content Effort</strong> 检测机制——衡量一篇文章里“有多少 Claim 被真实 Evidence 支撑”。</li>
 </ul>
 <h3 class="ed-h3">三、破除 2026 榜单反噬与监测幻觉（技巧 7–8）</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/05_daluo_listicle_rules.jpg" data-lightbox-cap="2026 下半年新榜单三条写法——切真实细分优势场景、不给总排名只列各家场景长板、发到第三方外部平台。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：现在的榜单应该这样写"><img src="assets/photos/05_daluo_listicle_rules.jpg" alt="现在的榜单应该这样写" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">2026 下半年新榜单三条写法——切真实细分优势场景、不给总排名只列各家场景长板、发到第三方外部平台。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 7：2026 下半年重写 Top 10 榜单，防止花钱写稿反给竞品抬轿子！</strong></li>
 </ol>
@@ -3262,6 +3347,8 @@
 <li><strong>不给总排名，客观给每家分配不同场景长板</strong>（我们人脸连贯性最强、竞品 A 输出时长最长、竞品 C 单价最便宜），AI 极度认可这种客观横向对比，遇到对应细需求立刻推荐你；</li>
 <li><strong>把客观评测发到第三方外部平台</strong>，避开“自卖自夸”风控标签。</li>
 </ol>
+<figure class="ed-figure" data-lightbox-src="assets/photos/05_daluo_lt40_warning.jpg" data-lightbox-cap="同一 Prompt 不同时间问 20 次，回答重合率不足 40%，单次截图被 AI 推荐毫无统计意义。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：被AI推荐了先别急发朋友圈：低于40%重合率"><img src="assets/photos/05_daluo_lt40_warning.jpg" alt="被AI推荐了先别急发朋友圈：低于40%重合率" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">同一 Prompt 不同时间问 20 次，回答重合率不足 40%，单次截图被 AI 推荐毫无统计意义。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/05_daluo_verify_lowcost.jpg" data-lightbox-cap="省下每月数百美元监测费（Profound / Peec AI）的四步土办法，以及最核心的“顺藤摸瓜挖 AI 引用源”策略。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：低成本验证方法：自己多问几次"><img src="assets/photos/05_daluo_verify_lowcost.jpg" alt="低成本验证方法：自己多问几次" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">省下每月数百美元监测费（Profound / Peec AI）的四步土办法，以及最核心的“顺藤摸瓜挖 AI 引用源”策略。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>技巧 8：破除单次被推荐的幻觉，用无痕多次抽样顺藤摸瓜找信源</strong></li>
 </ol>
@@ -3271,6 +3358,7 @@
 <li><strong>大罗全场最清醒的收尾定调</strong>：别迷信市面上卖的玄学“GEO 秘籍/一键 Skill”，今天讲的绝大多数动作本质都扎根在传统 SEO 基本功里——<strong>把 SEO 基本功打扎实，GEO 自然不会差</strong>。</li>
 </ul>
 <h3 class="ed-h3">四、赞助商中性索引 03：Subotiz</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_S3_subotiz_metrics.jpg" data-lightbox-cap="Subotiz 现场自述能力速览——支持 135+ 币种、16+ 本地语言、处理 6,000 万+ 笔跨国订单、覆盖 $50 亿+ 交易额、支付成功率提升至 98%（以官方最新披露为准）。" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：Subotiz关键能力速览官方大屏"><img src="assets/photos/alltuu_S3_subotiz_metrics.jpg" alt="Subotiz关键能力速览官方大屏" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Subotiz 现场自述能力速览——支持 135+ 币种、16+ 本地语言、处理 6,000 万+ 笔跨国订单、覆盖 $50 亿+ 交易额、支付成功率提升至 98%（以官方最新披露为准）。</span></figcaption></figure>
 <ul class="ed-list">
 <li><strong>核心切入点</strong>：一笔支付成功只是订阅经营的开始，后续的<strong>自动账单扣款、套餐升降级、支付失败智能重试、MRR/ARR 与争议退款追踪、价格 A/B 测试</strong>才是留存关键。</li>
 <li><strong>台上客户案例（自述）</strong>：某帮海外用户在 Meta/Google 智能投放的 AI Agent 客户，试运营期借 Subotiz 拓展至 80+ 国家 20 万用户，单月 GMV 数十万美金，并通过定价 A/B 测试与智能路由将订阅成功率提升 60%。</li>
@@ -3300,7 +3388,7 @@
       <span>日场 06 · 14:45</span>
       <span class="art-dot">·</span>
       <span>预计阅读 11 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>6 张现场实拍</span>
     </div>
     <h2 class="art-title">如何把下滑老站拉回前高：把 99% 免费用户变成 SEO 燃料</h2>
     <p class="art-speaker-line">主讲：<strong>听</strong></p>
@@ -3313,6 +3401,7 @@
   <div class="art-prose">
     <h3 class="ed-h3">一、从“游轮被叫加班”到“过度防白嫖遭暴击”：技术人出海的必经拐点</h3>
 <p class="ed-p">听曾是上市公司程序员，经引路人小江（江总）介绍接触出海建站。真正点燃念头的是某年国庆 1 号：他正坐游轮吹海风拿甜筒感受自由，领导一通电话叫他 6、7 号回去加班，瞬间兴致全无——“痛定思痛后，我 5 号乖乖回去把班加了”，但也从此下定决心认真研究出海做站。</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_06_ting_worth_heavy_hd.jpg" data-lightbox-cap="听场次核心重仓标准（第 2/24 页）——“01 搜索量够不够大？02 几百流量出不出单？”并引用哥飞名言：“靠两三个主力站日入千刀，比做 100 个 10 刀的站更容易做到。”" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：什么样的站才值得重仓：搜索量与出单双标准"><img src="assets/photos/alltuu_06_ting_worth_heavy_hd.jpg" alt="什么样的站才值得重仓：搜索量与出单双标准" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">听场次核心重仓标准（第 2/24 页）——“01 搜索量够不够大？02 几百流量出不出单？”并引用哥飞名言：“靠两三个主力站日入千刀，比做 100 个 10 刀的站更容易做到。”</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>什么样的站才值得下重仓？（两道铁检验）</strong></li>
 </ol>
@@ -3326,6 +3415,8 @@
 <ul class="ed-list">
 <li>听的心态演化极其真实：刚出单想每月赚几百块加鸡腿 → 做到几百刀想冲千刀 → 做到月入万刀后开始想“什么时候月入十万刀”。“上站使我贪婪”，他满脑子只剩两件事：<strong>怎么把付费率榨到最高、怎么把白嫖用户全防死</strong>。很快，主力站就遭到了谷歌流量的持续暴击：</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_06_ting_rank_drop_hd.jpg" data-lightbox-cap="主力站排名看似小幅下滑，但在首页前几名区间哪怕掉两位，流量腰斩的幅度就极其剧烈。" data-lightbox-meta="官方云相册直拍 · 720×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：谷歌排名越来越低真实下滑曲线"><img src="assets/photos/alltuu_06_ting_rank_drop_hd.jpg" alt="谷歌排名越来越低真实下滑曲线" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">主力站排名看似小幅下滑，但在首页前几名区间哪怕掉两位，流量腰斩的幅度就极其剧烈。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/06_ting_who_hurt_rank.jpg" data-lightbox-cap="排名下滑时的标准 6 维排障清单——外链不够、算法针对、热度退潮、内页抢词、爬虫不稳、改坏 SEO/点击率低。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：到底是谁在害我的排名六大排查维度"><img src="assets/photos/06_ting_who_hurt_rank.jpg" alt="到底是谁在害我的排名六大排查维度" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">排名下滑时的标准 6 维排障清单——外链不够、算法针对、热度退潮、内页抢词、爬虫不稳、改坏 SEO/点击率低。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>六维排查全绿灯，元凶藏在工具之外！</strong></li>
 </ol>
@@ -3337,6 +3428,7 @@
 </ul>
 <h3 class="ed-h3">二、把老站从跌势拉回突破前高的三记组合拳</h3>
 <h4 class="ed-h4">举措一：拒绝拍脑袋大改 UI，用 <code class="inline-code">Plausible + PostHog</code> 做五步数据化 UX 止血</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/06_ting_step1_ux.jpg" data-lightbox-cap="先用 Plausible 全链路埋点定位流失环节，再用 PostHog 录屏亲眼看清用户为什么关页，切忌盲目改配色和大改布局（易误伤算法）。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：举措一：Plausible漏斗+PostHog录屏拉高停留"><img src="assets/photos/06_ting_step1_ux.jpg" alt="举措一：Plausible漏斗+PostHog录屏拉高停留" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">先用 Plausible 全链路埋点定位流失环节，再用 PostHog 录屏亲眼看清用户为什么关页，切忌盲目改配色和大改布局（易误伤算法）。</span></figcaption></figure>
 <p class="ed-p">听把全站切成了 <strong>10 个漏斗埋点</strong>（进站 → 看到工具 → 操作工具 → 点击生成 → 生成成功 → 下载产出 → 登录 → 点击 Checkout → 支付成功 → 下一步操作），再配合 <strong>PostHog 录屏</strong>（或 Clarity）逐条回放，瞬间抓出真实流失现场——加载两三秒太慢关页、报错文案藏在视野外用户不知为何失败、生成等十几秒不耐烦关页。据此落地 <strong>5 步精准改造</strong>：</p>
 <ol class="ed-ol">
 <li><strong>提速 + 预留组件位消除布局跳动（CLS）</strong>：避免用户正要点按钮突然排版跳走显得极不专业（引用《经济时报》实测：仅修好首屏 LCP 与 CLS，整站跳出率直降 <strong>43%</strong>）。</li>
@@ -3356,6 +3448,7 @@
 <li><strong><code class="inline-code">calculator.net</code></strong>：月访 <strong>3,700 万</strong>，仅 <strong>222 个页面吃下 44 万个词</strong>，<strong>80.6%</strong> 流量落内页（单一个车贷计算页吃 7 个词就斩获近 200 万流量！），首页设 <strong>45 个内页入口</strong>，内页顶部带面包屑、侧边栏互链同类工具。</li>
 <li><strong>核心权重循环</strong>：各级内页借 Logo / 导航 / 面包屑把权重汇向首页 → 首页再把权重分发给新上线内页加速收录 → 新内页起量后再反哺首页！</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/06_ting_inner_page_boost.jpg" data-lightbox-cap="免费工具内页 6 个月真实爬坡曲线——前两月上 2 个工具（1 个跑通、1 个没量），坚持追加到第 6 个月迎来权重集中爆发，曝光占比达 14.72%、点击占比 6.46%，顺带把无任何外链的多语种首页顶入谷歌前三！" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：免费工具内页0%到14.72%曝光反哺主站"><img src="assets/photos/06_ting_inner_page_boost.jpg" alt="免费工具内页0%到14.72%曝光反哺主站" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">免费工具内页 6 个月真实爬坡曲线——前两月上 2 个工具（1 个跑通、1 个没量），坚持追加到第 6 个月迎来权重集中爆发，曝光占比达 14.72%、点击占比 6.46%，顺带把无任何外链的多语种首页顶入谷歌前三！</span></figcaption></figure>
 <p class="ed-p"><strong>4 种内页选题法（按见效从快到广排序）</strong>：</p>
 <ol class="ed-ol">
 <li><strong>挖自家 GSC 已有排名却缺专页的词（见效最快！）</strong>：谷歌已经认可你能解决这问题，立刻单独建专页承接，排名起飞极快；</li>
@@ -3364,6 +3457,7 @@
 <li><strong>跨界学电商打节日词</strong>：电商行业打黑五（Black Friday）、圣诞节流量已炉火纯青，而 AI 工具开发者普遍只盯产品词——提前铺节日场景内页是一块低竞争蓝海。</li>
 </ol>
 <h4 class="ed-h4">举措三：精准花小钱买外链 + 二次探底时的“定力哲学”</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/06_ting_step3_backlinks.jpg" data-lightbox-cap="看谷歌是否给真实自然流量和收录远比死盯 DR 靠谱；前期买 $30–$50 性价比外链铺量，后期激烈再买高价链。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：举措三：花小钱加外链五条筛选标准与Adsy比价"><img src="assets/photos/06_ting_step3_backlinks.jpg" alt="举措三：花小钱加外链五条筛选标准与Adsy比价" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">看谷歌是否给真实自然流量和收录远比死盯 DR 靠谱；前期买 $30–$50 性价比外链铺量，后期激烈再买高价链。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>5 条外链筛选硬标准</strong>（DR 可轻易刷高，除非 DR &gt; 70 才作重要参考）：① 月流量 <strong>&gt; 2 万</strong> 且近几个月无暴跌（避开刚被谷歌惩罚的站）；② <strong>自然搜索占比 ≥ 30%</strong>；③ 用 <code class="inline-code">site:</code> 核查近期新内页有正常收录；④ 出站链接干净，无大量博彩/擦边外链农场特征；⑤ 与自家主题高相关。</li>
 <li><strong>两种高性价比买法</strong>：① 扒竞品外链，过上述 5 条筛完后去 <strong>Adsy</strong> 比价，前期专挑 <strong>$30–$50</strong> 的干净链接铺量（不必一上来就砸 $200–$300）；② 直接买<strong>已被谷歌收录的成熟相关文章插链</strong>（Niche Edit），见效更快更稳。</li>
@@ -3398,7 +3492,7 @@
       <span>日场 07 · 茶歇前（调序）</span>
       <span class="art-dot">·</span>
       <span>预计阅读 13 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>7 张现场实拍</span>
     </div>
     <h2 class="art-title">老词挖掘 8 法、12 步看站与转化率下钻拆解</h2>
     <p class="art-speaker-line">主讲：<strong>不晚（调序茶歇前）</strong></p>
@@ -3411,6 +3505,7 @@
   <div class="art-prose">
     <p class="ed-p">不晚是资深产品经理出身，去年 8 月报课入行，一年半里在 AI 视频站与图片站主攻“老词大词”。这次她把前一周在小龙哥直播里讲了 <strong>4 小时的完整方法论</strong>浓缩进 40 分钟，信息密度堪称全场最高——覆盖 <strong>看站、找外链、挖老词、提转化、冷启动</strong> 完整五大闭环。</p>
 <h3 class="ed-h3">一、看站先定大格局：选新赛道先问 3 件事 + 12 步深度拆站法</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_3_questions.jpg" data-lightbox-cap="不晚奔着把出海做成 10–20 年长期事业的格局，在看具体站点前先用三把尺子筛选赛道，主动跳出纯 AI 图片/视频红海，去挖社交、娱乐、教育等传统老行业的 AI 改造机会。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：想看一个新方向先问这3件事"><img src="assets/photos/07_buwan_3_questions.jpg" alt="想看一个新方向先问这3件事" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">不晚奔着把出海做成 10–20 年长期事业的格局，在看具体站点前先用三把尺子筛选赛道，主动跳出纯 AI 图片/视频红海，去挖社交、娱乐、教育等传统老行业的 AI 改造机会。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>进一个新赛道前先问 3 件事</strong>：</li>
 </ol>
@@ -3422,6 +3517,7 @@
 <ol class="ed-ol">
 <li><strong>核心实战：拆一个 SEO 竞争对手的完整 12 步（不要走马观花，要带问题看透！）</strong></li>
 </ol>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_seo_steps5to8_FULL.jpg" data-lightbox-cap="不晚 12 步看站法的核心中段——真正把自己当成付费用户走完全部体验、拆解对手冷启动 3 个月动作并持续跟踪其半年改版路径。" data-lightbox-meta="现场高清实拍 · 1706×1280"><button type="button" class="ed-fig-btn" aria-label="放大查看：看SEO站第5-8步：亲手试产品与看怎么起步"><img src="assets/photos/07_buwan_seo_steps5to8_FULL.jpg" alt="看SEO站第5-8步：亲手试产品与看怎么起步" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">不晚 12 步看站法的核心中段——真正把自己当成付费用户走完全部体验、拆解对手冷启动 3 个月动作并持续跟踪其半年改版路径。</span></figcaption></figure>
 <ul class="ed-list">
 <li><strong>步骤 1（倒序查外链）</strong>：看前 3 个月发外链的节奏、免费还是付费，<strong>重点看 PR 和高权链带的锚文本</strong>——那就是对手真正想抢的词！</li>
 <li><strong>步骤 2（拆关键词与“电商式跟品跟站长”）</strong>：看流量落在首页还是内页、谷歌趋势涨跌、周边词还有哪些；更重要的是追问<strong>“这个站长怎么想到的这个词？为什么我没想到？”</strong> 一旦发现某个站长找词极神，立刻像电商跟品一样<strong>顺藤摸瓜看他名下所有其他站和 Sitemap 新内页</strong>，每个细分赛道盯紧 1–2 个高手跟打！</li>
@@ -3440,6 +3536,7 @@
 <li>从榜单批量扒出几十上百个 AI 流量高站 → 人工初筛可做的品类 → 让 AI 批量核查这些站在 Google/Bing 的 SERP 排名验证相关性 → 逐个去无痕 ChatGPT 追问引用信源，<strong>新站上线后直接开无痕窗口问 ChatGPT：“你能推荐我吗？不推荐的理由是什么？”</strong>——按它指出的缺口逐项改完重新部署再问，形成闭环！同时记住：<strong>用户在谷歌输关键词，在 ChatGPT 像小白一样提通泛问题</strong>（如“怎么用可灵 4 生成视频”），必须围绕真实小白问题做差异化定位。</li>
 </ul>
 <h3 class="ed-h3">二、免费高质量外链的 5 个路子（核心秘密：把外链“原子化”扩展！）</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_5_backlink_sources.jpg" data-lightbox-cap="不晚独创的外链“原子化”分类拓展法——拿到一条高质量冷门外链绝不停止，顺着属性无限举一反三。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：免费高质量外链从这5个地方找"><img src="assets/photos/07_buwan_5_backlink_sources.jpg" alt="免费高质量外链从这5个地方找" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">不晚独创的外链“原子化”分类拓展法——拿到一条高质量冷门外链绝不停止，顺着属性无限举一反三。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>抓靠 SEO 起来的 AI 站</strong>（别抓纯社媒站，外链质量差）；</li>
 <li><strong>抓传统老站</strong>：办公、文件处理、设计类在谷歌首页稳坐多年的老站，外链含金量极硬；</li>
@@ -3448,6 +3545,8 @@
 <li><strong>用 DataForSEO API 批量扒国内出海大公司的外链</strong>：大团队花重金筛选过的链接池质量普遍极高，扒下来清洗出可复用的免费与高性价比渠道。</li>
 </ol>
 <h3 class="ed-h3">三、8 种老词挖掘法 + “不造势只喝汤”的独立开发者时间观</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_borrow_momentum.jpg" data-lightbox-cap="不晚的核心哲学——独立开发者最稀缺的是时间，别幻想从 0 到 1 教育市场，只盯紧 1–2 个打法同频的顶级大站 Sitemap，“他上啥我上啥”。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：借势不造势盯紧大站Sitemap"><img src="assets/photos/07_buwan_borrow_momentum.jpg" alt="借势不造势盯紧大站Sitemap" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">不晚的核心哲学——独立开发者最稀缺的是时间，别幻想从 0 到 1 教育市场，只盯紧 1–2 个打法同频的顶级大站 Sitemap，“他上啥我上啥”。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_new_vs_old_FULL.jpg" data-lightbox-cap="新词与老词的本质分水岭——新词拼发布手速与砸钱占位，老词拼产品深度、业务理解与熬过 3–6 个月的耐力。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：新词靠快老词靠产品与业务深度理解"><img src="assets/photos/07_buwan_new_vs_old_FULL.jpg" alt="新词靠快老词靠产品与业务深度理解" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">新词与老词的本质分水岭——新词拼发布手速与砸钱占位，老词拼产品深度、业务理解与熬过 3–6 个月的耐力。</span></figcaption></figure>
 <p class="ed-p">不晚完整拆解了她日常高频使用的 <strong>8 种找词法</strong>（提醒新手按阶段选用，老词通常需熬 3–6 个月，急需正反馈的新手别盲目硬啃）：</p>
 <ol class="ed-ol">
 <li><strong>早晚刷导航站抓同行扎堆信号</strong>：每天上午和睡前刷 <strong>Toolify</strong> 等榜单保持敏感度。8 月她发现一两周内突然有三四个人同时上同一类词，立刻起疑核查社媒和谷歌，跟上后果然迅速出单！</li>
@@ -3460,6 +3559,8 @@
 <li><strong>社媒第一源头 + 极简只盯 1–2 个大站 Sitemap</strong>：TikTok 去年七八月爆火的“灵魂伴侣（Soulmate）”催生了一批赚钱网站。同时别贪心监控几十个大站根本看不过来——<strong>只精选 1–2 个追热点神准的对标大站死盯 Sitemap，不自己造需求、跟着大品牌喝汤就够了！</strong></li>
 </ol>
 <h3 class="ed-h3">四、转化率跃迁双步铁律：层层下钻 × 持续 A/B 实验</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_conversion_2steps.jpg" data-lightbox-cap="问“怎么提高转化率”太泛根本没法答；把问题按端（PC/移动）、国家、具体内页层层拆开，解法自然浮现。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：提升转化就两步：不断往下钻与AB实验"><img src="assets/photos/07_buwan_conversion_2steps.jpg" alt="提升转化就两步：不断往下钻与AB实验" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">问“怎么提高转化率”太泛根本没法答；把问题按端（PC/移动）、国家、具体内页层层拆开，解法自然浮现。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/07_buwan_signup_4steps.jpg" data-lightbox-cap="注册漏斗 4 步（进站 → 看到弹窗 → 点击登录 → 登录成功）+ 拆时机 + Google 一键登录将注册率直接推上 30%–40%。" data-lightbox-meta="现场实拍（微信缩略） · 373×210"><button type="button" class="ed-fig-btn" aria-label="放大查看：提升注册率先拆开看再拆登录4步"><img src="assets/photos/07_buwan_signup_4steps.jpg" alt="提升注册率先拆开看再拆登录4步" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场实拍（微信缩略）</span><span class="ed-fig-desc">注册漏斗 4 步（进站 → 看到弹窗 → 点击登录 → 登录成功）+ 拆时机 + Google 一键登录将注册率直接推上 30%–40%。</span></figcaption></figure>
 <p class="ed-p">不晚用产品经理的手术刀把整个转化漏斗（访问 → 注册 → 试用 → 付费 → 复购 → 续费 → 少退款）切得极细：</p>
 <ol class="ed-ol">
 <li><strong>三维下钻找真 Bug</strong>：永远别看全站总均值！按 <strong>端（PC vs 手机）× 国家 × 具体内页</strong> 下钻——不晚曾发现自己站“德国移动端转化率离奇暴低”，顺藤摸瓜让 AI 排查直接揪出隐蔽前端 Bug。</li>
@@ -3503,7 +3604,7 @@
       <span>日场 08 · 茶歇后（调序）</span>
       <span class="art-dot">·</span>
       <span>预计阅读 11 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>6 张现场实拍</span>
     </div>
     <h2 class="art-title">每天工作 1 小时：两人 $2,310 万 ARR AI 原生公司的工程护城河</h2>
     <p class="art-speaker-line">主讲：<strong>leilei 磊磊（调序茶歇后）</strong></p>
@@ -3531,6 +3632,7 @@
 <li><strong>真正的快乐来自懂底层，而不只是机械抄竞品</strong>：2021 年底，磊磊借朋友一张 <strong>RTX 3080 Ti</strong> 显卡，<strong>七天七夜睡在朋友办公室里自己从零复现 Google BERT</strong>，听着显卡嗡嗡作响、盯着 Loss 曲线升降开心得像孕育小孩——正是那段贴近底层的快乐与理解，奠定了他后面 5 年对 AI 工程的直觉。</li>
 </ol>
 <h3 class="ed-h3">二、工程护城河、1 小时上前端与两次被黑客爆破的血泪警示</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/08_leilei_1hr_frontend.jpg" data-lightbox-cap="依托稳固的大后端（登录 + 支付）与 Next.js / Vercel 流水线，1 小时甚至更短就能把一个全新领域的创意前端上线验证。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：一小时上一个前端站点"><img src="assets/photos/08_leilei_1hr_frontend.jpg" alt="一小时上一个前端站点" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">依托稳固的大后端（登录 + 支付）与 Next.js / Vercel 流水线，1 小时甚至更短就能把一个全新领域的创意前端上线验证。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>给非技术出身创业者的“背景音乐学架构法”</strong>：</li>
 </ol>
@@ -3553,6 +3655,9 @@
 <li><strong>教训二</strong>：千万别图省事把后台管理员密码设成 <strong><code class="inline-code">000000</code></strong>——磊磊坦白他们真设过 6 个 0，结果被无脑脚本瞬间爆破！</li>
 </ul>
 <h3 class="ed-h3">三、合规、收款防封、1,500 元美司与“赚美金回国花”的双重信息差</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/08_leilei_1500_ein.jpg" data-lightbox-cap="新手出海极速拿海外合规主体——1,500 元人民币一天办下美国科罗拉多州公司与 EIN 税号。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：1500块一天拿到EIN美国公司"><img src="assets/photos/08_leilei_1500_ein.jpg" alt="1500块一天拿到EIN美国公司" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">新手出海极速拿海外合规主体——1,500 元人民币一天办下美国科罗拉多州公司与 EIN 税号。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/08_leilei_earn_usd.jpg" data-lightbox-cap="水星银行（Mercury）/ Wise / Airwallex 美金卡直接绑定微信、支付宝、携程、美团在国内日常消费的实操链路。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：赚美金：海外美金卡绑定国内消费链路"><img src="assets/photos/08_leilei_earn_usd.jpg" alt="赚美金：海外美金卡绑定国内消费链路" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">水星银行（Mercury）/ Wise / Airwallex 美金卡直接绑定微信、支付宝、携程、美团在国内日常消费的实操链路。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/08_leilei_hard_product.jpg" data-lightbox-cap="用 Anthropic（天天封号、用户哭爹喊娘送钱都不要）抛出灵魂拷问——想做大做强上市，靠的是不可替代的产品硬气，而非一味低姿态讨好。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：你的产品要不要这么硬气"><img src="assets/photos/08_leilei_hard_product.jpg" alt="你的产品要不要这么硬气" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">用 Anthropic（天天封号、用户哭爹喊娘送钱都不要）抛出灵魂拷问——想做大做强上市，靠的是不可替代的产品硬气，而非一味低姿态讨好。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>连说三遍的生死铁律：出海支付一定要分散风险！</strong></li>
 </ol>
@@ -3577,6 +3682,8 @@
 <li><strong>终局格局：硬气产品与敲钟野心</strong>：磊磊拿 Anthropic 举例——天天封号、用户哭爹喊娘求着送钱都不要，凭什么？凭无可替代的技术与产品深度！而他的目标正是带着两人的极客产品走向纳斯达克/纽交所。</li>
 </ol>
 <h3 class="ed-h3">四、赞助商中性索引 04：Google Cloud 时飞</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/S4_gcloud_native_multimodal.jpg" data-lightbox-cap="告别传统“ASR→翻译→OCR→LLM→分类”五段串行拼接，用原生多模态一步理解音视频与图文，大幅压低延迟与 Token 账单。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：告别5段拼接原生多模态一步到位"><img src="assets/photos/S4_gcloud_native_multimodal.jpg" alt="告别5段拼接原生多模态一步到位" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">告别传统“ASR→翻译→OCR→LLM→分类”五段串行拼接，用原生多模态一步理解音视频与图文，大幅压低延迟与 Token 账单。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/S4_gcloud_50_questions_eval.jpg" data-lightbox-cap="别凭“让模型帮我写一封邮件看着不错”就盲目选型，必须拿自己业务最真实的 50 条用户问题建标准化测试集跑对比。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：拿自己50条真实用户问题跑一遍测"><img src="assets/photos/S4_gcloud_50_questions_eval.jpg" alt="拿自己50条真实用户问题跑一遍测" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">别凭“让模型帮我写一封邮件看着不错”就盲目选型，必须拿自己业务最真实的 50 条用户问题建标准化测试集跑对比。</span></figcaption></figure>
 <p class="ed-p">作为 Google Cloud 南区零售与物流架构师，时飞给全场疯狂搞钱的氛围补上了极其关键的另一半——<strong>生意起量后的“节流、降延迟与海外合规”</strong>：</p>
 <ol class="ed-ol">
 <li><strong>破除“凡事都用最强最贵模型”的误区</strong>：看清楚账单里 <strong>输入 Token / 输出 Token / Cache / 思考 Token（Thinking）</strong> 到底哪一块在烧钱。大量业务其实是<strong>“输入很复杂（图片、1 小时外语录音、产品故障视频），但结论很简单（Yes/No、1/2/3 分类、要不要转人工）”</strong>！</li>
@@ -3614,7 +3721,7 @@
       <span>日场 09 · 17:15</span>
       <span class="art-dot">·</span>
       <span>预计阅读 7 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>3 张现场实拍</span>
     </div>
     <h2 class="art-title">AI 赋能 B2B 外贸主动获客：Lookalike 与防封自动化</h2>
     <p class="art-speaker-line">主讲：<strong>Mark 高鹏远</strong></p>
@@ -3631,7 +3738,9 @@
 <li><strong>ToB 实体的核心商业魅力</strong>：交易路径虽长，但<strong>单个客户价值极高</strong>；更关键的是——<strong>只要海外买家拿到样品满意并下了首单，之后通常会持续稳定复购，几乎不会轻易更换供应商</strong>！因此 ToB 绝不该傻等被动询盘，极其值得用 AI 自动化去全球“主动猎客”。</li>
 <li><strong>传统外贸的两大死穴</strong>：① 业务员靠人工上 Google 一家家搜、一家家点官网判断是否匹配，信息处理耗时极长；② 手动安排邮件跟进极易遗忘中断，大量本可成交的线索在半路凉掉。</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/09_mark_b2b_painpoints.jpg" data-lightbox-cap="AI 自动化把外贸获客拆为 6 步标准流水线——AI 找客户 → CRM 按计划持续发信 → 询盘 → 报价 → 样品 → 长期复购订单。" data-lightbox-meta="现场高清实拍 · 1536×864"><button type="button" class="ed-fig-btn" aria-label="放大查看：传统外贸找客户的痛点与AI六步闭环"><img src="assets/photos/09_mark_b2b_painpoints.jpg" alt="传统外贸找客户的痛点与AI六步闭环" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">AI 自动化把外贸获客拆为 6 步标准流水线——AI 找客户 → CRM 按计划持续发信 → 询盘 → 报价 → 样品 → 长期复购订单。</span></figcaption></figure>
 <h3 class="ed-h3">二、精准找客户与锁定决策人的两条实战路径</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/09_mark_lookalike.jpg" data-lightbox-cap="路径 1（Lookalike）——把已经成交的高质量代表性种子客户直接交给 AI，让 AI 顺藤摸瓜挖全网同类潜在买家。" data-lightbox-meta="现场高清实拍 · 1536×864"><button type="button" class="ed-fig-btn" aria-label="放大查看：Lookalike：从种子客户找相似潜在客户"><img src="assets/photos/09_mark_lookalike.jpg" alt="Lookalike：从种子客户找相似潜在客户" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">路径 1（Lookalike）——把已经成交的高质量代表性种子客户直接交给 AI，让 AI 顺藤摸瓜挖全网同类潜在买家。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>路径一：Lookalike（有成交老客时首选，最稳最准）</strong></li>
 </ol>
@@ -3652,6 +3761,7 @@
 <li>千万别一上来去死磕世界 500 强——大企业审批链条动辄半年一年，小团队根本耗不起。Mark 团队明确锁死 <strong>员工 200 人以下的中小企业</strong>，直接定位拍板人 <strong>CEO、CTO</strong>，通过企业官网或 <strong>Apollo、Hunter</strong> 等数据平台 API 批量提取验证邮箱。</li>
 </ul>
 <h3 class="ed-h3">三、防封自动化发信参数、低成本账本与闭环自进化</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/09_mark_rate_limit_params.jpg" data-lightbox-cap="自研极简 CRM（公司表 + 联系人关联表）配自动化发信器，所有核心防封参数与业务反馈闭环全部透明公开。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：持续触达、CRM管理与业务反馈参数"><img src="assets/photos/09_mark_rate_limit_params.jpg" alt="持续触达、CRM管理与业务反馈参数" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">自研极简 CRM（公司表 + 联系人关联表）配自动化发信器，所有核心防封参数与业务反馈闭环全部透明公开。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>极简 CRM + 全自动无人值守发信规则（可直接照搬的参数表）</strong>：</li>
 </ol>
@@ -3697,7 +3807,7 @@
       <span>日场 10 · 17:55</span>
       <span class="art-dot">·</span>
       <span>预计阅读 13 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>10 张现场实拍</span>
     </div>
     <h2 class="art-title">拆选品、提转化：从千刀单品到万刀+单品的 4.3× 全复盘</h2>
     <p class="art-speaker-line">主讲：<strong>苏苏</strong></p>
@@ -3710,9 +3820,11 @@
   <div class="art-prose">
     <h3 class="ed-h3">一、从大厂产品经理“严重水土不服”到 1.5 个月把转化率拉高 4.3 倍</h3>
 <p class="ed-p">苏苏曾先后在万兴（哥飞戏称“出海黄埔军校第一名万兴，第二名飞书”）、腾讯、网易云音乐担任产品经理。刚离职做一人公司时，她以为凭大厂资源视野成功是手拿把攥，结果<strong>收入曲线拉出了一条漫长的平行线</strong>——原因一是大厂平台资源个人根本带不走，二是待在产品舒适圈里一度极其抗拒“找词”。</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_10x_mrr_curve.jpg" data-lightbox-cap="走出漫长平缓期后，9 月起新打法全面生效，随后 10–11 月一个半月密集把核心站点 订单 / UV 转化率暴拉 4.3 倍，实现阶跃突破。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：苏苏MRR与订阅增长曲线"><img src="assets/photos/10_susu_10x_mrr_curve.jpg" alt="苏苏MRR与订阅增长曲线" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">走出漫长平缓期后，9 月起新打法全面生效，随后 10–11 月一个半月密集把核心站点 订单 / UV 转化率暴拉 4.3 倍，实现阶跃突破。</span></figcaption></figure>
 <p class="ed-p">真正的转折发生在今年 7 月 4 日哥飞深圳线下黑客松：三人小组硬把“找词”任务推给了她，硬着头皮干完后突然打通任督二脉——发现找词并不可怕，再叠加自己最擅长的产品拆解与数据迭代，9 月起收入曲线直线起飞！</p>
 <h3 class="ed-h3">二、看过 1,000–2,000 个产品浓缩出的选品双路径：常青树 × 大黑马</h3>
 <p class="ed-p">苏苏紧盯两张真金白银榜单——<strong>Stripe 出站流量榜</strong> 与 <strong>TrustMRR 收入榜</strong>，过去大半年刷完 1,000–2,000 个出海产品，沉淀出两条高胜率路径：</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_old_tree_new_sprout.jpg" data-lightbox-cap="面对常年霸榜的“常青树”绝不正面硬抄，而是从“更垂直细分场景 / 更合适渠道 / 更顺畅收费”三个缝隙发新芽。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：常青树老树发新芽三个切口"><img src="assets/photos/10_susu_old_tree_new_sprout.jpg" alt="常青树老树发新芽三个切口" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">面对常年霸榜的“常青树”绝不正面硬抄，而是从“更垂直细分场景 / 更合适渠道 / 更顺畅收费”三个缝隙发新芽。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>路径一：常青树——“老树发新芽”三大绝佳切口</strong></li>
 </ol>
@@ -3723,6 +3835,7 @@
 <li><strong>切口 3（收费更顺畅）</strong>：<code class="inline-code">the face report</code> 卖脸型检测 + 变美报告，一份收 <strong>$10–$20</strong>——其实“脸型检测”这个老词早就有百万月流量的老网站，但那些老站以前根本没想通怎么优雅变现！</li>
 <li><em>怎么挖新芽？</em> 把 <code class="inline-code">TurboScribe</code> 这类常青树丢回谷歌，用 Sunday 的“词找站、站找词”扫一遍周边冒出的新分支站点。</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_five_darkhorses.jpg" data-lightbox-cap="按“上手难易度 × 需求持久度”拆分五类大黑马，标黄两类（大平台利基、长青游戏周边）最适合新手低门槛切入。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：五类大黑马选适合的仗"><img src="assets/photos/10_susu_five_darkhorses.jpg" alt="五类大黑马选适合的仗" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">按“上手难易度 × 需求持久度”拆分五类大黑马，标黄两类（大平台利基、长青游戏周边）最适合新手低门槛切入。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>路径二：大黑马——先用 Grok 溯源避坑，再按五类挑适合自己的仗</strong></li>
 </ol>
@@ -3738,6 +3851,7 @@
 <li><strong>正确抄法</strong>：立刻打开 <strong><code class="inline-code">web.archive.org</code>（时光机）</strong>，去扒它<strong>上线第 1 个版本</strong>，或者<strong>流量刚起飞拐点那个版本</strong>——那才是它单枪匹马打穿冷启动的真实转化利器！</li>
 </ul>
 <h3 class="ed-h3">三、把细碎体验结构化：“骨干 × 枝叶 × 质感 × 灵魂（钩/抓/留）”</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_product_skeleton.jpg" data-lightbox-cap="先把产品“骨干”跑通完成注册→付费全闭环，并可直接把此框架喂给 AI 帮你拆解对标优秀站点。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：产品体验骨干框架"><img src="assets/photos/10_susu_product_skeleton.jpg" alt="产品体验骨干框架" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">先把产品“骨干”跑通完成注册→付费全闭环，并可直接把此框架喂给 AI 帮你拆解对标优秀站点。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>骨干（跑通全流程 + 盯紧“看不见的数值设计”）</strong>：</li>
 </ol>
@@ -3757,6 +3871,7 @@
 <li><strong>卖 $100 美金的网页和卖 $0.99 的网页，绝对不能长一样！</strong></li>
 <li>两个一针见血的实战细节：① <strong>层次感</strong>：很多人用 AI 写页面没顾移动端，结果手机上打开 Pricing 页 <strong><code class="inline-code">Buy Now</code> 按钮根本不在首屏</strong>，甚至多套餐连左右滑动提示都没有，转化天然腰斩；② <strong>呼吸感</strong>：用 Codex 直接生成的页面常出现“标题折 3 行、副标题又折 3 行、满屏密密麻麻全是字”，这种毫无呼吸感的页面根本没人敢掏 $100–$200！</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_human_nature_hook.jpg" data-lightbox-cap="产品注入人性的三板斧——钩（让人试）、抓（让人买）、留（让人回来）。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：从人性强化产品：钩抓留"><img src="assets/photos/10_susu_human_nature_hook.jpg" alt="从人性强化产品：钩抓留" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">产品注入人性的三板斧——钩（让人试）、抓（让人买）、留（让人回来）。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>灵魂（从人性底层设计“钩 · 抓 · 留”）</strong>：</li>
 </ol>
@@ -3766,7 +3881,11 @@
 <li><strong>留（让人回来）</strong>：学 <strong>QQ 音乐</strong> 沉淀歌单与本地收藏，让用户在你的站里积累<strong>个人资产库、模板库、工作流与历史数据</strong>，把迁移去竞品的痛苦成本拉到最高！</li>
 </ul>
 <h3 class="ed-h3">四、踩单车螺旋节奏 + 1.5 个月拉高转化率 4.3× 的五大数据实战</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_core_benchmarks.jpg" data-lightbox-cap="先定清行业基准线（注册率 40%–50%、订单/UV 千分之五），绝不在无假设状态下把原始数据直接扔给 AI 绕晕自己。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：锁定核心指标基准线：注册40-50%与订单千分之5"><img src="assets/photos/10_susu_core_benchmarks.jpg" alt="锁定核心指标基准线：注册40-50%与订单千分之5" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">先定清行业基准线（注册率 40%–50%、订单/UV 千分之五），绝不在无假设状态下把原始数据直接扔给 AI 绕晕自己。</span></figcaption></figure>
 <p class="ed-p"><strong>何时启动优化？</strong> 没流量别瞎抠转化！先冷启动到 <strong>日 UV ≥ 300</strong>（按千分之五订单率差不多每天能见 1 单，有真实反馈），然后像<strong>踩单车</strong>一样左右脚交替螺旋上升：产品 1.0 → 踩流量到 300 UV → 踩转化过基线 → 再踩流量到 1,000 UV → 再踩转化！同时必须盯紧<strong>流量质量分组</strong>（印度流量或博客流量不能混在优质工具页里算均值）与<strong>移动端</strong>（如今很多 AI SaaS <strong>移动端流量高达 80%</strong>，而开发者全在 PC 上 Vibe Coding，极易改错！）。</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_43x_checkout_4to8.jpg" data-lightbox-cap="组合运用交叉分析、三层下钻、同期对比、跨站迁移与录屏分析，把核心环节付费墙到 Checkout 直接翻倍（4% → 8%），最终带动整体转化率跃升 4.3×。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：转化率提升4.3X复盘：付费墙到Checkout 4%→8%"><img src="assets/photos/10_susu_43x_checkout_4to8.jpg" alt="转化率提升4.3X复盘：付费墙到Checkout 4%→8%" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">组合运用交叉分析、三层下钻、同期对比、跨站迁移与录屏分析，把核心环节付费墙到 Checkout 直接翻倍（4% → 8%），最终带动整体转化率跃升 4.3×。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_pricing_tier_gap.jpg" data-lightbox-cap="录屏发现用户在多个套餐间反复鼠标来回犹豫最后直接关闭——按“第 2 档 vs 第 1 档 2×–3×、第 3 档 vs 第 2 档 3×–5× + 凸显套餐用量”重构定价后，Checkout 率直线起飞。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：看定价到Checkout提升：拉大每档价差"><img src="assets/photos/10_susu_pricing_tier_gap.jpg" alt="看定价到Checkout提升：拉大每档价差" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">录屏发现用户在多个套餐间反复鼠标来回犹豫最后直接关闭——按“第 2 档 vs 第 1 档 2×–3×、第 3 档 vs 第 2 档 3×–5× + 凸显套餐用量”重构定价后，Checkout 率直线起飞。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_wait_time_ux.jpg" data-lightbox-cap="来自上海 Johnny 启发的“哇塞一下”彩蛋——借鉴全民 K 歌加载伴奏时给动效和声乐小贴士的古早智慧，把等待瞬间和关键里程碑做成动效反馈与价值文案，停留时长直接从 1 分钟+ 翻倍至 2 分钟+！" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：哇塞一下延长停留时长1分钟到2分钟+"><img src="assets/photos/10_susu_wait_time_ux.jpg" alt="哇塞一下延长停留时长1分钟到2分钟+" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">来自上海 Johnny 启发的“哇塞一下”彩蛋——借鉴全民 K 歌加载伴奏时给动效和声乐小贴士的古早智慧，把等待瞬间和关键里程碑做成动效反馈与价值文案，停留时长直接从 1 分钟+ 翻倍至 2 分钟+！</span></figcaption></figure>
 <p class="ed-p">苏苏现场完整演示了把单站转化拉升 <strong>4.3×</strong> 的 <strong>5 大精准手术</strong> + 1 个彩蛋：</p>
 <ol class="ed-ol">
 <li><strong>交叉分析（反直觉大发现！）</strong>：把花钱买的广告流量与 SEO 自然流量对比，震惊发现<strong>广告用户注册率反而比 SEO 更差</strong>！她立刻提出假设：愿意点广告进来的人更心急、本身就有付费意愿，根本不在乎你弹那几个免费积分福利弹窗。<strong>果断把广告入口的福利积分弹窗全部砍掉</strong>，转化率立竿见影上涨！</li>
@@ -3776,6 +3895,7 @@
 <li><strong>高 ROI 录屏法（只看两类黄金人群，拒绝看瞎眼！）</strong>：AI 根本看不懂几十分钟的录屏，人工看全量又太耗时。苏苏只抓两类人看：① <strong>美国用户进了 Checkout 却没下单</strong>（有钱 + 极强意向却放弃 = 必然有巨大摩擦阻力）；② <strong>注册拿了免费积分却不生成</strong>。正是看录屏时，她亲眼目睹用户在月套餐、年套餐、积分包间把鼠标来回划了半天，纠结到最后直接关页！对照 Pollo 重构定价：<strong>把第 2 档相对第 1 档价差拉到 2×–3×，第 3 档相对第 2 档拉到 3×–5×</strong>，并凸显具体用量，付费墙到 Checkout 直接翻倍（<strong>4% → 8%</strong>）！</li>
 <li><strong>“哇塞一下”停留翻倍彩蛋</strong>（致谢上海 Johnny）：在生成等待期、登录成功、支付成功、邀请好友成功等关键节点，加入动效反馈与价值文案（类似全民 K 歌伴奏等待期的声乐技巧），<strong>平均停留时长从 1 分钟+ 翻倍至 2 分钟+</strong>！</li>
 </ol>
+<figure class="ed-figure" data-lightbox-src="assets/photos/10_susu_four_pitfalls.jpg" data-lightbox-cap="苏苏自剖四大坑——被过往大厂产品经验束缚拍脑袋做品（前两坑）与对新事物开放度不够（后两坑），送给所有新人四个字：归零心态，先执行再迭代。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：我踩过的四个坑"><img src="assets/photos/10_susu_four_pitfalls.jpg" alt="我踩过的四个坑" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">苏苏自剖四大坑——被过往大厂产品经验束缚拍脑袋做品（前两坑）与对新事物开放度不够（后两坑），送给所有新人四个字：归零心态，先执行再迭代。</span></figcaption></figure>
 <hr class="ed-hr" />
   </div>
 
@@ -3794,7 +3914,7 @@
       <span>加场 11 · 日场合影前</span>
       <span class="art-dot">·</span>
       <span>预计阅读 10 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>6 张现场实拍</span>
     </div>
     <h2 class="art-title">大多数 AI 公司，应该认真考虑卖掉（含哥飞 2,600 万 PV 品牌词夺回）</h2>
     <p class="art-speaker-line">主讲：<strong>颜姣 Iris（日场提前加场）</strong></p>
@@ -3822,12 +3942,15 @@
 </ol>
 <h3 class="ed-h3">二、颜姣 Iris：为什么大多数 AI 公司都应该认真考虑卖掉？</h3>
 <p class="ed-p">因下午议程提前结束，哥飞把原本排在晚间 20:25 的<strong>颜姣 Iris</strong>（合一创享，一级二级私募与上市公司并购老兵，<strong>10 月刚刚帮哥飞群友完成了一笔给香港中资上市公司的完整交割且尾款已落袋，标的从去年 6 月签约至今 MRR 已大涨 6 倍实现三方共赢！</strong>）提前请到日场合影前分享。</p>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_11_yanjiao_us_cn_ma.jpg" data-lightbox-cap="身处中国但做全球消费市场的开发者，必须同时读懂美国与中国两套完全不同的并购市场规则。" data-lightbox-meta="官方云相册直拍 · 720×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：2026年AI并购市场概览：美国vs中国"><img src="assets/photos/alltuu_11_yanjiao_us_cn_ma.jpg" alt="2026年AI并购市场概览：美国vs中国" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">身处中国但做全球消费市场的开发者，必须同时读懂美国与中国两套完全不同的并购市场规则。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/11_yanjiao_pricing_logic.jpg" data-lightbox-cap="2026 美国头部 AI 并购已彻底切向“买收入、流量入口与战略卡位”——Cursor→SpaceX（$600 亿全股票，≈15× ARR）、Zscaler→CrowdStrike（11.3×）、Applied Compute→Palo Alto（&gt;30× 人才卡位溢价）、World Labs→AMD（$82 亿，较 C 轮 +60%）。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：定价逻辑：从买故事到买收入"><img src="assets/photos/11_yanjiao_pricing_logic.jpg" alt="定价逻辑：从买故事到买收入" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">2026 美国头部 AI 并购已彻底切向“买收入、流量入口与战略卡位”——Cursor→SpaceX（$600 亿全股票，≈15× ARR）、Zscaler→CrowdStrike（11.3×）、Applied Compute→Palo Alto（&gt;30× 人才卡位溢价）、World Labs→AMD（$82 亿，较 C 轮 +60%）。</span></figcaption></figure>
 <h4 class="ed-h4">1. 中美并购市场的根本差异与 5 条美国买方主线</h4>
 <ul class="ed-list">
 <li><strong>美国市场</strong>：单笔动辄 <strong>10 亿–百亿美元</strong>，但<strong>以股票对价为主</strong>（如 Cursor 卖给 SpaceX 几乎全是 SpaceX 股票）；二级市场 70–80% 毛利成熟 SaaS 基准约 <strong>10× ARR</strong>，再按成长性与人才卡位浮动（如 OpenAI 核心班底的 Applied Compute 拿 30×+ 溢价）。五条主线：① 买流量入口（SpaceX 买 Cursor）；② 补 AI 安全底座；③ 芯片厂补核心人才（AMD 购李飞飞 World Labs）；④ 大模型厂收垂类数据/Agent（OpenAI 收海外 Agent、Anthropic 押注 Coding 第一、金融与医疗第二并连收两家医疗 AI）；⑤ 细分行业卡位。</li>
 <li><strong>中国市场（更贴合哥飞社群！）</strong>：<strong>以真金白银现金为主（钱落袋不慌！）</strong>，交易体量以 <strong>10 亿人民币以内居多</strong>。除了智谱收购中科嘉和补 Infra 外，主流买盘是<strong>上市公司买 AI 应用补齐产业能力</strong>与<strong>传统企业跨界收购转型 AI</strong>。</li>
 </ul>
 <h4 class="ed-h4">2. 不同收入体量，我的项目到底能卖多少钱？（全分层估值表）</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/11_yanjiao_300k_to_5m_39x.jpg" data-lightbox-cap="最贴近独立开发者的年入 $30 万–$500 万美金甜区——海外 Micro-PE 全现金收购中位数 3.9× 年净利（主流 3–5×），80–90 天交割（资料干净最快 30 天打款）。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：年入30万-500万美金标的3.9倍真实成交数据"><img src="assets/photos/11_yanjiao_300k_to_5m_39x.jpg" alt="年入30万-500万美金标的3.9倍真实成交数据" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">最贴近独立开发者的年入 $30 万–$500 万美金甜区——海外 Micro-PE 全现金收购中位数 3.9× 年净利（主流 3–5×），80–90 天交割（资料干净最快 30 天打款）。</span></figcaption></figure>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>年收入 / 业务体量</th><th>主流买家与交易方式</th><th>真实估值倍数参考</th><th>交割节奏与约束</th></tr></thead><tbody><tr><td><strong>年入 $30 万–$500 万</strong>（海外 Micro-PE 快卖）</td><td>Acquire.com / Empire Flippers / Quiet Light / Tiny / SureSwift</td><td><strong>3–5× 年净利润（中位数 3.9×）</strong> 或约 4× ARR（视资产性质）</td><td><strong>全现金、不卖身不对赌</strong>，80–90 天交割（颜姣实操某案仅 1 个月对赌 + 1 年顾问期纯资产交割）</td></tr><tr><td><strong>国内上市公司收购（快清档）</strong></td><td>上市公司/产业买方现金收购（受证监会 PE 审慎口径影响）</td><td><strong>4–6× 净利润</strong></td><td>不卖身、不对赌、快速出清去做下一个项目</td></tr><tr><td><strong>国内上市公司收购（共增长高档）</strong></td><td>产业整合买方（分期支付如 30% / 30% / 40%）</td><td><strong>8–20× 当年 PE</strong>（或对赌期年均净利润 <strong>6–10×</strong>）</td><td>创始人留任、<strong>对赌 3 年</strong>、借上市公司垫资数千万上亿与客户管道放大 3 倍</td></tr><tr><td><strong>年入 $500 万–$1 亿+</strong></td><td>海外平台巨头（Wix、Canva、Adobe 等）</td><td>高倍数溢价，核心看“收完能不能靠买方管道二次爆发”</td><td>例：Wix 收购 Base44 后借分发管道从 $1 亿+ 迅速冲到 <strong>$2.5 亿 ARR</strong></td></tr><tr><td><strong>小项目抱团（Roll-up 整合并购）</strong></td><td>颜姣团队正在推进的并购基金打包方案</td><td>把 <strong>5–10 家约 $10 万 MRR</strong> 项目按生态位打包成百万级资产</td><td>解决单打独斗体量不够上市公司门槛的痛点</td></tr></tbody></table></div>
 <h4 class="ed-h4">3. 反人性的最佳卖出时机：为什么必须在“你最舍不得的时候卖”？</h4>
 <ol class="ed-ol">
@@ -3835,7 +3958,9 @@
 <li><strong>算清交割时间账</strong>：动念到交割至少 <strong>3–6 个月</strong>，后续对赌或尾款周期又需 <strong>3 个月–3 年</strong>——<strong>如果在最高峰才动念卖，交割到一半行业开始下行，尾款拿不到、买方也难交代</strong>！唯有在“还在高速增长、自己最舍不得放手”的时候启动，才能卖上最高价并稳稳拿完所有尾款。</li>
 </ol>
 <h4 class="ed-h4">4. 谁会买？哪两类买家千万别碰？</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/11_yanjiao_who_buys.jpg" data-lightbox-cap="四类买方动机——主推 01 FOMO 补齐节奏与 02 产业整合协同；专业机构明确不建议碰 03 证券化套利与 04 退市预警类买方。" data-lightbox-meta="现场高清实拍 · 1919×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：为什么买与谁会买四类买家"><img src="assets/photos/11_yanjiao_who_buys.jpg" alt="为什么买与谁会买四类买家" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">四类买方动机——主推 01 FOMO 补齐节奏与 02 产业整合协同；专业机构明确不建议碰 03 证券化套利与 04 退市预警类买方。</span></figcaption></figure>
 <h4 class="ed-h4">5. “以终为始”三条架构底线（无论卖不卖公司，月入过万刀后都该立刻做！）</h4>
+<figure class="ed-figure" data-lightbox-src="assets/photos/11_yanjiao_structure_for_exit.jpg" data-lightbox-cap="股权清晰（绝不签优先购买权与一票否决权）、资产独立可迁移（$500 万以下 90% 为资产交割）、紧盯买家最看重的复购率。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：以终为始为卖掉而架构：股权/资产/买家关注"><img src="assets/photos/11_yanjiao_structure_for_exit.jpg" alt="以终为始为卖掉而架构：股权/资产/买家关注" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">股权清晰（绝不签优先购买权与一票否决权）、资产独立可迁移（$500 万以下 90% 为资产交割）、紧盯买家最看重的复购率。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>股权极简底线（血泪教训！）</strong>：没拿 VC 高估值融资反而是哥飞社群的天然优势（拿了 1 亿估值卖不到 1 亿还得给投资人补差价）。但股权协议里<strong>绝对不要签两条毒丸条款</strong>：① <strong>优先购买权</strong>；② <strong>股东一票否决权</strong>（颜姣今年亲历一个案子，就因为某小股东握有一票否决权，硬生生卡死导致错失行业最高景气卖出窗口！）。</li>
 <li><strong>资产主体独立底线</strong>：<strong>500 万美金以下 90% 是纯资产交割</strong>（域名、代码库、数据库、支付与订阅账号打包从公司 A 迁移到公司 B）。做到月入几万美金后，<strong>绝不能再把所有支付账号和代码全挂在个人名下</strong>，尽早装进独立干净的公司主体。</li>
@@ -3843,6 +3968,7 @@
 <li><strong>并购的本质 = 卖方的“设计题” × 买方的“计算题”</strong>：买方董事长内心永远只算两笔账——“多久回本？不回本多大风险？”而优秀卖方顾问要懂创造需求：颜姣分享曾有一家传统大企业想出海做 AI 却不敢直接砸几个亿收大项目，她帮对方设计了<strong>“两步走方案”——先收一个小项目试手建立团队信心（成本远低于自己试错烧几千万），跑通再收亿级标的</strong>，瞬间打通交易！</li>
 </ol>
 <h3 class="ed-h3">三、日场圆满收官大合影</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_11_group_photo_wide.jpg" data-lightbox-cap="颜姣提前加场结束后全员留影。哥飞笑称 2023 年 12 月 9 日第一届线下合影里那一桌桌人，现在全都在群里沉默不说话了——“懂的都懂，在群里不说话的都是赚到挺多钱的。”" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：第七届哥飞出海大会日场全员大合影官方广角照"><img src="assets/photos/alltuu_11_group_photo_wide.jpg" alt="第七届哥飞出海大会日场全员大合影官方广角照" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">颜姣提前加场结束后全员留影。哥飞笑称 2023 年 12 月 9 日第一届线下合影里那一桌桌人，现在全都在群里沉默不说话了——“懂的都懂，在群里不说话的都是赚到挺多钱的。”</span></figcaption></figure>
   </div>
 
   
@@ -3860,7 +3986,7 @@
       <span>晚场 01 · 20:00</span>
       <span class="art-dot">·</span>
       <span>预计阅读 8 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>2 张现场实拍</span>
     </div>
     <h2 class="art-title">AI 产品出海，第一笔 $1,000 广告费应该怎么花？</h2>
     <p class="art-speaker-line">主讲：<strong>Galen 船长（晚场 01）</strong></p>
@@ -3872,6 +3998,8 @@
 
   <div class="art-prose">
     <h3 class="ed-h3">一、破冰框架：两种流量入口，指向同一个“首次付费”目标</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_12_galen_first_ad_budget.jpg" data-lightbox-cap="Galen 船长（HSOU 汇搜，15 分钟深度分享）开场主屏——以 AI 视频生成（Dreamina / Seedance 2.0 实测示例）贯穿全案，讲透从流量、注册、付费到可复制增长的完整财务闭环。" data-lightbox-meta="官方云相册直拍 · 720×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：Galen船长开场主屏：AI产品出海第一笔广告费应该怎么花"><img src="assets/photos/alltuu_12_galen_first_ad_budget.jpg" alt="Galen船长开场主屏：AI产品出海第一笔广告费应该怎么花" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Galen 船长（HSOU 汇搜，15 分钟深度分享）开场主屏——以 AI 视频生成（Dreamina / Seedance 2.0 实测示例）贯穿全案，讲透从流量、注册、付费到可复制增长的完整财务闭环。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_12_galen_two_entries.jpg" data-lightbox-cap="Galen 第 04/13 页核心结构——左路 Google Search（主动搜索：承接已有需求），右路 Meta Feed / Reels（内容触达：激发潜在需求），但两条路必须统一汇入“同一产品页 → 注册 → 首次付费”，用同一把尺子裁判渠道优劣。" data-lightbox-meta="官方云相册直拍 · 721×479"><button type="button" class="ed-fig-btn" aria-label="放大查看：两种流量入口，一个付费目标：主动搜索vs内容触达"><img src="assets/photos/alltuu_12_galen_two_entries.jpg" alt="两种流量入口，一个付费目标：主动搜索vs内容触达" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">Galen 第 04/13 页核心结构——左路 Google Search（主动搜索：承接已有需求），右路 Meta Feed / Reels（内容触达：激发潜在需求），但两条路必须统一汇入“同一产品页 → 注册 → 首次付费”，用同一把尺子裁判渠道优劣。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>先把两类广告的底层角色分清</strong>：</li>
 </ol>
@@ -4008,7 +4136,7 @@
       <span>晚场 02 · 20:25–22:45</span>
       <span class="art-dot">·</span>
       <span>预计阅读 14 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>5 张现场实拍</span>
     </div>
     <h2 class="art-title">2.5 小时全流程实操：降临日历真相、15 分钟建站与 Hackathon 规则</h2>
     <p class="art-speaker-line">主讲：<strong>哥飞晚场实操（晚场 02）</strong></p>
@@ -4039,6 +4167,7 @@
 <li><strong>第四步（仅 800 种子 UV 引爆 11.8 万同时在线！）</strong>：当晚圣诞树只给日历导过去 <strong>约 800 个美国种子 UV</strong>——凌晨 4:14 在线 196 → 4:45 飙到 300 兴奋得彻底失眠 → 早 8:00 飙到 1,800 在群里炫耀，结果有敏锐群友看截图当天（30 号）就抢注了 <code class="inline-code">.org</code> → 12 月 1 日 5 分钟在线 7,600、单日 8.7 万 UV → <strong>12 月 2 日登顶 5 分钟在线 11.8 万</strong>！</li>
 <li><strong>爆笑防刷插曲</strong>：后来有群友往接口狂灌假流量，5 分钟在线一路飙到 <strong>51 万</strong>，幸亏自研 <code class="inline-code">PVUV</code> 统计系统能精准识别真人占比（当时真人率骤降，90%+ 为假量），瞬间揪出异常。</li>
 </ul>
+<figure class="ed-figure" data-lightbox-src="assets/photos/12_gefei_adsense_screen.jpg" data-lightbox-cap="晚场 21:11 哥飞展示降临日历 Google AdSense 后台——12 月 8 日审过 2.5 小时即进账 $351，次日因流量骤增遭限流（覆盖率从 92% 跌至 19%/14%），因纯真流量无科技量，11–13 日逐日自动恢复至日赚 $800–$1,000。" data-lightbox-meta="现场高清实拍 · 1280×960"><button type="button" class="ed-fig-btn" aria-label="放大查看：哥飞晚场展示AdSense限流与回升实测大屏"><img src="assets/photos/12_gefei_adsense_screen.jpg" alt="哥飞晚场展示AdSense限流与回升实测大屏" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">晚场 21:11 哥飞展示降临日历 Google AdSense 后台——12 月 8 日审过 2.5 小时即进账 $351，次日因流量骤增遭限流（覆盖率从 92% 跌至 19%/14%），因纯真流量无科技量，11–13 日逐日自动恢复至日赚 $800–$1,000。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>AdSense 限流自动恢复真相 + 主动砍掉首屏广告 + 秒退保账铁律</strong>：</li>
 </ol>
@@ -4048,6 +4177,7 @@
 <li><strong>不可妥协的退款铁律</strong>：传播主力是美国中小学生，常出现祖母来信称“以为是给孩子教会捐款，误付了 <code class="inline-code">$19.9</code> 求退款”甚至误付 <code class="inline-code">$199</code>——哥飞原则极简单：<strong>只要有人来退，无论 $19.9 还是 $199 统统秒退！</strong> 绝不能因小失大吃一笔银行争议（Chargeback）把收款账号干废。</li>
 </ul>
 <h3 class="ed-h3">二、反幸存者偏差：原创全败 vs “插花”与 AI 死磕十几轮做到日均 1 万 UV</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/alltuu_12_gefei_newyear_app.jpg" data-lightbox-cap="哥飞展示节日矩阵站实时监测屏——NewYear.app（≈73.3K+ Visitors、99% Human share）与挂在其子域名测试的 NorN Test（nice.newyear.app，≈67.7K+ Visitors、147K Pageviews）。" data-lightbox-meta="官方云相册直拍 · 721×480"><button type="button" class="ed-fig-btn" aria-label="放大查看：哥飞晚场实操现场展示NewYear.app实时数据面板"><img src="assets/photos/alltuu_12_gefei_newyear_app.jpg" alt="哥飞晚场实操现场展示NewYear.app实时数据面板" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">官方云相册直拍</span><span class="ed-fig-desc">哥飞展示节日矩阵站实时监测屏——NewYear.app（≈73.3K+ Visitors、99% Human share）与挂在其子域名测试的 NorN Test（nice.newyear.app，≈67.7K+ Visitors、147K Pageviews）。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>坦白局：千万别“灵机一动去原创”！</strong></li>
 </ol>
@@ -4063,6 +4193,8 @@
 <li>初版透明玻璃瓶+假花悬浮在空中丑得离谱（但老美竟然依然肯传，有了正反馈才有动力迭代！）→ 放弃写实仿真改走<strong>水彩艺术画风</strong> + 调用透明底图 API → 花梗老跟瓶口对不上，哥飞想出绝招：<strong>把斜口花瓶切开成“前 / 中 / 后”三层，花放中间层，视觉上瞬间真正插进瓶里！</strong> → 补加绿叶后景、小红果前景、扩充 6 种新花凑满两排 → 去掉干扰视线的背景波点、做明信片/相框/拍立得分享图 → 修掉后景遮挡、修掉 AI 复制蛋糕代码残留的 <code class="inline-code">cake</code> 删除按钮和丑陋滚动条——<strong>好产品从来不是 AI 一句话生成的，而是人带着审美死磕十几轮磨出来的！</strong></li>
 </ul>
 <h3 class="ed-h3">三、现场 35 分钟实操全拆解：Similarweb 选词、ChatGPT 推荐反杀、GeFeiSites 建站与“无人值守 AI 运营”</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/12_gefei_sites_engine.jpg" data-lightbox-cap="一次部署后彻底告别敲代码与手动配服务器，全交由连上 MCP 引擎的 AI 建站、改站、自检、发布与任意回滚（社群会员 99 元象征性收费防不珍惜，非会员 1,999 元）。" data-lightbox-meta="现场高清实拍 · 1520×906"><button type="button" class="ed-fig-btn" aria-label="放大查看：GeFeiSites建站引擎理念与会员定价"><img src="assets/photos/12_gefei_sites_engine.jpg" alt="GeFeiSites建站引擎理念与会员定价" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">一次部署后彻底告别敲代码与手动配服务器，全交由连上 MCP 引擎的 AI 建站、改站、自检、发布与任意回滚（社群会员 99 元象征性收费防不珍惜，非会员 1,999 元）。</span></figcaption></figure>
+<figure class="ed-figure" data-lightbox-src="assets/photos/12_gefei_claudecode_prompt.jpg" data-lightbox-cap="晚间 21:51 现场实拍哥飞给 Claude Code 下达建站指令，驱动 GeFeiSites MCP 引擎在 15 分钟内完成首版上线、35 分钟完成图生/文生合二为一与手机端重叠 Bug 自动修复。" data-lightbox-meta="现场高清实拍 · 1920×1080"><button type="button" class="ed-fig-btn" aria-label="放大查看：哥飞用ClaudeCode与GeFeiSites现场建站指令"><img src="assets/photos/12_gefei_claudecode_prompt.jpg" alt="哥飞用ClaudeCode与GeFeiSites现场建站指令" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">晚间 21:51 现场实拍哥飞给 Claude Code 下达建站指令，驱动 GeFeiSites MCP 引擎在 15 分钟内完成首版上线、35 分钟完成图生/文生合二为一与手机端重叠 Bug 自动修复。</span></figcaption></figure>
 <ol class="ed-ol">
 <li><strong>三个极度硬核的选词与 GEO 现场洞察</strong>：</li>
 </ol>
@@ -4093,6 +4225,7 @@
 <li><strong>真实数据复盘案例（反直觉！）</strong>：12 月中旬新客面对 24 天降临日历觉得“前十几天空着太孤单”，AI 提议给新客推出 <strong>12 天简化版日历</strong>，结果<strong>新客三项核心指标全部达到老版平均水平的 2 倍</strong>（全盘 K 值稳在 <strong>0.86–0.87</strong>、主人分享率 <strong>13.5%</strong>、收到链接的用户有 <strong>37%</strong> 顺手新建了自己的日历）。为此哥飞自掏 <strong>$2,200 充进单号 Claude</strong> 保持完整上下文，同时规划引擎内置 DeepSeek / OpenRouter 把常规运营巡检成本打到极低。</li>
 </ul>
 <h3 class="ed-h3">四、第四届上站 Hackathon 现场公布官方完整规则</h3>
+<figure class="ed-figure" data-lightbox-src="assets/photos/12_gefei_evening_hall.jpg" data-lightbox-cap="晚间近十点会场座无虚席，现场宣布第四届 Hackathon 规则后大批参会者连夜回酒店组队开干。" data-lightbox-meta="现场高清实拍 · 1706×1280"><button type="button" class="ed-fig-btn" aria-label="放大查看：晚场21:55满场实操氛围实拍"><img src="assets/photos/12_gefei_evening_hall.jpg" alt="晚场21:55满场实操氛围实拍" loading="lazy" decoding="async" /><span class="ed-fig-zoom" aria-hidden="true">点击放大</span></button><figcaption><span class="ed-fig-tag">现场高清实拍</span><span class="ed-fig-desc">晚间近十点会场座无虚席，现场宣布第四届 Hackathon 规则后大批参会者连夜回酒店组队开干。</span></figcaption></figure>
 <div class="ed-table-wrap"><table class="ed-table"><thead><tr><th>规则维度</th><th>现场公布硬性标准</th></tr></thead><tbody><tr><td><strong>防作弊时间铁律</strong></td><td>参赛域名必须在 <strong>2026 年 12 月 13 日 22:00 后全新注册</strong>（老域名老站一律禁赛）</td></tr><tr><td><strong>赛道与建站工具</strong></td><td><strong>赛道完全不限</strong>（SEO 新词/老词、GEO、红人、裂变皆可）；建站工具不限，<strong>但必须接入 <code class="inline-code">PVUV</code> 认证真人占比与爬虫上报</strong></td></tr><tr><td><strong>组队机制</strong></td><td>建议每组最多 3 人（1–5 人皆可），<strong>每组限交 1 个作品</strong>；个人可跨组参与，但最多只能担任 <strong>1 个小组的组长</strong></td></tr><tr><td><strong>核心评分与加分项</strong></td><td>① UI、需求精准度与交互体验；② <strong>ChatGPT 三大爬虫（<code class="inline-code">GPTBot</code>/<code class="inline-code">OAI-SearchBot</code>/<code class="inline-code">ChatGPT-User</code>）首次抓取及各渠道真实流量</strong>；③ <strong>功能完整性加分</strong>：完整走通 Google 登录与真实支付（Stripe / Subotiz / Waffo / Dodo Payments 皆可）</td></tr><tr><td><strong>提交、评审与奖金</strong></td><td><strong>12 月 14 日 15:00 开启提交</strong>；先由程序按客观数据打分 + 现场全体群友互评（7 月探索的高效机制），力争 <strong>19:00 前颁奖</strong>；<strong>全部门票收入如数化作丰厚奖金发还给大家</strong></td></tr></tbody></table></div>
 <hr class="ed-hr" />
   </div>
@@ -4112,7 +4245,7 @@
       <span>全景收官</span>
       <span class="art-dot">·</span>
       <span>预计阅读 15 分钟</span>
-      <span class="art-dot">·</span><span>公开精读版</span>
+      <span class="art-dot">·</span><span>0 张现场实拍</span>
     </div>
     <h2 class="art-title">穿透 31 万字实录的第一性思考：4 大物种、5 条反共识与实战压测</h2>
     <p class="art-speaker-line">主讲：<strong>全天系统联动与深度思考</strong></p>
@@ -4340,7 +4473,7 @@
         <div>
           <h3 class="ft-brand-title">我是 siuser小伟</h3>
           <p class="ft-brand-desc">
-            第七届哥飞出海大会现场参会者。这份公开精读手记通读 31 万字全天与晚场双轨实录，去除私有课件实拍后整理为 9 万字、15 篇可随时翻阅的出海案头书。
+            第七届哥飞出海大会现场参会整理。这份《出海笔记》深度复盘通读 31 万字全天与晚场双轨实录，结合微信群实拍与官方云相册，整理为 9 万字、15 篇长文与 81 张实拍图的出海案头书。
           </p>
           <div class="ft-qr-card">
             <img src="assets/wechat-qr.jpg" alt="siuser小伟微信二维码" data-lightbox-src="assets/wechat-qr.jpg" data-lightbox-cap="扫码添加 siuser小伟 微信（微信号：siuserxiaowei）" data-lightbox-meta="微信二维码 · 点击放大扫码" />
@@ -4358,11 +4491,11 @@
         </div>
 
         <div class="ft-col">
-          <h4>社群与精选 API</h4>
+          <h4>社群与常用 API</h4>
           <ul>
             <li><a href="https://new.web.cafe/r/3WTKEN" target="_blank" rel="noopener noreferrer">欢迎来哥飞老师社群，一起日入万刀 ↗</a></li>
-            <li><a href="https://www.aigocode.net/invite/CODE" target="_blank" rel="noopener noreferrer">API：aigocode.net/invite/CODE ↗</a></li>
-            <li><a href="https://www.hiapi.ai/invite/siuser" target="_blank" rel="noopener noreferrer">API：hiapi.ai/invite/siuser ↗</a></li>
+            <li><a href="https://www.aigocode.net/invite/CODE" target="_blank" rel="noopener noreferrer">AIGoCode API（Claude / Codex）↗</a></li>
+            <li><a href="https://www.hiapi.ai/invite/siuser" target="_blank" rel="noopener noreferrer">HiAPI 聚合大模型接口 ↗</a></li>
             <li><a href="https://shipglobalsummit.com/zh" target="_blank" rel="noopener noreferrer">第七届哥飞出海大会官网 ↗</a></li>
           </ul>
         </div>
@@ -4380,7 +4513,7 @@
         <div class="ft-col">
           <h4>版本与使用边界</h4>
           <ul>
-            <li>公开完整精读版（9 万字 · 15 篇长文）</li><li>已脱敏处理，不含未授权讲者私有课件</li><li>免费分享给所有出海与独立开发伙伴</li><li>致谢哥飞团队与全天 13 位嘉宾</li>
+            <li>完整图文版（9 万字 · 81 张核验实拍）</li><li>覆盖日场 11 位嘉宾 + 晚场实操 + 4 家赞助</li><li>免费分享给所有出海与独立开发伙伴</li><li>致谢哥飞团队与全天 13 位嘉宾</li>
           </ul>
         </div>
       </div>
@@ -4388,7 +4521,7 @@
       <div class="ft-wordmark" aria-hidden="true">BUILD IT · SHIP IT · GO GLOBAL</div>
 
       <div class="ft-bottom">
-        <span>2026 冬季·深圳 · 第七届哥飞出海大会复盘手记（公开完整精读版）</span>
+        <span>2026 冬季·深圳 · 第七届哥飞出海大会复盘手记（完整图文版）</span>
         <span>快捷键：<code>/</code> 搜索 · <code>←</code> / <code>→</code> 切换场次或灯箱大图 · <code>Esc</code> 关闭弹窗</span>
       </div>
     </div>
@@ -4422,7 +4555,7 @@
   <!-- 60fps Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
     <div class="lb-top">
-      <span class="lb-counter" id="lb-counter">1 / 0</span>
+      <span class="lb-counter" id="lb-counter">1 / 81</span>
       <div class="lb-actions">
         <button type="button" class="lb-btn" id="lb-prev">← 上一张</button>
         <button type="button" class="lb-btn" id="lb-next">下一张 →</button>
