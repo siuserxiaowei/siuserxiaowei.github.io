@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ef">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="siuser小伟的第七届哥飞出海大会日场学习笔记。按十位嘉宾找议题，从六个问题开始复盘，或用一小时试三款工具，带走一张实验卡。">
+  <title>第七届哥飞出海大会｜回去先改哪一页？</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="handbook.css">
+  <script src="practice.js" defer></script>
+</head>
+<body id="top">
+  <a href="#review" class="skip">跳到复盘正文</a>
+  <header>
+    <nav class="wrap" aria-label="手册导航">
+      <a href="#top" class="brand">
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
+          <path d="M15 1 3 21l12-3zM17 6v12l11 3zM1 23h30l-5 5H6z"/>
+          <path d="M6 30h20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        出海手记
+      </a>
+      <a href="#guests">嘉宾索引</a><a href="#review">复盘</a><a href="#practice">练习</a><a href="#card">实验卡</a>
+    </nav>
+  </header>
+  <main>
+    <div class="cover wrap">
+      <div class="headline">
+        <p class="edition">第七届哥飞出海大会</p>
+        <h1>回去先改<span>哪一页</span>？</h1>
+        <p class="byline"><a href="#author">siuser小伟</a>的日场学习笔记</p>
+        <p class="date"><time datetime="2026-12-13">2026.12.13</time> &nbsp; / &nbsp; 深圳</p>
+      </div>
+      <img src="coast.svg" width="540" height="352" alt="" class="coast">
+      <div class="paths">
+        <a href="#review"><b>参会者复盘</b><small>从 6 个问题选一个</small></a>
+        <a href="#practice"><b>新手练习</b><small>用 60 分钟试一次</small></a>
+      </div>
+    </div>
+    <section class="preface wrap" aria-label="写在前面">
+      <div>
+        <p>谢谢哥飞老师在深圳办了第七届哥飞出海大会，也谢谢每一位把自己做过的事摊开讲的嘉宾。要是你也在做出海，我挺推荐带着一个具体问题来参加下一次，或者先去「哥飞的朋友们」看看。</p>
+        <p>比如，把自己网站在手机上打开，递给旁边的人，先别教他用。<strong>看看他在哪一步把手机还给你。</strong></p>
+        <div class="links"><a href="https://shipglobalsummit.com/zh">大会官网与后续活动</a><a href="https://new.web.cafe/about">了解哥飞的朋友们</a></div>
+      </div>
+      <aside>
+        <b>关于这份笔记</b>
+        <p>根据大会公开议程与参会者现场速记整理。这里记录的是我对日场议题的理解和自己设计的练习。嘉宾姓名与题目按官网列出，现场顺序可能有调整。本文不代表主办方，也不作为嘉宾原话引用。</p>
+        <a href="https://new.web.cafe/shares">官方分享实录入口（会员）</a>
+      </aside>
+    </section>
+    <section class="band" id="guests">
+      <div class="wrap">
+        <p class="kicker">索引 &nbsp; / &nbsp; 日场</p>
+        <h2>按嘉宾找议题</h2>
+        <p>姓名与议题按大会官网日场顺序列出。下面的问题是我留给自己的作业，点选可跳到相关笔记。</p>
+        <nav aria-label="按嘉宾跳到相关复盘" class="guests">
+          <a href="#q4"><span class="no">01</span><span><b>Loki Yan</b> · SEO 的变化<small>手机搜索进来的人，第一屏就能开始做事吗？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q1"><span class="no">02</span><span><b>生姜 Iris</b> · 软件的全球化增长<small>去掉产品名，能用一句话说清楚谁在什么情况下用它吗？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q1"><span class="no">03</span><span><b>Sunday</b> · 找词与选词<small>除了搜索量，有没有人已经为解决这个问题花过钱？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q3"><span class="no">04</span><span><b>Scarlett 嘉哥</b> · 海外社媒<small>陌生人看完我的教程，能独立做出同样的结果吗？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q3"><span class="no">05</span><span><b>大罗 Roger</b> · AI 引用与推荐<small>回答提到了我的产品，还是给出了能核查的页面？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q4"><span class="no">06</span><span><b>听</b> · 网站排名回升<small>哪个页面、哪类搜索词、哪种设备最先开始掉点击？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q6"><span class="no">07</span><span><b>leilei 磊磊</b> · AI 原生创业<small>哪一步交给 AI，谁负责检查做出来的东西？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q2"><span class="no">08</span><span><b>不晚</b> · 老词与转化<small>同一个老需求，现有工具在哪一步让人放弃？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q6"><span class="no">09</span><span><b>Mark 高鹏远</b> · 外贸获客<small>哪条公开信息能说明这家公司值得我认真了解？</small></span><span aria-hidden="true">↘</span></a>
+          <a href="#q5"><span class="no">10</span><span><b>苏苏</b> · 选品与转化<small>用户尝试之前，能看懂免费能做什么、付费能多做什么吗？</small></span><span aria-hidden="true">↘</span></a>
+        </nav>
+      </div>
+    </section>
+    <section class="wrap chapter" id="review">
+      <p class="kicker">上篇 &nbsp; / &nbsp; 参会者复盘</p>
+      <h2>我在现场，想带一个改动回去</h2>
+      <p>选你最想解决的一个问题往下读。已有站点就拿一个页面，没有站点就从<a href="#practice">图片压缩练习</a>开始。最后只留一张实验卡，写下这周改什么、怎么知道改对了。</p>
+      <div class="reading">
+        <nav class="contents" aria-label="六个复盘问题">
+          <a href="#q1">01　搜索需求</a><a href="#q2">02　拆解竞品</a>
+          <a href="#q3">03　内容分发</a><a href="#q4">04　用户流失</a>
+          <a href="#q5">05　免费额度</a><a href="#q6">06　企业获客</a>
+          <a href="#card">填写实验卡 ↘</a>
+        </nav>
+        <div>
+          <article id="q1">
+            <h3><em>01</em>有搜索量，我就该做吗？</h3>
+            <p>有人搜「压缩图片」，可能是为了省硬盘空间，也可能是报名系统把他挡在了 200 KB 之外。前者可能一次处理几百张，后者只想马上交上去。两个页面的第一句话、按钮和付费理由都会不同。</p>
+            <p>先问一个最近真做过这件事的人。上次在哪个页面被卡住？当时怎么解决？如果对方愿意，请他用无敏感信息的样图走一遍。把他来回切换工具的那一步记下来。</p>
+            <p>再找三家靠类似方式收钱的产品，记免费能做到哪一步、什么动作开始收费、你每处理一次要花多少。<strong>竞品有标价只说明有人在卖。你还得找到买家为什么买的证据。</strong></p>
+          </article>
+          <article id="q2">
+            <h3><em>02</em>看完一个厉害的网站，能学走什么？</h3>
+            <p>从一个具体入口进去。是搜问题来的，还是看完一条演示点进来的？落地后，第一屏让你做什么？拿到结果之前，哪一步会打断你？</p>
+            <p>别只看 AI 新站。找一家解决同一件事多年的传统工具站，和新站各走一次。老站可能有你短期拿不到的品牌搜索和分发渠道，但它怎样解释限制、怎样让用户检查结果，今天就能试。<strong>把观察写成两栏，左边是看见的事实，右边是还要验证的原因。</strong></p>
+          </article>
+          <article id="q3">
+            <h3><em>03</em>一份真实演示，怎么变成搜索、社媒和 AI 都看得懂的内容？</h3>
+            <p>做一遍任务，留三张图。第一张是上传失败的提示，第二张是选择目标大小，第三张是结果和清晰度对比。图片社媒可以发轮播，视频可以录成短教程，网站则保留可操作的步骤、输入限制和失败处理。</p>
+            <p>SEO 关心用户能否搜到并用好这一页。研究 GEO 时，问一个具体问题，分别记录 <strong>AI 是否提到产品、是否给出链接、链接能否支持答案。</strong>三件事分开记。优先把答案写在用户找得到的位置，别把一次引用当成稳定的推荐。</p>
+          </article>
+          <article id="q4">
+            <h3><em>04</em>有人来，为什么没用完？</h3>
+            <p>把手机交给一个没用过产品的人，请他从搜索落地页开始，独立完成一次任务。忍住别解释。看他在哪一刻开始等、退回去找入口，或者担心做完才发现要付钱。</p>
+            <p>先按入口页和设备拆开看，能拿到搜索词时再补上意图。举个假设的例子，100 人打开页面，60 人选图，40 人拿到结果，只有 15 人下载。先检查结果页是不是把下载藏起来了，或者导出的文件仍然超限。光看这组数还无法判断原因。</p>
+          </article>
+          <article id="q5">
+            <h3><em>05</em>要不要多给免费次数？</h3>
+            <p>先把价格、免费额度、下载限制写清楚，再考虑改变试用量。两件事同时改，很难知道哪件起作用。改前留好基线，改后看完成任务的人数、付费人数和每次成功处理的成本。新站样本少，先找人复现问题，保留「暂时看不出来」这个选项。</p>
+            <p>做产品还有个容易忽视的地方。假如付款失败，用户能不能找回刚刚的结果？团队能不能查到订单状态、处理重复扣款和退款？做一次沙盒测试，把负责处理的人和沟通入口写清楚。</p>
+          </article>
+          <article id="q6">
+            <h3><em>06</em>如果客户是一家公司呢？</h3>
+            <p>先选一个行业，找三家有公开业务线索的公司。每家写一行，哪条公开信息说明它可能有这个问题，哪个岗位在做这件事，你能提供什么小样。让 AI 帮你归纳，再亲自打开原网页核实。没有证据就标「待确认」。</p>
+            <p>一周后看，哪些判断被对方的真实反馈推翻了？下一轮先调客户筛选条件。发了多少封邮件，回答不了到底谁需要你。</p>
+          </article>
+          <a class="jump" href="#card">带着一个改动，去填实验卡 ↓</a>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="practice">
+      <div class="wrap">
+        <p class="kicker">下篇 &nbsp; / &nbsp; 新手练习</p>
+        <h2>我第一次做站，拿 60 分钟试一次</h2>
+        <p>这是我设计的练习。假设报名页要求 JPG 小于 200 KB。用同一张自己有权使用的普通风景图，<strong>全程不传证件照。</strong></p>
+        <p class="notice">勾选进度和填写内容只保存在当前浏览器，不上传，也不跨设备同步。清除网站数据或退出无痕浏览可能丢失记录。请勿填写敏感信息，完成后可在<a href="#copy">页末复制全部结果</a>。</p>
+        <noscript>当前未启用 JavaScript，填写后请手动保存记录。</noscript>
+        <div class="section-title"><h3>一小时清单</h3><output id="progress">0 / 5</output></div>
+        <div class="steps">
+          <label><input name="goal" type="checkbox"><b>0–10 分钟</b><span>把「做个图片工具」改成「帮报名者把一张 JPG 压到 200 KB 以下，并确认还能看清」。记录原始大小和验收条件。</span></label>
+          <label><input name="select" type="checkbox"><b>10–25 分钟</b><span>选三个能完成任务的工具，记录是否要注册、能否指定大小、下载前是否收费。找不到就写未知。</span></label>
+          <label><input name="try" type="checkbox"><b>25–40 分钟</b><span>手机上各试一次，打开下载文件核对格式、体积和肉眼清晰度。计时到拿到合格文件为止，失败也记。</span></label>
+          <label><input name="draw" type="checkbox"><b>40–50 分钟</b><span>只选一个反复出现的卡点，画一张首屏草图。把目标大小、选图按钮和费用写清楚。</span></label>
+          <label><input name="test" type="checkbox"><b>50–60 分钟</b><span>请一人不听解释看草图，问「它能帮你干什么？你第一步会点哪里？什么时候会收费？」把他指错的地方圈出来。如果三家都能轻松做完，再访谈一个真实用户，先别急着开工。</span></label>
+        </div>
+        <h3>三个竞品对比表</h3>
+        <p class="example"><b>虚构示例，仅演示填法</b>　工具 A，免注册，可选目标大小，免费下载，4 步，导出 243 KB。失败。页面显示「压缩成功」，但报名页仍会拒收。下一步要试的是给超限结果加一个重新压缩入口。</p>
+        <label class="source">原图大小和验收条件<input name="source" placeholder="例如，原图 2 MB，导出 JPG 小于 200 KB 且清晰"></label>
+        <div class="comparison">
+          <fieldset><legend>工具 A</legend>
+            <label>名称<input name="A-name" placeholder="工具名"></label>
+            <label>需要注册吗？<input name="A-register" placeholder="是 / 否 / 未知"></label>
+            <label>能指定大小吗？<input name="A-size" placeholder="能 / 不能 / 未知"></label>
+            <label>下载前收费吗？<input name="A-cost" placeholder="免费 / 收费 / 未知"></label>
+            <label>步数和用时<input name="A-steps" placeholder="几步，多久拿到文件"></label>
+            <label>导出结果与卡点<textarea name="A-result" rows="3" placeholder="格式、大小、清晰度，是否合格，卡在哪一步"></textarea></label>
+          </fieldset>
+          <fieldset><legend>工具 B</legend>
+            <label>名称<input name="B-name" placeholder="工具名"></label>
+            <label>需要注册吗？<input name="B-register" placeholder="是 / 否 / 未知"></label>
+            <label>能指定大小吗？<input name="B-size" placeholder="能 / 不能 / 未知"></label>
+            <label>下载前收费吗？<input name="B-cost" placeholder="免费 / 收费 / 未知"></label>
+            <label>步数和用时<input name="B-steps" placeholder="几步，多久拿到文件"></label>
+            <label>导出结果与卡点<textarea name="B-result" rows="3" placeholder="格式、大小、清晰度，是否合格，卡在哪一步"></textarea></label>
+          </fieldset>
+          <fieldset><legend>工具 C</legend>
+            <label>名称<input name="C-name" placeholder="工具名"></label>
+            <label>需要注册吗？<input name="C-register" placeholder="是 / 否 / 未知"></label>
+            <label>能指定大小吗？<input name="C-size" placeholder="能 / 不能 / 未知"></label>
+            <label>下载前收费吗？<input name="C-cost" placeholder="免费 / 收费 / 未知"></label>
+            <label>步数和用时<input name="C-steps" placeholder="几步，多久拿到文件"></label>
+            <label>导出结果与卡点<textarea name="C-result" rows="3" placeholder="格式、大小、清晰度，是否合格，卡在哪一步"></textarea></label>
+          </fieldset>
+        </div>
+        <p>参赛的朋友可以把这张记录当成演示提纲。先给大家看原来的失败，再演示你的版本，最后让别人用另一张图试一次。这是个人建议，比赛规则以主办方为准。</p>
+        <a class="jump" href="#card">选一个卡点，去填实验卡 ↓</a>
+      </div>
+    </section>
+    <section class="chapter wrap" id="card">
+      <p class="kicker">收尾 &nbsp; / &nbsp; 本周行动</p>
+      <h2>带走一张实验卡</h2>
+      <p class="example"><b>示例</b>　手机端用户压完图找不到下载。我只把下载按钮移到结果旁。用「拿到合格文件并下载的人数 ÷ 成功生成合格文件的人数」比较同类访问，并同时看误点和处理成本。分母为零或样本太少就保留原判断，继续观察。</p>
+      <div class="experiment">
+        <label>我的用户是<input name="who" placeholder="哪一类人"></label>
+        <label>他正在<input name="task" placeholder="要完成的具体任务"></label>
+        <label>我看到他在这一步停下<textarea name="stop" rows="2" placeholder="当时发生了什么"></textarea></label>
+        <label>我只改<textarea name="change" rows="2" placeholder="只选一个改动"></textarea></label>
+        <label>改前<input name="before" placeholder="原来的表现"></label>
+        <label>改后<input name="after" placeholder="同样条件下的结果"></label>
+        <label>我会在这个时间回看<input name="when" placeholder="日期或观察周期"></label>
+        <label>出现这种情况，我就撤回或换方向<input name="exit" placeholder="哪些信号说明不值得继续"></label>
+      </div>
+      <p class="notice" id="save" role="status">内容只保存在当前浏览器，不上传。清除网站数据可能丢失记录。</p>
+      <div class="actions" id="copy">
+        <button type="button" id="all">复制全部练习结果</button>
+        <button type="button" id="only">只复制实验卡</button>
+      </div>
+      <p role="status" id="status"></p>
+      <label id="manual" hidden>请长按或全选下方文字，手动复制<textarea readonly rows="9"></textarea></label>
+    </section>
+  </main>
+  <footer id="author">
+    <div class="wrap">
+      <h2>我是 siuser小伟</h2>
+      <p>最近在折腾出海工具站。你要是也在做站，欢迎带着一个页面、一个卡点来交流。微信 <b>siuserxiaowei</b>，备注「哥飞大会」和你在做的东西。也可以在 <a href="https://x.com/xiaoweiAgents">X 找我 @xiaoweiAgents</a>。如果你在现场，发现哪条笔记有出入，也欢迎告诉我。</p>
+      <a href="#top">回到开头 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
