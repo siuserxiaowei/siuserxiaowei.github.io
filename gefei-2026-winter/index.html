@@ -3,86 +3,208 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f9f7ef">
+  <meta name="theme-color" content="#fcfbf6">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="siuser小伟的第七届哥飞出海大会日场学习笔记。按十位嘉宾找议题，从六个问题开始复盘，或用一小时试三款工具，带走一张实验卡。">
-  <title>第七届哥飞出海大会｜回去先改哪一页？</title>
-  <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="handbook.css">
-  <script src="practice.js" defer></script>
+  <meta name="description" content="从十个日场议题里选一个问题复盘，跟着一张图片做完 60 分钟新手练习，带走自己的实验卡和参赛演示提纲。siuser小伟的深圳会后手记。">
+  <title>第七届哥飞出海大会复盘手册｜siuser小伟 · 深圳</title>
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="canonical" href="https://siuserxiaowei.github.io/gefei-2026-winter/">
+  <meta property="og:title" content="第七届哥飞出海大会复盘手册｜siuser小伟">
+  <meta property="og:description" content="10 个日场议题，6 个复盘问题，1 小时动手练一次。">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://siuserxiaowei.github.io/gefei-2026-winter/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="第七届哥飞出海大会会后手记，橙色纸飞机掠过深圳湾。">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://siuserxiaowei.github.io/gefei-2026-winter/">
+  <link rel="stylesheet" href="handbook.css?v=3">
+  <script src="practice.js?v=3" defer></script>
 </head>
 <body id="top">
   <a href="#review" class="skip">跳到复盘正文</a>
-  <header>
-    <nav class="wrap" aria-label="手册导航">
-      <a href="#top" class="brand">
-        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="currentColor">
-          <path d="M15 1 3 21l12-3zM17 6v12l11 3zM1 23h30l-5 5H6z"/>
-          <path d="M6 30h20" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <div id="read-progress" aria-hidden="true"></div>
+<header class="cover-header" lang="zh-CN">
+  <div class="cover-bar">
+    <div class="cover-bar-row">
+      <a class="cover-brand" href="#top" aria-label="小伟手记，回到封面">
+        <svg class="cover-brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 14 30 3 13 18Z" fill="#101c53"/>
+          <path d="M13 18 30 3 18 29Z" fill="#2045e7"/>
+          <path d="M13 18 18 29 12 24Z" fill="#ff582c"/>
         </svg>
-        出海手记
+        <span class="cover-brand-text">
+          <span class="cover-brand-name">小伟手记</span>
+          <span class="cover-brand-sub">出海笔记 · 深圳</span>
+        </span>
       </a>
-      <a href="#guests">嘉宾索引</a><a href="#review">复盘</a><a href="#practice">练习</a><a href="#card">实验卡</a>
-    </nav>
-  </header>
-  <main>
-    <div class="cover wrap">
-      <div class="headline">
-        <p class="edition">第七届哥飞出海大会</p>
-        <h1>回去先改<span>哪一页</span>？</h1>
-        <p class="byline"><a href="#author">siuser小伟</a>的日场学习笔记</p>
-        <p class="date"><time datetime="2026-12-13">2026.12.13</time> &nbsp; / &nbsp; 深圳</p>
-      </div>
-      <img src="coast.svg" width="540" height="352" alt="" class="coast">
-      <div class="paths">
-        <a href="#review"><b>参会者复盘</b><small>从 6 个问题选一个</small></a>
-        <a href="#practice"><b>新手练习</b><small>用 60 分钟试一次</small></a>
-      </div>
+      <nav class="cover-nav" aria-label="手册目录">
+        <a class="cover-nav-link" href="#guests"><span class="cover-nav-no">01</span>议题<span class="cover-long">索引</span></a>
+        <a class="cover-nav-link" href="#review"><span class="cover-nav-no">02</span><span class="cover-long">现场</span>复盘</a>
+        <a class="cover-nav-link" href="#practice"><span class="cover-nav-no">03</span><span class="cover-long">新手</span>练习</a>
+        <a class="cover-nav-link" href="#card"><span class="cover-nav-no">04</span>实验卡</a>
+        <a class="cover-nav-link" href="#demo"><span class="cover-nav-no">05</span><span class="cover-long">参赛</span>演示</a>
+      </nav>
+      <a class="cover-cta" href="#author">找小伟</a>
     </div>
-    <section class="preface wrap" aria-label="写在前面">
-      <div>
-        <p>谢谢哥飞老师在深圳办了第七届哥飞出海大会，也谢谢每一位把自己做过的事摊开讲的嘉宾。要是你也在做出海，我挺推荐带着一个具体问题来参加下一次，或者先去「哥飞的朋友们」看看。</p>
-        <p>比如，把自己网站在手机上打开，递给旁边的人，先别教他用。<strong>看看他在哪一步把手机还给你。</strong></p>
-        <div class="links"><a href="https://shipglobalsummit.com/zh">大会官网与后续活动</a><a href="https://new.web.cafe/about">了解哥飞的朋友们</a></div>
-      </div>
-      <aside>
-        <b>关于这份笔记</b>
-        <p>我参考了大会公开议程和现场速记，回看日场转写，核对了部分场次和先后顺序。练习与算例是我自己设计的。这里只写我对日场议题的理解，不含晚间实操。本文不代表主办方，也不是嘉宾发言实录。</p>
-        <a href="https://new.web.cafe/shares">官方分享实录入口（会员）</a>
-      </aside>
-    </section>
-    <section class="band" id="guests">
+  </div>
+</header>
+  <main>
+
+<section class="cover-hero" id="cover" lang="zh-CN" aria-labelledby="cover-title">
+  <div class="cover-grid">
+    <p class="cover-kicker">
+      <span class="cover-kicker-mark" aria-hidden="true"></span>
+      日场复盘
+      <span class="cover-kicker-rule" aria-hidden="true"></span>
+      <span class="cover-kicker-soft">2026.12.13　深圳</span>
+    </p>
+
+    <h1 class="cover-title" id="cover-title">
+      <span class="cover-title-event">第七届哥飞出海大会</span>
+      <span class="cover-title-main">会后手记</span>
+    </h1>
+
+    <figure class="cover-art">
+      <span class="cover-art-plate">
+        <span class="cover-art-note" aria-hidden="true">
+          从深圳出发
+          <svg viewBox="0 0 66 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20C18 8 38 3 60 6"/><path d="M53 1.5 61 6 54 11.5"/></svg>
+        </span>
+        <img class="cover-art-img" src="./bay.svg" width="700" height="480" alt="橙色纸飞机掠过深圳湾的蓝色天际线">
+      </span>
+      <figcaption class="cover-art-cap">
+        <span>深圳湾 · 2026 冬</span>
+        <span class="cover-swatches" aria-hidden="true"><i class="cover-swatch"></i><i class="cover-swatch"></i><i class="cover-swatch"></i><i class="cover-swatch"></i></span>
+      </figcaption>
+    </figure>
+
+    <div class="cover-ask">
+      <p class="cover-question">回去先改<span class="cover-circle">哪一页<svg viewBox="0 0 120 50" preserveAspectRatio="none" aria-hidden="true"><path d="M10 31C6 14 38 5 68 5c30 0 49 9 46 24-3 14-34 18-60 17C26 45 5 39 9 25c3-9 15-14 30-16" fill="none" stroke="#ff582c" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></span>？</p>
+      <p class="cover-pick">挑一条适合你的路<svg viewBox="0 0 30 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3c10-1 19 3 22 14"/><path d="M18 13.5 24 18 27 11"/></svg></p>
+    </div>
+
+    <nav class="cover-paths" aria-label="两条阅读路径">
+      <a class="cover-path cover-path--review" href="#review">
+        <span class="cover-path-body">
+          <span class="cover-path-who">我已经有网站</span>
+          <span class="cover-path-num"><b>6</b>个问题</span>
+          <strong class="cover-path-title">这周只改一处</strong>
+          <span class="cover-path-meta">拿自己的页面对照着看</span>
+        </span>
+        <span class="cover-path-go">
+          <span><span class="cover-path-pre">进入</span>现场复盘</span>
+          <span class="cover-path-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </span>
+      </a>
+      <a class="cover-path cover-path--practice" href="#practice">
+        <span class="cover-path-body">
+          <span class="cover-path-who">我第一次做站</span>
+          <span class="cover-path-num"><b>60</b>分钟</span>
+          <strong class="cover-path-title">用一张图练手</strong>
+          <span class="cover-path-meta">用一张照片试三款工具</span>
+        </span>
+        <span class="cover-path-go">
+          <span><span class="cover-path-pre">进入</span>新手练习</span>
+          <span class="cover-path-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+        </span>
+      </a>
+    </nav>
+
+    <div class="cover-colophon">
+      <span class="cover-seal" aria-hidden="true"><span class="cover-seal-text">小伟</span></span>
+      <p class="cover-sign">
+        <span class="cover-sign-name"><b>siuser小伟</b>整理</span>
+        <span>个人日场笔记</span>
+      </p>
+      <p class="cover-date">
+        <time class="cover-date-time" datetime="2026-12-13"><span class="cover-date-y">2026</span><span class="cover-date-md">12.13</span></time>
+        <span class="cover-date-place"><span>周日</span><span>深圳</span></span>
+      </p>
+    </div>
+
+    <p class="cover-thanks">
+      谢谢哥飞老师在深圳办了第七届哥飞出海大会，也谢谢每位愿意把自己做过的事摊开讲的嘉宾。如果你也在做出海，推荐带着一个具体问题来参加下一次，或先去「<a class="cover-thanks-link" href="https://new.web.cafe/about">哥飞的朋友们</a>」看看。<a class="cover-thanks-link" href="https://shipglobalsummit.com/zh">大会官网与后续活动 ↗</a>
+    </p>
+  </div>
+</section>
+
+    <section class="sheet" id="guests">
       <div class="wrap">
-        <p class="kicker">索引 &nbsp; / &nbsp; 日场</p>
-        <h2>按嘉宾找议题</h2>
-        <p>以下十位嘉宾按官网原定日场顺序列出。每个问题都是我留给自己的作业，点选可跳到相关笔记。</p>
-        <p class="example" id="order"><b>现场顺序</b>　「听」之后，先是「不晚」，茶歇后是磊磊。苏苏分享后，原定晚间的并购主题也提前到了日场合影前。</p>
-        <nav aria-label="按嘉宾跳到相关复盘" class="guests">
-          <a href="#q4"><span class="no">01</span><span><b>Loki Yan</b> · SEO 的变化<small>手机搜索进来的人，第一屏就能开始做事吗？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q1"><span class="no">02</span><span><b>生姜 Iris</b> · 软件的全球化增长<small>去掉产品名，能用一句话说清楚谁在什么情况下用它吗？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q1"><span class="no">03</span><span><b>Sunday</b> · 找词与选词<small>除了搜索量，有没有人已经为解决这个问题花过钱？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q3"><span class="no">04</span><span><b>Scarlett 嘉哥</b> · 海外社媒<small>陌生人看完我的教程，能独立做出同样的结果吗？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q3"><span class="no">05</span><span><b>大罗 Roger</b> · AI 引用与推荐<small>回答提到了我的产品，还是给出了能核查的页面？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#old-page"><span class="no">06</span><span><b>听</b> · 网站排名回升<small>哪个页面、哪类搜索词、哪种设备最先开始掉点击？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q6"><span class="no">07</span><span><b>leilei 磊磊</b> · AI 原生创业<small>哪一步交给 AI，谁负责检查做出来的东西？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q2"><span class="no">08</span><span><b>不晚</b> · 老词与转化<small>同一个老需求，现有工具在哪一步让人放弃？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q6"><span class="no">09</span><span><b>Mark 高鹏远</b> · 外贸获客<small>哪条公开信息能说明这家公司值得我认真了解？</small></span><span aria-hidden="true">↘</span></a>
-          <a href="#q5"><span class="no">10</span><span><b>苏苏</b> · 选品与转化<small>用户尝试之前，能看懂免费能做什么、付费能多做什么吗？</small></span><span aria-hidden="true">↘</span></a>
-        </nav>
+        <div class="section-head">
+          <p class="kicker">01 <span></span> 日场索引</p>
+          <h2>十场分享，我留下十个问题</h2>
+          <p class="dek">姓名和议题按官网原定日场顺序列出，题目做了简写。点开每一行，读我的理解和练习。</p>
+        </div>
+        <div class="guests">
+          <details class="topic" id="topic-loki">
+            <summary><span class="topic-number">01</span><span class="topic-body"><span class="speaker"><b>Loki Yan</b> · SEO 的变化</span><strong>搜到了，第一屏能做事吗？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>假如页面标题写着「压到指定大小」，点进来却只有一个调节压缩比例的滑块，用户还得自己猜该选多少。标题答应的事，进站后还得兑现。</p><p><b>试一次</b>　选一条真实搜索词，截下结果页标题和手机首屏。遮住产品名，让朋友指出下一步。如果他指向广告或菜单，我先把那个入口讲清楚。</p><a href="#old-page">查旧页的点击和完成情况 →</a></div>
+          </details>
+          <details class="topic" id="topic-iris">
+            <summary><span class="topic-number">02</span><span class="topic-body"><span class="speaker"><b>生姜 Iris</b> · 软件的全球化增长</span><strong>换一种语言，谁会用它？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>英文版写着「优化图片」，报名的人心里想的却是「怎么让系统收下这张照片」。翻译对了，使用场景还可能没说对。</p><p><b>试一次</b>　找一位目标语言的使用者，听他复述上次提交失败的经过。把他描述任务时用的词放到第一屏，再请另一个人读。能说出用途和限制才算过关。</p><a href="#q1">把需求写成一句话 →</a></div>
+          </details>
+          <details class="topic" id="topic-sunday">
+            <summary><span class="topic-number">03</span><span class="topic-body"><span class="speaker"><b>Sunday</b> · 找词与选词</span><strong>这个词后面，有没有买家？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>搜同一个词的人，可能分别需要临时救急和每天批量处理。搜索量把他们加在了一起，付费理由却不一样。</p><p><b>试一次</b>　分别写下两类人现在怎么解决、多久做一次、已经付出了什么。标价只算卖方线索。没见过实际购买或替代成本，就把「有人愿意买」留在假设栏。</p><a href="#q1">找付费意愿的证据 →</a></div>
+          </details>
+          <details class="topic" id="topic-scarlett">
+            <summary><span class="topic-number">04</span><span class="topic-body"><span class="speaker"><b>Scarlett 嘉哥</b> · 海外社媒</span><strong>刷到的内容，过几天还能找到吗？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>看见一段前后对比，和带着报错来找教程，是两种不同的起点。我会给同一次操作做两个开头，看看谁能跟着做完。</p><p><b>试一次</b>　一版先放结果，一版先写报错原句。请两个人分别照做，记下各自在第几步停住。比完有没有拿到文件，再看播放量。</p><a href="#q3">用三张图讲清一次操作 →</a></div>
+          </details>
+          <details class="topic" id="topic-roger">
+            <summary><span class="topic-number">05</span><span class="topic-body"><span class="speaker"><b>大罗 Roger</b> · AI 引用与推荐</span><strong>AI 提到了我，链接也答对了吗？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>我会把品牌露出和答案正确分开记。假如回答说「免费导出」，给的网页只写着「免费试用」，这条链接就没有回答下载要不要钱。</p><p><b>试一次</b>　固定同一个问题，记下日期、问法、回答和链接。打开链接，找能支撑关键条件的那句话。缺一项就标「没核到」，隔几天再试。</p><a href="#q3">检查答案和引用 →</a></div>
+          </details>
+          <details class="topic" id="topic-ting">
+            <summary><span class="topic-number">06</span><span class="topic-body"><span class="speaker"><b>听</b> · 网站排名回升</span><strong>旧页掉了点击，先查哪里？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>有人在搜索结果里没点进来，也有人进来了却找不到工具。这两件事在统计里可能同时发生，我会分开查。</p><p><b>试一次</b>　同一篇教程，先对比两个完整星期的手机展示和点击。再找一个没用过工具的人，看他能不能从教程走到下载。</p><a href="#old-page">跟着一篇旧教程走一遍 →</a></div>
+          </details>
+          <details class="topic" id="topic-leilei">
+            <summary><span class="topic-number">07</span><span class="topic-body"><span class="speaker"><b>leilei 磊磊</b> · AI 原生创业</span><strong>AI 写完以后，谁来收尾？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>演示时一切顺利，很难看出哪里需要人接手。我想先知道，用户刷新页面、换设备或中途断网，已经做完的事还在不在。</p><p><b>试一次</b>　用测试账号走一次失败路径。写明页面提示、用户怎么重试、出现重复记录时谁来查。让同伴照着说明恢复一次结果。</p><a href="#q5">补一次失败后的检查 →</a></div>
+          </details>
+          <details class="topic" id="topic-buwan">
+            <summary><span class="topic-number">08</span><span class="topic-body"><span class="speaker"><b>不晚</b> · 老词与转化</span><strong>老需求里，还有哪一步不好用？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>一个工具已经能跑完，用户还得开第二个工具检查文件大小。对我来说，这次切换比竞品多了几个按钮更值得追。</p><p><b>试一次</b>　用同一张样图，把老工具和新工具都走完。记录每次离开页面的原因。假如大家都在下载后查体积，先试着把真实大小放到下载旁边。</p><a href="#q2">比较新老工具 →</a></div>
+          </details>
+          <details class="topic" id="topic-mark">
+            <summary><span class="topic-number">09</span><span class="topic-body"><span class="speaker"><b>Mark 高鹏远</b> · 外贸获客</span><strong>这家公司，真有这个问题吗？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>招聘信息能让我知道哪个公司在扩充内容团队，却不能证明他们缺一款图片工具。我还需要找到具体做事的人和他碰到的限制。</p><p><b>试一次</b>　选三家公开展示大量商品图的公司。每家记一条公开事实、一条推测和一个能推翻它的问题。比如，图片会不会早已由上游统一处理？</p><a href="#q6">写三条客户判断 →</a></div>
+          </details>
+          <details class="topic" id="topic-susu">
+            <summary><span class="topic-number">10</span><span class="topic-body"><span class="speaker"><b>苏苏</b> · 选品与转化</span><strong>下载多了，完成率却降了？</strong></span><span class="sign" aria-hidden="true"></span></summary>
+            <div class="topic-note"><p>我想先知道这周多来的是什么人。直接打开工具的用户和只想看教程的读者占比一变，全站数字也会跟着动。</p><p><b>试一次</b>　把两周的访问按同一标准分组。先算每组完成率，再把两周的入口占比设成一样。前后结论变了吗？</p><a href="#mix">动手调一调入口占比 →</a></div>
+          </details>
+        </div>
+        <aside class="editor-note" id="order">
+          <p><b>现场顺序</b>　「听」之后，先是「不晚」，茶歇后是磊磊。苏苏分享后，原定晚间的并购主题也提前到了日场合影前。</p>
+          <p><b>关于这份手记</b>　我参考了大会公开议程、现场速记，也回看了日场转写，核对了部分场次和先后顺序。练习和算例是我自己设计的。这里不含晚间实操，不代表主办方，也不是嘉宾发言实录。<a href="https://new.web.cafe/shares">官方分享实录（会员）↗</a></p>
+        </aside>
       </div>
     </section>
     <section class="wrap chapter" id="review">
-      <p class="kicker">上篇 &nbsp; / &nbsp; 参会者复盘</p>
-      <h2>我在现场，想带一个改动回去</h2>
-      <p>选你最想解决的一个问题往下读。已有站点就拿一个页面，没有站点就从<a href="#practice">图片压缩练习</a>开始。最后只留一张实验卡，写下这周改什么、怎么知道改对了。</p>
+      <p class="kicker">02 <span></span> 参会者复盘</p>
+      <h2>回去先改哪一页？</h2>
+      <p class="dek">挑一个最想解决的问题，在手机上打开自己的页面，递给旁边的人。先别解释，看看他在哪一步把手机还给你。把这一幕记下来，等会儿写进<a href="#card">实验卡</a>。</p>
+      <details class="glossary"><summary>第一次听到这些词？看四个例子</summary>
+        <dl>
+          <dt>SEO</dt><dd>搜索引擎优化。比如用户搜「JPG 小于 200 KB」时，能找到讲清楚限制、也能动手处理的页面。</dd>
+          <dt>GEO</dt><dd>生成式引擎优化。这里先看一个问题，AI 回答时有没有用到你页面上能核查的信息？</dd>
+          <dt>落地页</dt><dd>用户点进网站后看到的第一页。它可能是教程，也可能直接就是工具。</dd>
+          <dt>转化率</dt><dd>事先约定一个动作，再看符合条件的人里有多少比例做到了。比如 10 人第一次打开工具，3 人下载了合格文件，完成率就是 30%。</dd>
+        </dl>
+      </details>
       <div class="reading">
         <nav class="contents" aria-label="六个复盘问题">
           <a href="#q1">01　搜索需求</a><a href="#q2">02　拆解竞品</a>
           <a href="#q3">03　内容分发</a><a href="#q4">04　用户流失</a>
           <a href="#q5">05　免费额度</a><a href="#q6">06　企业获客</a>
           <a href="#card">填写实验卡 ↘</a>
+          <a href="#demo">准备参赛演示 ↘</a>
         </nav>
-        <div>
+        <div class="essays">
           <article id="q1">
             <h3><em>01</em>有搜索量，我就该做吗？</h3>
             <p>有人搜「压缩图片」，可能是为了省硬盘空间，也可能是报名系统把他挡在了 200 KB 之外。前者可能一次处理几百张，后者只想马上交上去。两个页面的第一句话、按钮和付费理由都会不同。</p>
@@ -104,14 +226,14 @@
           <article id="q3">
             <h3><em>03</em>一份真实演示，怎么变成搜索、社媒和 AI 都看得懂的内容？</h3>
             <p>做一遍任务，留三张图。第一张是上传失败的提示，第二张是选择目标大小，第三张是结果和清晰度对比。图片社媒可以发轮播，视频可以录成短教程，网站则保留可操作的步骤、输入限制和失败处理。</p>
-            <p>SEO 关心用户能否搜到并用好这一页。研究 GEO 时，问一个具体问题，分别记录 <strong>AI 是否提到产品、是否给出链接、链接能否支持答案。</strong>三件事分开记。优先把答案写在用户找得到的位置，别把一次引用当成稳定的推荐。</p>
+            <p>SEO 关心用户能否搜到并用好这一页。研究 GEO 时，问一个具体问题，分别记录 <strong>AI 是否提到产品、是否给出链接、链接能否支持答案。</strong>三件事分开记。比如链接只承诺「能免费预览」，就不能支撑「可免费下载」。把问法、日期和打开的原网页也记下来，别把一次引用当成稳定的推荐。</p>
           </article>
           <article id="q4">
             <h3><em>04</em>有人来，为什么没用完？</h3>
-            <p>有人在结果页等了半天，有人担心点下载就要付钱。除了看他在哪一步停下，我还想知道，他是从<a href="#old-page">教程页</a>来的，还是一开始就打开了工具？</p>
+            <p>同样没下载，有人是结果页等了半天没反应，有人是担心点下载就要付钱。除了看他在哪一步停下，我还想知道，他是从<a href="#old-page">教程页</a>来的，还是一开始就打开了工具？</p>
             <section id="mix">
               <h4>合格下载多了 20 人，<wbr>完成率怎么还降了？</h4>
-              <p><b class="fiction">虚构算例</b>　每周每人只算一次，按当周第一次访问时打开的第一页分组。只有在这次访问中下载了合格文件，才算完成。</p>
+              <p><b class="fiction">虚构算例</b>　每周每人只算一次，按当周第一次访问时打开的第一页分组。只有在这次访问中下载了合格文件，才算完成。第二次回来才下载的人，不计入这次完成数。</p>
               <table>
                 <caption>每格为完成人数 / 该组人数</caption>
                 <thead>
@@ -127,7 +249,115 @@
               </table>
               <p>分开看，教程页的完成率两周都是 10%，工具页都是 60%。但从教程页进来的人占比从一半升到了四分之三。结果，多了 20 人下载合格文件，全站完成率却从 35% 降到了 22.5%，少了 12.5 个百分点。</p>
               <p>按第一周的比例重算，两个入口各占一半，第二周的完成率仍是 <strong>（10% ＋ 60%）÷ 2 ＝ 35%</strong>。</p>
-              <p>所以我会先看哪个入口多来了一批人，再比较同一个入口改前和改后的完成率。光凭全站均值，不能说这次改版做坏了。</p>
+              <div id="mix-widget" hidden class="mix-card" role="region" aria-labelledby="mix-title">
+                <div class="mix-head">
+                  <div class="mix-folio">
+                    <span class="mix-folio-marks" aria-hidden="true">
+                      <span class="mix-mark-tut"></span>
+                      <span class="mix-mark-tool"></span>
+                    </span>
+                    <span class="mix-kicker">虚构实验</span>
+                  </div>
+                  <h5 id="mix-title" class="mix-title">换一批访客，结果会怎样？</h5>
+                  <p class="mix-lead">两类入口的完成率固定在 10% 和 60%。拖动滑块，看看全站完成率怎么变。</p>
+                </div>
+
+                <div class="mix-hero">
+                  <div class="mix-hero-main">
+                    <span class="mix-hero-label">合计合格下载完成率</span>
+                    <output id="mix-total" class="mix-total" for="mix-range">22.5%</output>
+                  </div>
+                  <p class="mix-eq" aria-label="合计完成率由两项相加得到">
+                    <span>=</span>
+                    <span id="mix-eq-tut" class="mix-eq-term mix-eq-tut">7.5%</span>
+                    <span>+</span>
+                    <span id="mix-eq-tool" class="mix-eq-term mix-eq-tool">15%</span>
+                  </p>
+                </div>
+
+                <div class="mix-chart">
+                  <div class="mix-legend">
+                    <span class="mix-legend-item">
+                      <span class="mix-swatch mix-swatch-tut" aria-hidden="true"></span>
+                      <span>教程页</span>
+                      <strong id="mix-tut-pct" class="mix-legend-val">75%</strong>
+                    </span>
+                    <span class="mix-legend-item">
+                      <span>工具页</span>
+                      <strong id="mix-tool-pct" class="mix-legend-val">25%</strong>
+                      <span class="mix-swatch mix-swatch-tool" aria-hidden="true"></span>
+                    </span>
+                  </div>
+
+                  <div id="mix-bar" class="mix-bar mix-bar-split" role="img" aria-label="来访占比条形图：教程页 75%，工具页 25%">
+                    <div id="mix-seg-tut" class="mix-seg-tut" style="width: 75%;" aria-hidden="true"></div>
+                    <div id="mix-seg-tool" class="mix-seg-tool" aria-hidden="true"></div>
+                  </div>
+
+                  <div class="mix-scale" aria-hidden="true">
+                    <div class="mix-ticks">
+                      <span class="mix-tick mix-tick-0"></span>
+                      <span class="mix-tick mix-tick-sub mix-tick-25"></span>
+                      <span class="mix-tick mix-tick-50"></span>
+                      <span class="mix-tick mix-tick-sub mix-tick-75"></span>
+                      <span class="mix-tick mix-tick-100"></span>
+                    </div>
+                    <div class="mix-scale-labels">
+                      <span>0%</span>
+                      <span>50%</span>
+                      <span>100%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mix-controls">
+                  <div class="mix-slider-head">
+                    <label class="mix-slider-label" for="mix-range">教程页来访占比</label>
+                    <span id="mix-range-val" class="mix-slider-val" aria-hidden="true">75%</span>
+                  </div>
+                  <input
+                    id="mix-range"
+                    class="mix-range"
+                    type="range"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="75"
+                    aria-valuetext="教程页占 75%，工具页占 25%，合计合格下载完成率 22.5%"
+                  >
+                  <div class="mix-presets" role="group" aria-label="快捷占比预设">
+                    <button type="button" class="mix-preset" data-mix-preset="50" aria-pressed="false">第一周 · 各一半</button>
+                    <button type="button" class="mix-preset" data-mix-preset="75" aria-pressed="true">第二周 · 教程 75%</button>
+                  </div>
+                </div>
+
+                <div class="mix-grid">
+                  <div class="mix-tile mix-tile-tut">
+                    <div class="mix-tile-head">
+                      <span class="mix-tile-name">教程页</span>
+                      <span class="mix-tile-rate">完成率恒定 10%</span>
+                    </div>
+                    <div class="mix-tile-math">
+                      <span id="mix-tut-formula">75% × 10%</span>
+                      <span id="mix-tut-contrib" class="mix-tile-contrib">计入 7.5%</span>
+                    </div>
+                  </div>
+
+                  <div class="mix-tile mix-tile-tool">
+                    <div class="mix-tile-head">
+                      <span class="mix-tile-name">工具页</span>
+                      <span class="mix-tile-rate">完成率恒定 60%</span>
+                    </div>
+                    <div class="mix-tile-math">
+                      <span id="mix-tool-formula">25% × 60%</span>
+                      <span id="mix-tool-contrib" class="mix-tile-contrib">计入 15%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div id="mix-live" class="mix-sr-only" aria-live="polite" aria-atomic="true"></div>
+              </div>
+              <p>所以我会先看哪个入口多来了一批人，再比较同一个入口改前和改后的完成率。光凭全站均值，不能说这次改版做坏了。两组人来时目的不同，也不能就此认定工具页设计得更好。</p>
             </section>
           </article>
           <article id="q5">
@@ -139,6 +369,7 @@
             <h3><em>06</em>如果客户是一家公司呢？</h3>
             <p>先选一个行业，找三家有公开业务线索的公司。每家写一行，哪条公开信息说明它可能有这个问题，哪个岗位在做这件事，你能提供什么小样。让 AI 帮你归纳，再亲自打开原网页核实。没有证据就标「待确认」。</p>
             <p>一周后看，哪些判断被对方的真实反馈推翻了？下一轮先调客户筛选条件。发了多少封邮件，回答不了到底谁需要你。</p>
+            <p><strong>我会特意加一列「什么证据会让我放弃这个判断」。</strong>比如商品图很多，不等于这家公司需要压缩工具。问清楚才发现，供应商可能早就按平台要求处理好了。</p>
           </article>
           <a class="jump" href="#card">带着一个改动，去填实验卡 ↓</a>
         </div>
@@ -146,10 +377,10 @@
     </section>
     <section class="band" id="practice">
       <div class="wrap">
-        <p class="kicker">下篇 &nbsp; / &nbsp; 新手练习</p>
-        <h2>我第一次做站，拿 60 分钟试一次</h2>
-        <p>这是我设计的练习。假设报名页要求 JPG 小于 200 KB。用同一张自己有权使用的普通风景图，<strong>全程不传证件照。</strong></p>
-        <p class="notice">勾选进度和填写内容只保存在当前浏览器，不上传，也不跨设备同步。清除网站数据或退出无痕浏览可能丢失记录。请勿填写敏感信息，完成后可在<a href="#copy">页末复制全部结果</a>。</p>
+        <p class="kicker">03 <span></span> 新手练习</p>
+        <h2>用 60 分钟，试出一个真问题</h2>
+        <p>第一次做站，先不用写代码。假设报名页要求 JPG 严格小于 200 KB。用同一张自己有权使用的风景图，选好要看清的一处细节，比如路牌上的字。<strong>全程不传证件照。</strong></p>
+        <p class="notice">只保存在当前浏览器，不上传。别填敏感信息，完成后可<a href="#copy">复制结果</a>。</p>
         <noscript>当前未启用 JavaScript，填写后请手动保存记录。</noscript>
         <div class="section-title"><h3>一小时清单</h3><output id="progress">0 / 5</output></div>
         <div class="steps">
@@ -159,7 +390,7 @@
           <label><input name="draw" type="checkbox"><b>40–50 分钟</b><span>只选一个反复出现的卡点，画一张首屏草图。把目标大小、选图按钮和费用写清楚。</span></label>
           <label><input name="test" type="checkbox"><b>50–60 分钟</b><span>请一人不听解释看草图，问「它能帮你干什么？你第一步会点哪里？什么时候会收费？」把他指错的地方圈出来。如果三家都能轻松做完，再访谈一个真实用户，先别急着开工。</span></label>
         </div>
-        <h3>三个竞品对比表</h3>
+        <h3 id="comparison">三个竞品对比表</h3>
         <p class="example"><b>虚构示例，仅演示填法</b>　工具 A，免注册，可选目标大小，免费下载，4 步，导出 243 KB。失败。页面显示「压缩成功」，但报名页仍会拒收。下一步要试的是给超限结果加一个重新压缩入口。</p>
         <label class="source">原图大小和验收条件<input name="source" placeholder="例如，原图 2 MB，导出 JPG 小于 200 KB 且清晰"></label>
         <div class="comparison">
@@ -188,12 +419,12 @@
             <label>导出结果与卡点<textarea name="C-result" rows="3" placeholder="格式、大小、清晰度，是否合格，卡在哪一步"></textarea></label>
           </fieldset>
         </div>
-        <p>参赛的朋友可以把这张记录当成演示提纲。先给大家看原来的失败，再演示你的版本，最后让别人用另一张图试一次。这是个人建议，比赛规则以主办方为准。</p>
+        <p>三家都能做完，也是一条有用的发现。拿着记录去问真实用户，上次到底卡在哪儿？有证据了再决定要不要做。</p>
         <a class="jump" href="#card">选一个卡点，去填实验卡 ↓</a>
       </div>
     </section>
     <section class="chapter wrap" id="card">
-      <p class="kicker">收尾 &nbsp; / &nbsp; 本周行动</p>
+      <p class="kicker">04 <span></span> 本周行动</p>
       <h2>带走一张实验卡</h2>
       <p class="example"><b>示例</b>　手机端用户压完图找不到下载。我只把下载按钮移到结果旁。用「拿到合格文件并下载的人数 ÷ 成功生成合格文件的人数」比较同类访问，并同时看误点和处理成本。分母为零或样本太少就保留原判断，继续观察。</p>
       <div class="experiment">
@@ -206,20 +437,52 @@
         <label>我会在这个时间回看<input name="when" placeholder="日期或观察周期"></label>
         <label>出现这种情况，我就撤回或换方向<input name="exit" placeholder="哪些信号说明不值得继续"></label>
       </div>
-      <p class="notice" id="save" role="status">内容只保存在当前浏览器，不上传。清除网站数据可能丢失记录。</p>
+      <p class="notice" id="save" role="status">勾选和填写内容只保存在当前浏览器，不上传，也不跨设备同步。清除网站数据或退出无痕浏览可能丢失记录，建议复制留存。</p>
       <div class="actions" id="copy">
         <button type="button" id="all">复制全部练习结果</button>
         <button type="button" id="only">只复制实验卡</button>
       </div>
       <p role="status" id="status"></p>
       <label id="manual" hidden>请长按或全选下方文字，手动复制<textarea readonly rows="9"></textarea></label>
+      <a class="jump demo-jump" href="#demo">带上实验卡，排练一次产品演示 ↓</a>
+    </section>
+    <section class="sheet" id="demo">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">05 <span></span> 参赛者演示</p>
+          <h2>演示时，先让大家看一次失败</h2>
+          <p class="dek">这是我给自己排练用的提纲。时间和规则以<a href="https://shipglobalsummit.com/zh">大会官网</a>及主办方通知为准。</p>
+        </div>
+        <div class="demo-grid">
+          <ol class="rehearsal">
+            <li><b>把原来的问题放上屏幕</b><p>比如，工具显示「成功」，报名页却不收这张 243 KB 的图。把两个画面放在一起，大家就知道你要解决什么。</p></li>
+            <li><b>用同一张图，再试一次</b><p>演示你改的那一步。打开下载后的文件，核对 JPG 格式、实际大小和细节。准备一份离线演示，现场网络不稳时说明这是提前录的。</p></li>
+            <li><b>交给别人，换一张图</b><p>请他自己操作，忍住别解释。如果还是超限，就给大家看怎么重试。只测过一张图，就说只测过一张。</p></li>
+          </ol>
+          <div class="demo-tool" id="demo-generated" hidden>
+            <label for="demo-outline">我的演示提纲</label>
+            <p>根据<a href="#card">实验卡</a>和<a href="#comparison">验收条件</a>自动生成，括号里是还没填的部分。</p>
+            <textarea id="demo-outline" readonly rows="10"></textarea>
+            <button type="button" class="primary" id="copy-demo">复制演示提纲</button>
+            <span id="demo-info" role="status"></span>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
   <footer id="author">
-    <div class="wrap">
-      <h2>我是 siuser小伟</h2>
-      <p>最近在折腾出海工具站。你要是也在做站，欢迎带着一个页面、一个卡点来交流。微信 <b>siuserxiaowei</b>，备注「哥飞大会」和你在做的东西。也可以在 <a href="https://x.com/xiaoweiAgents">X 找我 @xiaoweiAgents</a>。如果你在现场，发现哪条笔记有出入，也欢迎告诉我。</p>
-      <a href="#top">回到开头 ↑</a>
+    <div class="wrap footer-grid">
+      <div>
+        <p class="signature">写在最后</p>
+        <h2>我是 siuser小伟</h2>
+        <p>最近在折腾出海工具站。欢迎带着一个页面、一个卡点来交流。如果你在现场，发现哪条笔记有出入，也欢迎告诉我。</p>
+      </div>
+      <div class="contact">
+        <p>微信　<b id="wechat">siuserxiaowei</b> <button id="copy-wechat" type="button" hidden>复制微信号</button><span id="wx-status" role="status"></span></p>
+        <p>加我时备注「哥飞大会」和你在做的东西。</p>
+        <a href="https://x.com/xiaoweiAgents">X 上找我 @xiaoweiAgents ↗</a>
+      </div>
+      <div class="end-line"><span>第七届哥飞出海大会 · 个人日场手记</span><a href="#top">回到开头 ↑</a></div>
     </div>
   </footer>
 </body>
