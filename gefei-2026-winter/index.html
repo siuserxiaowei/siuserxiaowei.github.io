@@ -2083,6 +2083,170 @@
       text-decoration: none;
     }
 
+    /* MCP Quick-Connect Button & Modal */
+    .nav-mcp-btn {
+      border: 1px solid rgba(29,78,216,0.28);
+      background: var(--cobalt-soft);
+      color: var(--cobalt);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .nav-mcp-btn:hover {
+      background: var(--cobalt);
+      color: #fff;
+      border-color: var(--cobalt);
+    }
+    .btn-mcp {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--cobalt-soft);
+      border: 1px solid rgba(29,78,216,0.3);
+      color: var(--cobalt);
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .btn-mcp:hover {
+      background: var(--cobalt);
+      color: #fff;
+      transform: translateY(-1px);
+    }
+    .mcp-modal {
+      width: 100%;
+      max-width: 680px;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 20px;
+      box-shadow: var(--shadow-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      max-height: 86vh;
+    }
+    .mcp-modal-head {
+      padding: 18px 22px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .mcp-modal-head h3 {
+      margin: 0 0 4px;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      color: var(--ink);
+    }
+    .mcp-modal-head p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .mcp-modal-body {
+      padding: 18px 22px 22px;
+      overflow-y: auto;
+    }
+    .mcp-endpoint-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--cobalt);
+      word-break: break-all;
+    }
+    .mcp-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .mcp-tab {
+      border: 1px solid var(--line);
+      background: var(--surface-alt);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .mcp-tab.is-active {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+    .mcp-code-wrap {
+      position: relative;
+      border-radius: 14px;
+      background: #0F172A;
+      color: #E2E8F0;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+    }
+    .mcp-code {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      word-break: break-all;
+      padding-right: 72px;
+    }
+    .mcp-copy-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .mcp-copy-btn:hover { background: rgba(255,255,255,0.24); }
+    .mcp-prompts {
+      display: grid;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .mcp-prompt-item {
+      font-size: 12.8px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+    }
+    .mcp-modal-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 1080px) {
       .hero-grid { grid-template-columns: 1fr; }
@@ -2118,12 +2282,14 @@
         padding: 12px 16px;
         font-size: 14.5px;
       }
-      .hero-actions .btn-ghost {
+      .hero-actions .btn-ghost, .hero-actions .btn-mcp {
         justify-content: center;
         padding: 10px 10px;
         font-size: 13px;
         white-space: nowrap;
       }
+      .mcp-modal-head, .mcp-modal-body { padding: 14px 16px; }
+      .mcp-code { padding-right: 0; padding-top: 30px; font-size: 11.5px; }
       .hero-metrics {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -2299,7 +2465,7 @@
         <a href="#explore" data-nav-mode="overview">全景目录</a>
         <a href="#explore" data-nav-mode="reader">沉浸精读</a>
         <a href="#workbench">实操工作台</a>
-        <a href="#author">关于与致谢</a>
+        <button type="button" class="nav-mcp-btn" data-open-mcp>⚡ 接入 MCP</button>
       </nav>
 
       <div class="top-controls">
@@ -2327,8 +2493,9 @@
         </p>
         <div class="hero-actions">
           <button type="button" class="btn-primary" id="hero-start-read">开始沉浸精读 →</button>
-          <button type="button" class="btn-ghost" id="hero-open-grid">浏览 15 场视觉卡片</button>
-          <a class="btn-ghost" href="#workbench">直达 60 分钟练手</a>
+          <button type="button" class="btn-mcp" data-open-mcp>⚡ 给 AI 接入 MCP</button>
+          <button type="button" class="btn-ghost" id="hero-open-grid">浏览 15 场卡片</button>
+          <a class="btn-ghost" href="#workbench">60 分钟练手</a>
         </div>
         <div class="hero-metrics">
           <div class="hm-item"><span class="hm-val">9.0 万字</span><span class="hm-lbl">15 篇逐场深度拆解</span></div>
@@ -4727,7 +4894,7 @@
           <ul>
             <li><a href="#explore" data-nav-mode="overview">15 场视觉卡片全景</a></li>
             <li><a href="#explore" data-nav-mode="reader">逐场沉浸式精读</a></li>
-            <li><a href="#mix">辛普森悖论互动滑块</a></li>
+            <li><a href="https://mcp.ccmanual.com/" target="_blank" rel="noopener noreferrer">⚡ 一键接入大会 MCP（给 AI 装大脑）↗</a></li>
             <li><a href="#practice">零基础 60 分钟练手</a></li>
           </ul>
         </div>
@@ -4761,6 +4928,45 @@
     <span id="t1"></span><span id="t2"></span><span id="t3"></span><span id="t4"></span><span id="t5"></span>
     <span id="c1"></span><span id="c2"></span><span id="c3"></span>
     <span id="ack"></span><span id="links"></span><span id="contact"></span><span id="notes"></span>
+  </div>
+
+  <!-- MCP Quick-Connect Modal -->
+  <div class="modal-backdrop" id="mcp-modal" role="dialog" aria-modal="true" aria-label="接入第七届哥飞出海大会 MCP">
+    <div class="mcp-modal">
+      <div class="mcp-modal-head">
+        <div>
+          <h3>⚡ 给你的 AI 接入大会 9 万字 MCP 知识库</h3>
+          <p>零安装 Remote Streamable HTTP MCP · 支持 Claude Code / Cursor / Codex / Antigravity 直接调用 15 位实战派方法论与 9 套可执行审计清单。</p>
+        </div>
+        <button type="button" class="theme-btn" id="close-mcp">Esc</button>
+      </div>
+      <div class="mcp-modal-body">
+        <div class="mcp-endpoint-bar">
+          <span>https://mcp.ccmanual.com/mcp</span>
+          <button type="button" class="promo-wx-copy" id="copy-mcp-url">复制地址</button>
+        </div>
+        <div class="mcp-tabs" role="tablist">
+          <button type="button" class="mcp-tab is-active" data-mcp-tab="claude">Claude Code</button>
+          <button type="button" class="mcp-tab" data-mcp-tab="cursor">Cursor</button>
+          <button type="button" class="mcp-tab" data-mcp-tab="codex">Codex</button>
+          <button type="button" class="mcp-tab" data-mcp-tab="generic">Antigravity / 通用</button>
+        </div>
+        <div class="mcp-code-wrap">
+          <button type="button" class="mcp-copy-btn" id="copy-mcp-snippet">复制配置</button>
+          <pre class="mcp-code" id="mcp-code-out"></pre>
+        </div>
+        <div style="font-size:12.5px;font-weight:700;color:var(--ink);">接好后可以直接这样问你的 AI：</div>
+        <div class="mcp-prompts">
+          <div class="mcp-prompt-item">「调 gefei-2026-winter MCP 的 <code>geo_checklist</code>，帮我审计当前项目的 robots.txt 和首页 HTML 是否对 AI 爬虫友好」</div>
+          <div class="mcp-prompt-item">「查一下苏苏怎么把转化率拉高 4.3 倍的，对照改一下我现在的 Pricing 定价页」</div>
+          <div class="mcp-prompt-item">「用 Galen 船长的广告账本和 leilei 磊磊的 Supabase RLS 安全清单，帮我做一次上线前体检」</div>
+        </div>
+        <div class="mcp-modal-foot">
+          <span>内含 6 大工具 + 3 套 Prompt · 永久免费只读</span>
+          <a href="https://mcp.ccmanual.com/" target="_blank" rel="noopener noreferrer">打开独立 MCP 文档页 ↗</a>
+        </div>
+      </div>
+    </div>
   </div>
 
   <!-- ⌘K Search Modal -->
@@ -5009,6 +5215,10 @@
         if (e.key === 'Escape') closeSearch();
         return;
       }
+      if (mcpModal && mcpModal.classList.contains('is-open')) {
+        if (e.key === 'Escape') closeMcp();
+        return;
+      }
       const tag = document.activeElement?.tagName;
       if ((e.key === '/' || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) && tag !== 'INPUT' && tag !== 'TEXTAREA') {
         e.preventDefault();
@@ -5018,6 +5228,41 @@
         if (e.key === 'ArrowLeft' && currentIdx > 0) openChapter(currentIdx - 1, true);
         if (e.key === 'ArrowRight' && currentIdx < articles.length - 1) openChapter(currentIdx + 1, true);
       }
+    });
+
+    // 6.5 MCP Quick-Connect Modal
+    const mcpModal = $('#mcp-modal');
+    const mcpCodeOut = $('#mcp-code-out');
+    const MCP_SNIPPETS = {
+      claude: 'claude mcp add --transport http gefei-2026-winter https://mcp.ccmanual.com/mcp',
+      cursor: JSON.stringify({ mcpServers: { 'gefei-2026-winter': { url: 'https://mcp.ccmanual.com/mcp' } } }, null, 2),
+      codex: '[mcp_servers.gefei-2026-winter]\nurl = "https://mcp.ccmanual.com/mcp"',
+      generic: JSON.stringify({ mcpServers: { 'gefei-2026-winter': { serverUrl: 'https://mcp.ccmanual.com/mcp', type: 'http' } } }, null, 2),
+    };
+    let currentMcpTab = 'claude';
+    const renderMcpTab = (tab) => {
+      currentMcpTab = tab;
+      $$('[data-mcp-tab]').forEach(b => b.classList.toggle('is-active', b.dataset.mcpTab === tab));
+      if (mcpCodeOut) mcpCodeOut.textContent = MCP_SNIPPETS[tab] || MCP_SNIPPETS.claude;
+    };
+    const openMcp = () => {
+      renderMcpTab(currentMcpTab);
+      mcpModal.classList.add('is-open');
+    };
+    const closeMcp = () => mcpModal.classList.remove('is-open');
+    $$('[data-open-mcp]').forEach(b => b.addEventListener('click', openMcp));
+    $('#close-mcp')?.addEventListener('click', closeMcp);
+    mcpModal?.addEventListener('click', e => { if (e.target === mcpModal) closeMcp(); });
+    $$('[data-mcp-tab]').forEach(b => b.addEventListener('click', () => renderMcpTab(b.dataset.mcpTab)));
+    $('#copy-mcp-snippet')?.addEventListener('click', async (e) => {
+      try { await navigator.clipboard.writeText(MCP_SNIPPETS[currentMcpTab]); } catch {}
+      e.target.textContent = '已复制 ✓';
+      setTimeout(() => { e.target.textContent = '复制配置'; }, 1800);
+    });
+    $('#copy-mcp-url')?.addEventListener('click', async (e) => {
+      try { await navigator.clipboard.writeText('https://mcp.ccmanual.com/mcp'); } catch {}
+      e.target.textContent = '已复制 ✓';
+      setTimeout(() => { e.target.textContent = '复制地址'; }, 1800);
     });
 
     // 7. Simpson's Paradox Interactive Widget
@@ -5247,6 +5492,8 @@
         const roleBtn = e.target.closest('[data-role]');
         if (roleBtn) { track('tool_use', '角色筛选:' + roleBtn.textContent.trim()); return; }
         if (e.target.closest('#copy-demo')) { track('tool_use', '复制60分钟演练提纲'); return; }
+        if (e.target.closest('[data-open-mcp]')) { track('tool_use', '打开MCP接入弹窗'); return; }
+        if (e.target.closest('#copy-mcp-snippet, #copy-mcp-url')) { track('tool_use', '复制MCP配置:' + currentMcpTab); return; }
       }, true);
 
       // Search tracking (debounced)
