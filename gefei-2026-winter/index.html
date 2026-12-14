@@ -5129,6 +5129,150 @@
       saveState();
       saveStatus.textContent = '已清空本机记录';
     });
+
+    // 9. Self-Hosted Real-Time Analytics (Cloudflare Worker + D1, zero-blocking beacon)
+    const STATS_URL = "https://gefei-2026-winter-stats.siuserxy.workers.dev/e";
+    if (STATS_URL && /^https?:/.test(location.protocol)) {
+      const getOrMake = (store, key, prefix) => {
+        try {
+          let v = store.getItem(key);
+          if (!v) {
+            v = prefix + Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+            store.setItem(key, v);
+          }
+          return v;
+        } catch {
+          return prefix + Math.random().toString(36).slice(2, 10);
+        }
+      };
+      const VID = getOrMake(localStorage, 'gefei_stats_vid', 'v_');
+      const SID = getOrMake(sessionStorage, 'gefei_stats_sid', 's_');
+      const UTM = new URLSearchParams(location.search).get('utm_source') || '';
+      const REF = document.referrer || '';
+
+      const track = (ev, label = '', target = '') => {
+        try {
+          const payload = JSON.stringify({
+            vid: VID, sid: SID, ev,
+            label: String(label || '').slice(0, 120),
+            target: String(target || '').slice(0, 200),
+            ref: REF, utm: UTM,
+          });
+          if (navigator.sendBeacon) {
+            navigator.sendBeacon(STATS_URL, new Blob([payload], { type: 'text/plain;charset=UTF-8' }));
+          } else {
+            fetch(STATS_URL, { method: 'POST', body: payload, keepalive: true, mode: 'cors' }).catch(() => {});
+          }
+        } catch {}
+      };
+
+      // Initial page view
+      track('page_view', location.hash ? location.hash.slice(1) : '首页全景', location.pathname);
+
+      // Capture outbound conversions, WeChat QR/copy, chapters, photos, and tools
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href]');
+        if (a) {
+          const href = a.getAttribute('href') || '';
+          if (href.includes('new.web.cafe')) {
+            let pos = '其他入口';
+            if (a.closest('.promo-dock')) pos = '顶部焦点大卡';
+            else if (a.closest('.art-comm-strip')) {
+              const art = a.closest('.reader-article');
+              const num = art?.querySelector('.art-num')?.textContent?.replace('CHAPTER ', '') || '';
+              pos = num ? `第 ${num} 章文末` : '章节文末';
+            } else if (a.closest('.comm-banner-section')) pos = '页尾招募横幅';
+            else if (a.closest('.ed-footer')) pos = '页脚链接';
+            track('click_gefei', pos, href);
+            return;
+          }
+          if (href.includes('hiapi.ai')) {
+            track('click_hiapi', a.closest('.ed-footer') ? '页脚链接' : '顶部卡片', href);
+            return;
+          }
+          if (href.includes('aigocode.net')) {
+            track('click_aigocode', a.closest('.ed-footer') ? '页脚链接' : '顶部卡片', href);
+            return;
+          }
+          if (href.includes('x.com/')) {
+            const handle = '@' + (href.split('x.com/')[1] || '').split(/[/?#]/)[0];
+            const pos = a.closest('.ed-footer') ? '页脚' : '顶部栏';
+            track('click_x', `${handle} (${pos})`, href);
+            return;
+          }
+        }
+
+        const copyBtn = e.target.closest('[data-copy-wx]');
+        if (copyBtn) {
+          track('copy_wechat', '复制微信号 siuserxiaowei', 'siuserxiaowei');
+          return;
+        }
+
+        const wxQrTrigger = e.target.closest('.promo-wx-btn, .ft-qr-card img');
+        if (wxQrTrigger) {
+          track('click_wechat_qr', wxQrTrigger.closest('.ed-footer') ? '页脚二维码' : '顶部二维码', 'wechat-qr');
+          return;
+        }
+
+        const figTrigger = e.target.closest('.ed-fig-btn, .hero-visual-main');
+        if (figTrigger) {
+          const holder = figTrigger.closest('[data-lightbox-src]') || figTrigger;
+          const cap = holder.dataset.lightboxCap || holder.querySelector('img')?.alt || '现场实拍图';
+          track('zoom_photo', cap.slice(0, 56), holder.dataset.lightboxSrc || '');
+          return;
+        }
+
+        const chCard = e.target.closest('.bento-card, .rail-item, .mob-chip, .pager-btn[data-jump-idx], [data-jump-chapter]');
+        if (chCard) {
+          let idx = -1;
+          if (chCard.dataset.chapterIdx != null) idx = Number(chCard.dataset.chapterIdx);
+          else if (chCard.dataset.railIdx != null) idx = Number(chCard.dataset.railIdx);
+          else if (chCard.dataset.mobIdx != null) idx = Number(chCard.dataset.mobIdx);
+          else if (chCard.dataset.jumpIdx != null) idx = Number(chCard.dataset.jumpIdx);
+          else if (chCard.dataset.jumpChapter) {
+            idx = articles.findIndex(art => art.querySelector('.art-num')?.textContent.includes(chCard.dataset.jumpChapter));
+          }
+          if (idx >= 0 && articles[idx]) {
+            const num = articles[idx].querySelector('.art-num')?.textContent?.replace('CHAPTER ', '') || '';
+            const spk = articles[idx].querySelector('.art-speaker-line strong')?.textContent || '';
+            track('read_chapter', `${num} · ${spk}`, articles[idx].id);
+          }
+          return;
+        }
+
+        const themeBtn = e.target.closest('[data-set-theme]');
+        if (themeBtn) { track('tool_use', '切换主题:' + themeBtn.textContent.trim()); return; }
+        const segBtn = e.target.closest('.seg-btn');
+        if (segBtn) { track('tool_use', '切换模式:' + segBtn.dataset.mode); return; }
+        const roleBtn = e.target.closest('[data-role]');
+        if (roleBtn) { track('tool_use', '角色筛选:' + roleBtn.textContent.trim()); return; }
+        if (e.target.closest('#copy-demo')) { track('tool_use', '复制60分钟演练提纲'); return; }
+      }, true);
+
+      // Search tracking (debounced)
+      let searchTimer = null;
+      searchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        const q = searchInput.value.trim();
+        if (q.length >= 2) {
+          searchTimer = setTimeout(() => track('search', q), 900);
+        }
+      });
+
+      // Scroll depth milestones (25% / 50% / 75% / 100%)
+      const depthSent = new Set();
+      window.addEventListener('scroll', () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        if (max <= 200) return;
+        const pct = Math.round((window.scrollY / max) * 100);
+        for (const m of [25, 50, 75, 100]) {
+          if (pct >= m && !depthSent.has(m)) {
+            depthSent.add(m);
+            track('read_depth', m + '%');
+          }
+        }
+      }, { passive: true });
+    }
   })();
   </script>
 </body>
