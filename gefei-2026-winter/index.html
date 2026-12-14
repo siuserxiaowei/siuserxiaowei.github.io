@@ -2196,29 +2196,40 @@
       border-radius: 14px;
       background: #0F172A;
       color: #E2E8F0;
-      padding: 14px 16px;
       margin-bottom: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .mcp-code-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 12px 8px 16px;
+      background: rgba(255,255,255,0.05);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: #94A3B8;
     }
     .mcp-code {
       margin: 0;
+      padding: 13px 16px;
       font-family: var(--font-mono);
       font-size: 12.5px;
       line-height: 1.6;
-      white-space: pre-wrap;
-      word-break: break-all;
-      padding-right: 72px;
+      white-space: pre;
+      overflow-x: auto;
+      word-break: normal;
+      -webkit-overflow-scrolling: touch;
     }
     .mcp-copy-btn {
-      position: absolute;
-      top: 10px;
-      right: 10px;
       border: 1px solid rgba(255,255,255,0.22);
       background: rgba(255,255,255,0.12);
       color: #fff;
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
-      padding: 5px 11px;
-      border-radius: 8px;
+      padding: 4px 10px;
+      border-radius: 7px;
       cursor: pointer;
     }
     .mcp-copy-btn:hover { background: rgba(255,255,255,0.24); }
@@ -2228,6 +2239,12 @@
       margin-top: 10px;
     }
     .mcp-prompt-item {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
       font-size: 12.8px;
       line-height: 1.55;
       color: var(--ink-soft);
@@ -2235,6 +2252,23 @@
       border-radius: 10px;
       background: var(--surface-alt);
       border: 1px solid var(--line);
+      cursor: pointer;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+    .mcp-prompt-item:hover {
+      border-color: var(--cobalt);
+      background: var(--cobalt-soft);
+    }
+    .mcp-prompt-tag {
+      flex: none;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--cobalt);
+      background: var(--surface);
+      border: 1px solid rgba(29,78,216,0.2);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
     }
     .mcp-modal-foot {
       display: flex;
@@ -2289,7 +2323,9 @@
         white-space: nowrap;
       }
       .mcp-modal-head, .mcp-modal-body { padding: 14px 16px; }
-      .mcp-code { padding-right: 0; padding-top: 30px; font-size: 11.5px; }
+      .mcp-code { font-size: 11.5px; padding: 11px 12px; }
+      .mcp-endpoint-bar { font-size: 11.5px; padding: 8px 10px; }
+      .mcp-endpoint-bar span { overflow-x: auto; white-space: nowrap; }
       .hero-metrics {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -4952,14 +4988,26 @@
           <button type="button" class="mcp-tab" data-mcp-tab="generic">Antigravity / 通用</button>
         </div>
         <div class="mcp-code-wrap">
-          <button type="button" class="mcp-copy-btn" id="copy-mcp-snippet">复制配置</button>
+          <div class="mcp-code-bar">
+            <span id="mcp-code-lang">Shell · Claude Code</span>
+            <button type="button" class="mcp-copy-btn" id="copy-mcp-snippet">复制配置</button>
+          </div>
           <pre class="mcp-code" id="mcp-code-out"></pre>
         </div>
-        <div style="font-size:12.5px;font-weight:700;color:var(--ink);">接好后可以直接这样问你的 AI：</div>
+        <div style="font-size:12.5px;font-weight:700;color:var(--ink);">接好后点击即可复制提问给你的 AI：</div>
         <div class="mcp-prompts">
-          <div class="mcp-prompt-item">「调 gefei-2026-winter MCP 的 <code>geo_checklist</code>，帮我审计当前项目的 robots.txt 和首页 HTML 是否对 AI 爬虫友好」</div>
-          <div class="mcp-prompt-item">「查一下苏苏怎么把转化率拉高 4.3 倍的，对照改一下我现在的 Pricing 定价页」</div>
-          <div class="mcp-prompt-item">「用 Galen 船长的广告账本和 leilei 磊磊的 Supabase RLS 安全清单，帮我做一次上线前体检」</div>
+          <button type="button" class="mcp-prompt-item" data-copy-prompt="调 gefei-2026-winter MCP 的 geo_checklist，帮我审计当前项目的 robots.txt 和首页 HTML 是否对 AI 爬虫友好">
+            <span>「调 gefei-2026-winter MCP 的 <code>geo_checklist</code>，帮我审计当前项目的 robots.txt 和首页 HTML 是否对 AI 爬虫友好」</span>
+            <span class="mcp-prompt-tag">复制</span>
+          </button>
+          <button type="button" class="mcp-prompt-item" data-copy-prompt="用 gefei-2026-winter MCP 查一下苏苏怎么把转化率拉高 4.3 倍的，对照改一下我现在的 Pricing 定价页">
+            <span>「查一下苏苏怎么把转化率拉高 4.3 倍的，对照改一下我现在的 Pricing 定价页」</span>
+            <span class="mcp-prompt-tag">复制</span>
+          </button>
+          <button type="button" class="mcp-prompt-item" data-copy-prompt="用 gefei-2026-winter MCP 的 ad_cac_ltv 和 security_rls 清单，帮我做一次上线前的广告账本与 Supabase 安全体检">
+            <span>「用 Galen 船长的广告账本和 leilei 磊磊的 Supabase RLS 安全清单，帮我做一次上线前体检」</span>
+            <span class="mcp-prompt-tag">复制</span>
+          </button>
         </div>
         <div class="mcp-modal-foot">
           <span>内含 6 大工具 + 3 套 Prompt · 永久免费只读</span>
@@ -5239,12 +5287,25 @@
       codex: '[mcp_servers.gefei-2026-winter]\nurl = "https://mcp.ccmanual.com/mcp"',
       generic: JSON.stringify({ mcpServers: { 'gefei-2026-winter': { serverUrl: 'https://mcp.ccmanual.com/mcp', type: 'http' } } }, null, 2),
     };
+    const MCP_LANGS = {
+      claude: 'Shell · Claude Code',
+      cursor: 'JSON · ~/.cursor/mcp.json',
+      codex: 'TOML · ~/.codex/config.toml',
+      generic: 'JSON · Remote Streamable HTTP',
+    };
     let currentMcpTab = 'claude';
     const renderMcpTab = (tab) => {
       currentMcpTab = tab;
       $$('[data-mcp-tab]').forEach(b => b.classList.toggle('is-active', b.dataset.mcpTab === tab));
       if (mcpCodeOut) mcpCodeOut.textContent = MCP_SNIPPETS[tab] || MCP_SNIPPETS.claude;
+      const langEl = $('#mcp-code-lang');
+      if (langEl) langEl.textContent = MCP_LANGS[tab] || 'MCP Config';
     };
+    $$('[data-copy-prompt]').forEach(btn => btn.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(btn.dataset.copyPrompt); } catch {}
+      const tag = btn.querySelector('.mcp-prompt-tag');
+      if (tag) { tag.textContent = '已复制 ✓'; setTimeout(() => { tag.textContent = '复制'; }, 1800); }
+    }));
     const openMcp = () => {
       renderMcpTab(currentMcpTab);
       mcpModal.classList.add('is-open');
