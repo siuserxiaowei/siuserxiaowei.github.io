@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 海外实体手机卡与 eSIM 跨境验证独立选型与避坑手册</title>
+  <meta name="description" content="对比英国、美国、香港和新西兰九种手机线路的费用、保号周期与中国漫游。附国行 iPhone Air 限制、开发者验证、银行换机和团队交接清单。">
+  <meta name="theme-color" content="#073f36">
+  <link rel="canonical" href="https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/">
+  <link rel="alternate" hreflang="zh-CN" href="https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/">
+  <link rel="alternate" hreflang="en" href="https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/en/">
+  <link rel="alternate" hreflang="x-default" href="https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/">
+  <link rel="icon" type="image/svg+xml" href="sim.svg">
+  <link rel="stylesheet" href="guide.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "2026 海外实体手机卡与 eSIM 跨境验证独立选型与避坑手册",
+        "description": "对比英国、美国、香港和新西兰九种手机线路的费用、保号周期与中国漫游。附国行 iPhone Air 限制、开发者验证、银行换机和团队交接清单。",
+        "datePublished": "2026-12-18",
+        "dateModified": "2026-12-18",
+        "inLanguage": "zh-CN",
+        "author": {
+          "@type": "Person",
+          "name": "小白学 AI",
+          "url": "https://siuserxiaowei.github.io/"
+        },
+        "mainEntityOfPage": "https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "小白学 AI",
+            "item": "https://siuserxiaowei.github.io/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "2026 海外实体手机卡与 eSIM 跨境验证独立选型与避坑手册",
+            "item": "https://siuserxiaowei.github.io/overseas-sim-verification-field-guide-2026/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "inLanguage": "zh-CN",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "普通短信能收到，为什么平台验证码收不到？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "普通短信只验证了部分通信路径。先核对国家代码和号码格式，再看平台是否支持该号码类型、所在地以及当前请求频率。等页面规定的时间后再试。仍失败时，向平台提供脱敏号码、时间、时区及错误提示。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "出国买的流量 eSIM 能用来接银行电话吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "先看套餐是否分配可接听的号码，以及目的地是否支持语音漫游。仅提供数据的套餐不能独立接听普通电话。若银行要求回拨，出发前就要确认备用验证渠道。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "只收验证码能让 giffgaff 号码保持活跃吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不能。至少每 6 个自然月完成一次符合条款的主动使用或购买。建议在第五个月提前检查，按最近一次成功记录重新设置提醒。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "国行 iPhone Air 可以插入可写卡吗？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不可以。国行 iPhone Air 没有实体卡槽，在中国大陆境内也不能安装境外运营商的 eSIM。出境前请确认目的地、设备和运营商均支持所选方案。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a href="#guide" class="skip">跳到手册正文</a>
+  <div class="mast">
+    <nav class="trail" aria-label="面包屑">
+      <a href="/">小白学 AI</a><span aria-current="page">独立手册</span>
+    </nav>
+    <a class="lang" lang="en" hreflang="en" href="en/">English</a>
+  </div>
+  <main id="guide">
+    <article>
+      <header class="hero">
+        <div class="cover">
+          <div>
+            <p class="kicker">选型与避坑手册 <time datetime="2026-12-18">2026.12.18</time></p>
+            <h1><span>海外实体手机卡与 eSIM</span>跨境验证独立选型指南</h1>
+            <p class="lede">给旅行者、开发者和跨境团队。先确认平台接受什么号码，再看手机能装哪种卡，最后确认没有旧手机时如何恢复账户。</p>
+          </div>
+          <img src="sim.svg" width="376" height="292" alt="">
+        </div>
+        <nav class="contents" aria-label="手册目录">
+          <a href="#carriers"><b aria-hidden="true">01</b>线路对比</a>
+          <a href="#devices"><b aria-hidden="true">02</b>设备与写卡</a>
+          <a href="#accounts"><b aria-hidden="true">03</b>开发者验证</a>
+          <a href="#finance"><b aria-hidden="true">04</b>银行与审批</a>
+          <a href="#handover"><b aria-hidden="true">05</b>测试与交接</a>
+          <a href="#faq"><b aria-hidden="true">06</b>常见问题</a>
+        </nav>
+      </header>
+      <aside class="disclosure"><strong>编辑说明</strong>　本文为独立第三方手册，与 giffgaff、O2、OpenAI、Anthropic 均无隶属或授权关系。本站与 getgiffgaff.com 有共同维护者，该站提供工具并销售手机卡。资费及准入条件请以文中运营商和平台原文为准。</aside>
+
+      <section class="chapter" id="carriers" aria-labelledby="title-1">
+        <h2 id="title-1"><span class="section-no" aria-hidden="true">01</span>先看号码，再算保号成本</h2>
+        <p class="intro">如果银行要求美国本地移动号码，先问清它接受哪些线路，单看 +1 仍不够。如果旅行只需要地图和上网，选流量包就好。需要接听人工回拨时，要把语音列为必测项。</p>
+        <table class="matrix" role="table">
+          <caption>表 1　四个地区的九种线路。价格按原币列示，不含购卡、运费及额外漫游用量。</caption>
+          <thead role="rowgroup">
+            <tr role="row"><th scope="col" role="columnheader">地区与线路</th><th scope="col" role="columnheader">月费或周期费</th><th scope="col" role="columnheader">何时续费或使用</th><th scope="col" role="columnheader">中国大陆收短信、语音与 Wi-Fi 通话</th></tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">英国 +44</span><a href="https://www.giffgaff.com/terms">giffgaff</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>PAYG 按量付费，固定月费 £0。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>至少每 6 个自然月完成一次合格使用。仅收短信不算，见下方示例。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span><a href="https://www.giffgaff.com/roaming/china">中国大陆漫游</a>收短信免费，发短信每条 £0.30。接打电话均为每分钟 £1，Wi-Fi 通话需另查。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">英国 +44</span><a href="https://www.lebara.co.uk/en/terms-and-conditions.html">Lebara UK</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>PAYG 无固定月费，套餐另算。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>连续 90 天无付费使用会失去余额。此后再连续 365 天无此类使用才涉及断号，见第 13.5–13.6 条。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>查<a href="https://www.lebara.co.uk/en/roaming/roaming-rate-finder.html">中国漫游资费</a>及收信条件。出境前确认 Wi-Fi 通话已开通，境外语音另核价。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">美国 +1</span><a href="https://www.encmobile.com/us-sim-plan">ENC Mobile</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>官网套餐标价每月 US$10 起，核对预付期。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>按所选套餐续费。办理暂停前，请确认要付多少、保留哪些功能以及恢复日期。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>部分套餐含中国流量。若收信或接听依赖 Wi-Fi Calling，先在目标手机上分别测试。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">美国 +1</span><a href="https://prepaid.t-mobile.com/connect/phone-plans">T-Mobile Connect</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>5 GB 档每月 US$15，另加税费。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>按月续费，查账户到期日。仅写有 T-Mobile 网络的卡可能另有条款。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>美国套餐内短信额度不能证明有中国漫游。<a href="https://www.t-mobile.com/support/coverage/wi-fi-calling-from-t-mobile">Wi-Fi Calling</a> 要求兼容设备及如实登记的 E911 紧急服务地址。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">美国 +1</span><a href="https://www.ultramobile.com/paygo/">Ultra Mobile PayGo</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span><a href="https://www.ultramobile.com/mobile-plans-terms-conditions/">每 30 天 US$3</a>。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>周期结束时钱包不足 US$3 会暂停服务。续费和漫游共用钱包，需留余量。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>漫游短信和语音从 PayGo 钱包扣款，先查目的地单价。单独测试 Wi-Fi 通话和收信。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">香港 +852</span><a href="https://www.hkcsl.com/en/csl-local-prepaid-sim-card/">CSL 本地储值卡</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>管理费 HK$3／30 天。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>初始有效期 180 天。当前表列单次充值 HK$20 起，有效期从充值日算 365 天。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>先查漫游收信及接听资费。香港本地 VoLTE 支持情况无法说明境外能否接听。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">香港 +852</span><a href="https://web.three.com.hk/prepaid/diysim/hong-kong-local-travel-package-en.html">3HK DIY</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>本地包 HK$50／30 天起，年包 HK$120／365 天起。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>在 <a href="https://web.three.com.hk/prepaid/cs/index.html">My3</a> 分开查卡和套餐的到期日，按该卡的续期规则充值。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>选含所需语音和短信功能的版本。仅凭内地数据包无法判断能否收短信或接回拨。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">香港 +852</span><a href="https://www.clubsim.com.hk/TNC_en.html">ClubSim</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>按服务组合计价，无统一月费。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>第 14.5 条规定，最后一个组合到期后 365 天内须再订组合。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span>保留号码期间也要查收信权限。购买本地通话组合前，另查境外接听条件。</span></td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><span class="prefix">新西兰 +64</span><a href="https://one.nz/prepay/pay-and-go/">One NZ Pay &amp; Go</a></th>
+              <td role="cell"><span class="cell-label" aria-hidden="true">费用</span><span>按量付费，无固定月费。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">保号</span><span>该预付费方案须在 <a href="https://one.nz/faq/when-does-prepay-credit-expire">360 天有效期</a>内再次充值，以 My One NZ 显示为准。</span></td>
+              <td role="cell"><span class="cell-label" aria-hidden="true">漫游</span><span><a href="https://one.nz/faq/sending-txts-while-roaming">多数漫游网络收短信免费</a>。通话另计，先确认当地合作网络支持语音。</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="fine">表中为公开资费，未逐卡实测。Ultra Mobile 的两页仅核到官方搜索摘录，续费前请复核钱包条款。套餐、卡片和余额可能分别到期。香港本地通信卡启用前须按<a href="https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/index.html">香港通讯事务管理局的要求</a>完成实名登记。</p>
+        <aside class="callout">
+          <h3>giffgaff 保号、漫游与低余额风险</h3>
+          <p><strong>什么使用记录有效？</strong> <a href="https://help.giffgaff.com/en/articles/242797-understanding-why-your-number-has-been-deactivated">停号说明</a>和<a href="https://www.giffgaff.com/terms">条款第 13.5 条</a>列出的合格使用包括向普通收费号码发短信或拨打电话、使用移动数据、购买话费余额或套餐。假设上次成功发信是 1 月 12 日，六个月对应 7 月 12 日。建议 6 月 12 日先检查余额并完成一次合格使用，再从这次成功记录起算，设置<a href="https://getgiffgaff.com/tools/keep-number-reminder/">保号日历提醒</a>。</p>
+          <p><strong>可以一直在境外用吗？</strong> 第 2.9 条把欧盟及指定目的地的使用限定为度假等短期旅行。中国大陆另列漫游价目。号码保持活跃、当地有资费和长期获准漫游是三个不同问题。</p>
+          <p><strong>余额低就会停号吗？</strong> 余额不足可能让外发短信失败，失败的尝试不能当作成功记录。未查到统一的低余额风控门槛。若显示服务受限，保留报错并向运营商核实。可用<a href="https://getgiffgaff.com/tools/disconnection-risk-check/">停号风险自查</a>梳理缺项，工具无法查询真实账户状态。</p>
+        </aside>
+        <p class="source">算一笔实际用量。按表中中国资费，发两条普通短信共 £0.60，接听两分钟电话另付 £2。若误用 10 MB 漫游流量，还会多花 £2。只需收信时，可保留该线路开启，将默认数据切至另一张卡，并关闭这条线路的数据漫游。</p>
+      </section>
+
+      <section class="chapter" id="devices" aria-labelledby="title-2">
+        <h2 id="title-2"><span class="section-no" aria-hidden="true">02</span>手机能装哪种卡？</h2>
+        <p class="intro">先看销售地区和型号，再查卡槽、运营商锁及系统的“添加 eSIM”菜单。iPhone 在“设置 → 通用 → 关于本机”轻点型号即可查看 A 开头的编号。可用<a href="https://getgiffgaff.com/tools/esim-compatibility/">机型兼容性自查</a>初筛，最终以设备和运营商为准。</p>
+        <div class="pair">
+          <div>
+            <h3>国行双卡与港澳版 iPhone</h3>
+            <p>部分机型能装两张 nano-SIM。如果要保留国内主号，先确认第二个卡位可用。港澳版同样要逐款核对，参见 Apple 的<a href="https://support.apple.com/en-us/108898">双实体卡型号表</a>。</p>
+          </div>
+          <div>
+            <h3>美国无卡槽机型</h3>
+            <p>例如，美版 iPhone 14 系列只支持 eSIM。查<a href="https://support.apple.com/en-us/118569">卡型清单</a>并确认设备已解锁、运营商可为该套餐签发原生 eSIM。没有卡槽就不能使用插卡式适配器。</p>
+          </div>
+          <div>
+            <h3>国行 iPhone Air（A3518）</h3>
+            <p>仅支持 eSIM，最多存储两个配置。在中国大陆境内无法安装境外运营商的 eSIM。到境外旅行时须启用定位，按<a href="https://support.apple.com/zh-cn/123879">Apple 的地区说明</a>办理。删除国内配置后，恢复可能要回营业厅。</p>
+          </div>
+          <div>
+            <h3>Android 手机</h3>
+            <p>同名机型可能有不同地区版本。查原生 eSIM 的 EID、卡槽、频段和运营商语音支持。若用插卡式适配器，再测管理应用能否访问目标卡槽。原生 eSIM 与读写外置卡的权限相互独立。</p>
+          </div>
+        </div>
+        <h3>实体卡、原生 eSIM 和可写卡怎么取舍</h3>
+        <p>需要在有卡槽的备用机上快速恢复时，运营商实体卡通常最直接。原生 eSIM 无需插卡，换机前要核实迁移或补发流程。可写卡只能存放获准下载的配置，并不自带号码、短信或语音。</p>
+        <dl class="rows">
+          <div><dt><a href="https://www.9esim.com/blogs/user-guide/9esim-card-tool-selection-guide">9eSIM</a></dt><dd>查安卓 OMAPI 接口是否可用，或确认配套的 PC/SC、eLPA 读卡器。先确认手边哪台设备能写入，再决定是否需要外设。</dd></div>
+          <div><dt><a href="https://xesim.net/how-it-works.html?lang=en">XeSIM X2 Pro / X7</a></dt><dd>X2 Pro 依赖 SIM 工具包（STK）菜单。X7 通过蓝牙和应用管理，换机前先查解绑流程。蓝牙只负责管理，卡片仍要插入手机。</dd></div>
+          <div><dt>5ber</dt><dd>先用安卓应用检测兼容性，按所选版本核实首次激活、下载次数和转移条件。能读取已安装的配置，还需另行确认写入权限。</dd></div>
+          <div><dt>ESTKme</dt><dd>按卡的具体版本核对 STK、手机应用或外置读卡器支持。若旅途中只有一台手机，先测试离开电脑后能否切换配置。</dd></div>
+        </dl>
+        <p class="source">购买适配器前，先让运营商确认配置能否下载到这张卡。若只能通过运营商应用向指定设备签发，就不要预设能导出二维码。可对照<a href="https://getgiffgaff.com/guides/esim-writer-choice/">可写卡管理方式对比</a>列出要问的问题。</p>
+      </section>
+
+      <section class="chapter" id="accounts" aria-labelledby="title-3">
+        <h2 id="title-3"><span class="section-no" aria-hidden="true">03</span>开发工具和应用商店分别验证什么？</h2>
+        <p class="intro">截至核对日，<a href="https://help.openai.com/en/articles/7947663-chatgpt-and-openai-api-supported-countries-and-territories">OpenAI 的支持地区</a>和 <a href="https://www.anthropic.com/legal/supported-regions">Anthropic 的支持地区</a>均未列出中国大陆。出差前先查实际所在地，企业还应核对注册地及控制权要求。短信不能替代身份核验（KYC）。</p>
+        <div class="pair">
+          <div>
+            <h3>OpenAI Codex</h3>
+            <p>用 ChatGPT 账户登录 Codex CLI 或在桌面应用中使用 Codex 时，可能出现手机验证。首次创建 API 密钥需要验证手机号。先核对<a href="https://help.openai.com/en/articles/8983040-what-does-phone-verification-look-like">各入口的要求</a>。若页面提示地区不支持，更换 SIM 无法改变准入资格。</p>
+          </div>
+          <div>
+            <h3>Claude Code</h3>
+            <p>使用 Claude 账户时，新账户注册要求本人位于支持地区，并使用支持地区的手机号码。<a href="https://support.claude.com/en/articles/8287232-verify-your-phone-number">短信验证</a>确认号码控制权。<a href="https://support.claude.com/en/articles/14328960-identity-verification-on-claude">身份或企业核验</a>可能还要证件或其他材料，境外号码无法改变所在地或身份。</p>
+          </div>
+        </div>
+        <h3>Google Play Console 与 Apple Developer 的四层检查</h3>
+        <ol>
+          <li><strong>电话。</strong> 区分平台联络电话、面向用户的开发者电话和登录可信号码。Google Play 组织资料中的开发者电话会公开，先确定谁负责接听。</li>
+          <li><strong>身份与组织。</strong> 个人按要求核对证件姓名。组织通常要核对法定名称、地址及 D-U-N-S 编号，Apple 还会核查签约权限。例外情况以各平台为准。</li>
+          <li><strong>付款。</strong> 单独检查付款资料、账单地区和银行授权。如果是购卡激活时的 3-D Secure（3DS）失败，先核对订单和预授权，再参考<a href="https://getgiffgaff.com/guides/giffgaff-china-bank-3ds-activation-failed/">银行卡验证排查步骤</a>，避免重复提交。</li>
+          <li><strong>双重认证（2FA）。</strong> Apple 开发者注册要求账户启用双重认证。先验证备用设备或其他恢复方式，再迁移手机号。组织成员各自登录，按角色分配权限。</li>
+        </ol>
+        <p class="source">提交前按 <a href="https://support.google.com/googleplay/android-developer/answer/13628312?hl=en">Google Play 资料清单</a> 与 <a href="https://developer.apple.com/help/account/membership/program-enrollment">Apple 注册要求</a>核对具体账户类型。若电话验证已完成，仍卡在组织审核，可用<a href="https://getgiffgaff.com/guides/developer-account-phone-verification/">开发者账户分步排查表</a>定位待补材料。</p>
+      </section>
+
+      <section class="chapter" id="finance" aria-labelledby="title-4">
+        <h2 id="title-4"><span class="section-no" aria-hidden="true">04</span>金融账户换机与企业付款审批</h2>
+        <p class="intro">更换号码前，先问机构三个问题。当前账户允许哪个国家或地区的号码？新设备首次登录用什么验证？旧号码丢失后怎样恢复？号码归属地不能代替居住、税务身份和开户资格审核。</p>
+        <h3>个人银行和券商</h3>
+        <dl class="rows">
+          <div><dt><a href="https://www.eastwestbank.com/en/resources/contact-us.faqSummary.general-information-5.html">华美银行 East West Bank</a></dt><dd>在已登录的应用内向客服核对短信和语音回拨分别支持哪些号码。若只支持回拨，短信功能正常也不足以完成恢复。</dd></div>
+          <div><dt><a href="https://www.ibkrguides.com/iphone/sls/reactivating-ibkr-mobile-authentication.htm">IBKR 盈透证券</a></dt><dd>日常使用 IB Key 时，换机重新激活仍可能需要原手机号收短信。保留旧机与旧号，直到新设备能完成一次独立登录。</dd></div>
+          <div><dt><a href="https://www.schwab.com/content/how-to-set-up-two-factor-authentication">Schwab 嘉信理财</a></dt><dd>在 Profile → Security Settings → 2-Step Verification 查看何时触发验证。已受信任设备的成功登录无法检验新设备的恢复路径。</dd></div>
+        </dl>
+        <p>可把<a href="https://getgiffgaff.com/guides/east-west-bank-us-stock-sim-card-2026/">美国银行与券商换机核对表</a>作为咨询提纲。各机构的实际答复应分别记录，不要将一家银行的结果套到另一家。</p>
+        <h3>企业资金管理</h3>
+        <p>先让财务区分经办、复核和管理员。查 <a href="https://help.airwallex.com/hc/en-gb/articles/18137390442511-How-to-manage-transfer-approval-workflows-in-an-Organisation">Airwallex 的账户审批流程</a>、<a href="https://support.mercury.com/hc/en-us/articles/28776049990548-Navigating-approvals">Mercury 的单笔和每日限额</a>、<a href="https://help.revolut.com/en-GB/help/managing-my-business/users-and-employees/how-can-i-set-payment-approval-rules/business/">Revolut Business 的审批条件</a>。可用功能因地区、套餐和权限而异。尤其要看 Mercury 是否启用了职责分离。默认设置下，经办人若同时是审批人，其审批可能被自动计入。</p>
+        <p>用一笔未提交的测试草稿演练主审批人休假时的流程。检查替补权限是否覆盖该金额和币种，避免共用验证码。可参考<a href="https://getgiffgaff.com/guides/cross-border-business-airwallex-mercury-revolut-sim/">跨境团队角色与手机交接清单</a>，企业及受益人资料另按机构要求提交。</p>
+      </section>
+
+      <section class="chapter" id="handover" aria-labelledby="title-5">
+        <h2 id="title-5"><span class="section-no" aria-hidden="true">05</span>出发前试一次，交接时再试一次</h2>
+        <p>以下清单适用于允许该用途的线路。giffgaff <a href="https://www.giffgaff.com/terms">第 3.5 条</a>限定私人、非商业使用。企业应选择合同明确允许业务使用及授权交接的方案。</p>
+        <div class="checklist" role="group" aria-labelledby="test">
+          <h3 id="test">换机前的四项测试</h3>
+          <label><input type="checkbox">在目的地确认线路能注册到网络，检查默认数据卡和漫游开关。</label>
+          <label><input type="checkbox">先收一条普通短信，再按平台提示申请一次验证码。需要回拨时另测一次接听。</label>
+          <label><input type="checkbox">保留旧设备登录状态，在新设备上验证平台支持的备用方式，如通行密钥或身份验证器。确认能独立恢复后再移除旧设备。</label>
+          <label><input type="checkbox">记录最近一次成功使用、续费日期和负责人。勾选仅供本页核对，请另存正式记录。</label>
+        </div>
+        <h3>可复制到团队台账的空白记录</h3>
+        <p class="ledger">资产编号 ____ ／ 号码末四位 ____ ／ 运营商与用途 ____<br>保管人 ____ ／ 替补负责人 ____ ／ 设备编号 ____<br>最近成功测试与时区 ____ ／ 续费或复查日 ____<br>恢复方式类型 ____ ／ 原权限撤销时间 ____ ／ 交接双方确认 ____</p>
+        <p>人员离岗前先转移平台角色，再核对恢复方式、撤销旧会话并由接手人复测。台账不填密码、短信验证码、恢复码或 eSIM 二维码。若卡片遗失，立即向运营商报失，并从可信设备联系相关平台。</p>
+        <h3>国内发票按实际订单核对</h3>
+        <p>以 getgiffgaff 为例，该站仅开具中国大陆发票，开票范围限于在该站实际发生的交易。项目与金额按实际交易如实开具。付款前用<a href="https://getgiffgaff.com/enterprise/">企业采购清单</a>和<a href="https://getgiffgaff.com/invoices/">国内发票说明</a>核对票种、抬头、税号（如适用）、付款方式、所需材料与含税总价。直接向 giffgaff 充值的款项，应从运营商账户下载英国 VAT 收据，报销要求另向单位财务确认。</p>
+        <p class="source">如需检查号码格式、核算用量或导出日期，可在 getgiffgaff 的<a href="https://getgiffgaff.com/tools/">11 款免登录工具箱</a>中选择对应工具。不要向第三方工具提交账户凭据或证件。</p>
+      </section>
+
+      <section class="chapter" id="faq" aria-labelledby="title-6">
+        <h2 id="title-6"><span class="section-no" aria-hidden="true">06</span>常见问题</h2>
+        <details>
+          <summary>普通短信能收到，为什么平台验证码收不到？</summary>
+          <p>普通短信只验证了部分通信路径。先核对国家代码和号码格式，再看平台是否支持该号码类型、所在地以及当前请求频率。等页面规定的时间后再试。仍失败时，向平台提供脱敏号码、时间、时区及错误提示。</p>
+        </details>
+        <details>
+          <summary>出国买的流量 eSIM 能用来接银行电话吗？</summary>
+          <p>先看套餐是否分配可接听的号码，以及目的地是否支持语音漫游。仅提供数据的套餐不能独立接听普通电话。若银行要求回拨，出发前就要确认备用验证渠道。</p>
+        </details>
+        <details>
+          <summary>只收验证码能让 giffgaff 号码保持活跃吗？</summary>
+          <p>不能。至少每 6 个自然月完成一次符合条款的主动使用或购买。建议在第五个月提前检查，按最近一次成功记录重新设置提醒。</p>
+        </details>
+        <details>
+          <summary>国行 iPhone Air 可以插入可写卡吗？</summary>
+          <p>不可以。国行 iPhone Air 没有实体卡槽，在中国大陆境内也不能安装境外运营商的 eSIM。出境前请确认目的地、设备和运营商均支持所选方案。</p>
+        </details>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <span>小白学 AI · 资料核对日期 <time datetime="2026-12-18">2026-12-18</time></span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
+</body>
+</html>
