@@ -38,3 +38,5 @@
 - [ai-meetup-0803](https://siuserxiaowei.github.io/ai-meetup-0803/)
 - [wechat-daily-report-skill](https://siuserxiaowei.github.io/wechat-daily-report-skill/)
 - [psd-batch-tool](https://siuserxiaowei.github.io/psd-batch-tool/)
+
+- [iaiuse-talks-handbook](https://siuserxiaowei.github.io/iaiuse-talks-handbook/)（2026-12-26 多模型精解：IAIUSE 公开演讲、33 页 Google SEO Keynote PDF 视觉精校与 234 篇四轨地图）
